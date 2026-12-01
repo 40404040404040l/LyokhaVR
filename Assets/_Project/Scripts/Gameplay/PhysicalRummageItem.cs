@@ -13,6 +13,14 @@ namespace LyokhaVR
     public sealed class PhysicalRummageItem : MonoBehaviour, IXRSelectFilter
     {
         public bool Valuable;
+        public bool PreserveAppearance;
+        [Tooltip("Keep this authored find's kind instead of rolling it at session start.")]
+        public bool FixedKind;
+        [Header("Desktop inspection")]
+        public bool HasInspectionPose;
+        public Vector3 InspectionEuler;
+        public bool IsContainerReward => Valuable && Kind != ItemKind.TrashApple && Kind != ItemKind.TrashBread;
+        public string RubbishGroup = "Other";
         public ItemKind Kind = ItemKind.Scrap;
         public PhysicalRummageDemo Demo;
         public Rigidbody Body { get; private set; }
@@ -58,7 +66,8 @@ namespace LyokhaVR
             if (Demo && Demo.Session && Demo.Session.MenuOpen) return false;
             var nearest = GetComponent<Collider>().ClosestPoint(hand.transform.position);
             if (Vector3.Distance(hand.transform.position, nearest) > .22f) return false;
-            return !Valuable || (Demo && Demo.IsExposed(this));
+            var shop = GetComponent<ShopShelfProduct>();
+            return !Valuable || (shop && shop.Sold) || (Demo && Demo.IsExposed(this));
         }
 
         void OnGrab(SelectEnterEventArgs args) { GrabCount++; }
@@ -77,7 +86,8 @@ namespace LyokhaVR
         public void MarkStored() { Stored = true; gameObject.SetActive(false); }
         public void RestoreToWorld(Vector3 position)
         {
-            Stored = false; transform.position = position; gameObject.SetActive(true);
+            Stored = false; Body.isKinematic = false; Body.useGravity = true;
+            transform.position = position; gameObject.SetActive(true);
             Body.linearVelocity = Body.angularVelocity = Vector3.zero;
         }
     }

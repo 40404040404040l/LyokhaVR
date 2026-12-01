@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "frames": 4377,
+  "controllerFrames": 4377,
+  "headsetTested": false,
+  "evidence": [
+    {
+      "test": "height",
+      "body": 1.8,
+      "eye": 1.68,
+      "frames": 177
+    },
+    {
+      "test": "door-grip-and-stick",
+      "opens": true,
+      "passes": true,
+      "position": "(-1.832, 0.040, 2.250)"
+    },
+    {
+      "test": "real-trash",
+      "gripSelects": true,
+      "triggerStoresInsideBin": true,
+      "kind": "Bottle",
+      "prefab": "Find_Bottle"
+    },
+    {
+      "test": "VR-shop-and-buttons",
+      "gripBuysFood": true,
+      "charged": 30,
+      "heals": true,
+      "XInventory": true,
+      "AFlashlight": true
+    },
+    {
+      "test": "container-refill",
+      "delay": 60.0,
+      "gameSeconds": 61.0310974,
+      "generation": 2,
+      "useful": 1
+    }
+  ]
+}

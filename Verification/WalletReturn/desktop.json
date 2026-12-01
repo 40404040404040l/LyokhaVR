@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "frames": 510,
+  "mailboxes": [
+    801,
+    802,
+    803,
+    804,
+    901,
+    902,
+    904
+  ],
+  "mouseGrab": true,
+  "keyboardCash": true,
+  "pocketPreserves": true,
+  "wrongBoxRejected": true,
+  "highlight": true,
+  "fullReward": 50,
+  "emptyReward": 0
+}

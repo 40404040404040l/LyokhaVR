@@ -1,0 +1,18 @@
+{
+  "lamps": 14,
+  "shop": 5,
+  "routes": [
+    {
+      "name": "Hide_Entrance",
+      "points": 20
+    },
+    {
+      "name": "Hide_Container",
+      "points": 8
+    },
+    {
+      "name": "Hide_Car",
+      "points": 102
+    }
+  ]
+}

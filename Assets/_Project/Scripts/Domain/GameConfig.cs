@@ -3,9 +3,9 @@ using UnityEngine;
 
 namespace LyokhaVR
 {
-    public enum ItemCategory { Glass, Metal, Electronics, Special }
-    public enum ItemKind { Bottle, Can, Scrap, LargeScrap, Phone, Wallet, Medkit, Battery }
-    public enum Ending { None, Food, Job, Police, Container, Health }
+    public enum ItemCategory { Glass, Metal, Electronics, Special, Plastic }
+    public enum ItemKind { Bottle, Can, Scrap, LargeScrap, Phone, Wallet, Medkit, Battery, Food, PhoneBox, TrashApple, TrashBread, PlasticBottle, AluminumCan, EnergyCan }
+    public enum Ending { None, Food, Job, Police, Container, Health, Ticket }
     public enum HazardKind { Glass, Needle, Rat }
 
     [Serializable]
@@ -25,19 +25,24 @@ namespace LyokhaVR
     public sealed class GameConfig : ScriptableObject
     {
         [Header("Economy and survival")]
-        public int CashGoal = 250;
+        public int CashGoal = 1500;
         public int InventorySlots = 6;
         public int MaxHealth = 5;
         public int MedkitHealing = 1;
         public bool MedkitFullyHeals;
         public int WalletCash = 100;
+        public int WalletCashMaximum = 300;
+        public int WalletReturnReward = 100;
+        [Header("Editor testing (excluded from player builds)")]
+        public bool SpawnTestWalletInEditor = true;
+        public static readonly int[] WalletApartments = { 901, 902, 904, 801, 802, 803, 804 };
         public int ArrestCashPenalty = 35;
         public int ArrestsForPoliceEnding = 2;
         [Header("Courtyard survival")]
         public bool ContinuousSurvival;
         public float HungerIntervalSeconds = 90;
         public float DayLengthSeconds = 720;
-        public int FoodPrice = 30, FoodHealing = 3, ShopBatteryPrice = 20;
+        public int FoodPrice = 40, FoodHealing = 3, ShopBatteryPrice = 25;
         [Header("Action based time")]
         public int StartMinute = 8 * 60;
         public int SearchMinutes = 45;
@@ -75,14 +80,21 @@ namespace LyokhaVR
 
         private static ItemDefinition[] DefaultCatalog() => new[]
         {
-            new ItemDefinition(ItemKind.Bottle, "Стеклянная бутылка", ItemCategory.Glass, 1, 15),
-            new ItemDefinition(ItemKind.Can, "Алюминиевая банка", ItemCategory.Metal, 1, 20),
-            new ItemDefinition(ItemKind.Scrap, "Металлолом", ItemCategory.Metal, 1, 40),
-            new ItemDefinition(ItemKind.LargeScrap, "Крупный металлолом", ItemCategory.Metal, 2, 85),
-            new ItemDefinition(ItemKind.Phone, "Краденый телефон", ItemCategory.Electronics, 1, 160),
+            new ItemDefinition(ItemKind.Bottle, "Стеклянная бутылка", ItemCategory.Glass, 1, 8),
+            new ItemDefinition(ItemKind.Can, "Консервная банка", ItemCategory.Metal, 1, 6),
+            new ItemDefinition(ItemKind.Scrap, "Металлическая проволока", ItemCategory.Metal, 1, 25),
+            new ItemDefinition(ItemKind.LargeScrap, "Радиоприёмник", ItemCategory.Electronics, 2, 180),
+            new ItemDefinition(ItemKind.Phone, "Телефон", ItemCategory.Electronics, 1, 500),
             new ItemDefinition(ItemKind.Wallet, "Кошелёк с визиткой", ItemCategory.Special, 1, 0),
             new ItemDefinition(ItemKind.Medkit, "Аптечка", ItemCategory.Special, 1, 0),
-            new ItemDefinition(ItemKind.Battery, "Батарейка", ItemCategory.Special, 1, 0)
+            new ItemDefinition(ItemKind.Battery, "Батарейка", ItemCategory.Special, 1, 0),
+            new ItemDefinition(ItemKind.Food, "Еда", ItemCategory.Special, 1, 0),
+            new ItemDefinition(ItemKind.PhoneBox, "Коробка от iPhone", ItemCategory.Electronics, 1, 80),
+            new ItemDefinition(ItemKind.TrashApple, "Яблоко из мусорки", ItemCategory.Special, 1, 0),
+            new ItemDefinition(ItemKind.TrashBread, "Хлеб из мусорки", ItemCategory.Special, 1, 0),
+            new ItemDefinition(ItemKind.PlasticBottle, "Пластиковая бутылка", ItemCategory.Plastic, 1, 3),
+            new ItemDefinition(ItemKind.AluminumCan, "Алюминиевая банка", ItemCategory.Metal, 1, 12),
+            new ItemDefinition(ItemKind.EnergyCan, "Банка энергетика", ItemCategory.Metal, 1, 15)
         };
     }
 }

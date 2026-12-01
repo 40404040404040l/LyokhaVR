@@ -7,15 +7,25 @@ namespace LyokhaVR
     {
         public string Id { get; }
         public ItemKind Kind { get; }
-        public string Name { get; }
+        readonly string itemName;
+        public string Name => Kind == ItemKind.Wallet && OwnerApartment > 0
+            ? itemName + " · кв. " + OwnerApartment + (WalletCashTaken ? " (пустой)" : "") : itemName;
         public ItemCategory Category { get; }
         public int Slots { get; }
         public int Price { get; }
+        public int Healing { get; }
+        public int WalletCash { get; }
+        public int OwnerApartment { get; }
+        public bool WalletCashTaken { get; internal set; }
+        public bool WalletReturned { get; internal set; }
+        public bool IsTrashFood => Kind == ItemKind.TrashApple || Kind == ItemKind.TrashBread;
         public bool IsStolen => Kind == ItemKind.Phone;
-        internal ItemInstance(string id, ItemDefinition definition)
+        internal ItemInstance(string id, ItemDefinition definition, int healing = 0, int walletCash = 0, int ownerApartment = 0)
         {
-            Id = id; Kind = definition.Kind; Name = definition.Name; Category = definition.Category;
-            Slots = Math.Max(1, definition.Slots); Price = Math.Max(0, definition.Price);
+            Id = id; Kind = definition.Kind; itemName = definition.Name; Category = definition.Category;
+            Slots = Math.Max(1, definition.Slots); Price = Math.Max(0, definition.Price); Healing = healing;
+            WalletCash = Math.Max(0, walletCash);
+            OwnerApartment = ownerApartment;
         }
     }
 

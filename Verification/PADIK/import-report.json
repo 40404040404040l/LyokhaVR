@@ -1,0 +1,261 @@
+[
+  {
+    "path": "Assets/_Project/Art/PADIK/PADIK.fbx",
+    "size": "(22.8183, 16.1347, 37.7827)",
+    "min": "(-7.380, -1.135, -2.302)",
+    "max": "(15.438, 15.000, 35.481)",
+    "renderers": 757
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_00.fbx",
+    "size": "(0.0663, 0.2069, 0.0662)",
+    "min": "(-0.033, -0.103, -0.033)",
+    "max": "(0.033, 0.103, 0.033)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_01.fbx",
+    "size": "(0.2057, 0.0653, 0.1627)",
+    "min": "(-0.103, -0.033, -0.081)",
+    "max": "(0.103, 0.033, 0.081)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_02.fbx",
+    "size": "(0.1215, 0.0658, 0.0703)",
+    "min": "(-0.061, -0.033, -0.035)",
+    "max": "(0.061, 0.033, 0.035)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_03.fbx",
+    "size": "(0.1263, 0.0442, 0.0903)",
+    "min": "(-0.063, -0.022, -0.045)",
+    "max": "(0.063, 0.022, 0.045)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_04.fbx",
+    "size": "(0.1173, 0.0659, 0.1452)",
+    "min": "(-0.059, -0.033, -0.073)",
+    "max": "(0.059, 0.033, 0.073)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_05.fbx",
+    "size": "(0.2067, 0.2436, 0.3400)",
+    "min": "(-0.103, -0.122, -0.170)",
+    "max": "(0.103, 0.122, 0.170)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_06.fbx",
+    "size": "(0.3520, 0.0904, 0.2483)",
+    "min": "(-0.176, -0.045, -0.124)",
+    "max": "(0.176, 0.045, 0.124)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_07.fbx",
+    "size": "(0.3010, 0.1546, 0.2012)",
+    "min": "(-0.151, -0.077, -0.101)",
+    "max": "(0.150, 0.077, 0.101)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_08.fbx",
+    "size": "(0.2500, 0.0804, 0.1758)",
+    "min": "(-0.125, -0.040, -0.088)",
+    "max": "(0.125, 0.040, 0.088)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_09.fbx",
+    "size": "(0.7090, 0.0269, 0.6020)",
+    "min": "(-0.354, -0.013, -0.301)",
+    "max": "(0.354, 0.013, 0.301)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_10.fbx",
+    "size": "(0.4650, 0.1876, 0.3873)",
+    "min": "(-0.233, -0.094, -0.194)",
+    "max": "(0.233, 0.094, 0.194)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_11.fbx",
+    "size": "(0.0715, 0.0662, 0.0631)",
+    "min": "(-0.036, -0.033, -0.032)",
+    "max": "(0.036, 0.033, 0.032)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_12.fbx",
+    "size": "(0.2813, 0.0395, 0.2158)",
+    "min": "(-0.141, -0.020, -0.108)",
+    "max": "(0.141, 0.020, 0.108)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_13.fbx",
+    "size": "(0.1425, 0.0883, 0.1417)",
+    "min": "(-0.071, -0.044, -0.071)",
+    "max": "(0.071, 0.044, 0.071)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_14.fbx",
+    "size": "(0.1159, 0.0938, 0.1360)",
+    "min": "(-0.058, -0.047, -0.068)",
+    "max": "(0.058, 0.047, 0.068)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_15.fbx",
+    "size": "(0.1329, 0.0344, 0.1351)",
+    "min": "(-0.066, -0.017, -0.068)",
+    "max": "(0.066, 0.017, 0.068)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_16.fbx",
+    "size": "(0.1356, 0.0175, 0.1544)",
+    "min": "(-0.068, -0.009, -0.077)",
+    "max": "(0.068, 0.009, 0.077)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_17.fbx",
+    "size": "(0.1413, 0.0947, 0.2295)",
+    "min": "(-0.071, -0.047, -0.115)",
+    "max": "(0.071, 0.047, 0.115)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_18.fbx",
+    "size": "(0.1463, 0.0850, 0.1294)",
+    "min": "(-0.073, -0.043, -0.065)",
+    "max": "(0.073, 0.043, 0.065)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_19.fbx",
+    "size": "(0.3625, 0.3923, 0.3646)",
+    "min": "(-0.181, -0.196, -0.182)",
+    "max": "(0.181, 0.196, 0.182)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_20.fbx",
+    "size": "(0.0621, 0.1850, 0.0621)",
+    "min": "(-0.031, -0.092, -0.031)",
+    "max": "(0.031, 0.092, 0.031)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_21.fbx",
+    "size": "(0.0621, 0.1850, 0.0621)",
+    "min": "(-0.031, -0.092, -0.031)",
+    "max": "(0.031, 0.092, 0.031)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_22.fbx",
+    "size": "(0.0140, 0.0140, 0.0505)",
+    "min": "(-0.007, -0.007, -0.025)",
+    "max": "(0.007, 0.007, 0.025)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_23.fbx",
+    "size": "(0.1173, 0.0659, 0.1452)",
+    "min": "(-0.059, -0.033, -0.073)",
+    "max": "(0.059, 0.033, 0.073)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_24.fbx",
+    "size": "(0.0821, 0.0105, 0.1509)",
+    "min": "(-0.041, -0.005, -0.075)",
+    "max": "(0.041, 0.005, 0.075)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_25.fbx",
+    "size": "(0.0290, 0.0950, 0.1250)",
+    "min": "(-0.014, -0.048, -0.063)",
+    "max": "(0.015, 0.048, 0.063)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_26.fbx",
+    "size": "(0.3514, 0.3544, 0.3508)",
+    "min": "(-0.176, -0.177, -0.175)",
+    "max": "(0.176, 0.177, 0.175)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_27.fbx",
+    "size": "(0.4015, 0.3049, 0.3010)",
+    "min": "(-0.201, -0.152, -0.151)",
+    "max": "(0.201, 0.152, 0.151)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_28.fbx",
+    "size": "(0.3342, 0.1216, 0.2042)",
+    "min": "(-0.167, -0.061, -0.102)",
+    "max": "(0.167, 0.061, 0.102)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_29.fbx",
+    "size": "(0.4716, 0.2113, 0.4670)",
+    "min": "(-0.236, -0.106, -0.234)",
+    "max": "(0.236, 0.106, 0.234)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_30.fbx",
+    "size": "(0.4013, 0.3047, 0.3672)",
+    "min": "(-0.201, -0.152, -0.184)",
+    "max": "(0.201, 0.152, 0.184)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_31.fbx",
+    "size": "(0.4530, 0.2893, 0.3377)",
+    "min": "(-0.227, -0.145, -0.169)",
+    "max": "(0.227, 0.145, 0.169)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_32.fbx",
+    "size": "(0.3399, 0.3017, 0.3395)",
+    "min": "(-0.170, -0.151, -0.170)",
+    "max": "(0.170, 0.151, 0.170)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_33.fbx",
+    "size": "(0.4792, 0.4429, 0.4808)",
+    "min": "(-0.240, -0.221, -0.240)",
+    "max": "(0.240, 0.221, 0.240)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_34.fbx",
+    "size": "(0.3008, 0.1546, 0.2003)",
+    "min": "(-0.150, -0.077, -0.100)",
+    "max": "(0.150, 0.077, 0.100)",
+    "renderers": 1
+  },
+  {
+    "path": "Assets/_Project/Art/RealTrash/RealTrash_35.fbx",
+    "size": "(0.0944, 0.1197, 0.0944)",
+    "min": "(-0.047, -0.060, -0.047)",
+    "max": "(0.047, 0.060, 0.047)",
+    "renderers": 1
+  }
+]

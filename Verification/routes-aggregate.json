@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "execution": "Aggregate of independently executed scene routes. Five routes passed in the serial suite; health was rerun after correcting the test observer and post-arrest re-navigation. The original reports are unchanged.",
+  "results": [
+    {
+      "mode": "food",
+      "status": "passed",
+      "ending": "Food",
+      "elapsed": 132.345825,
+      "travelled": 416.346527,
+      "report": "Verification/playthrough-food.json"
+    },
+    {
+      "mode": "job",
+      "status": "passed",
+      "ending": "Job",
+      "elapsed": 33.3061371,
+      "travelled": 115.886528,
+      "report": "Verification/playthrough-job.json"
+    },
+    {
+      "mode": "wallet_keep",
+      "status": "passed",
+      "ending": "None",
+      "elapsed": 24.1988983,
+      "travelled": 84.44891,
+      "report": "Verification/playthrough-wallet_keep.json"
+    },
+    {
+      "mode": "container",
+      "status": "passed",
+      "ending": "Container",
+      "elapsed": 21.9157867,
+      "travelled": 13.5489244,
+      "report": "Verification/playthrough-container.json"
+    },
+    {
+      "mode": "police",
+      "status": "passed",
+      "ending": "Police",
+      "elapsed": 144.266327,
+      "travelled": 364.155853,
+      "report": "Verification/playthrough-police.json"
+    },
+    {
+      "mode": "health",
+      "status": "passed",
+      "ending": "Health",
+      "elapsed": 53.97428,
+      "travelled": 159.549026,
+      "report": "Verification/playthrough-health.json"
+    }
+  ],
+  "productionFileHashesAtAggregation": {
+    "Assets/_Project/Scripts/Domain/GameState.cs": "451ee231deda447d6a6acdf85216ae8589d7e47b674d933ca8e6bcda0bcadfbb",
+    "Assets/_Project/Scripts/Domain/GameRules.cs": "3ac62a0b9a4669bf874d329b888c31583fcb4aa8b8eaf08e945735daefba646d",
+    "Assets/_Project/Scripts/Domain/GameConfig.cs": "b23ee80a608ef53390aa3dd078d8e1e6727be2cc94f3f6b444999c732eea7ee2",
+    "Assets/_Project/Scripts/Gameplay/WorldAction.cs": "c1afe2878be9b6c68b4817e85ea3cdf15090f1c8a4ef9e2dec0670276280fb17",
+    "Assets/_Project/Scripts/Gameplay/WorldLabel.cs": "faca91b11027a3557da8eadd998129365a11c2c1b35ff1ad9679bf62e98ed5f3",
+    "Assets/_Project/Scripts/Gameplay/CourtyardNavigation.cs": "c1f6dc78ec7b53e7560926d305eeba38ce5a02dcf874741a3efaa60235ea7a9b",
+    "Assets/_Project/Scripts/Gameplay/GameSession.cs": "df89be2b9e7a51653ba44564cee0890a08daa7d6da8104c4288cc24bb464ea52",
+    "Assets/_Project/Scripts/Gameplay/WorldPoint.cs": "7337bf2073a7689279fb0e7656fc0a0e39eabcfef0e578769646b7d811853be4",
+    "Assets/_Project/Scripts/Gameplay/DesktopMotor.cs": "3cd5c79204ad3dafc0552cd6601df37106e28cb79caaedfcdfdd79b947846436",
+    "Assets/_Project/Scripts/Gameplay/LootToken.cs": "3d2cd534ba0f8f107190d9adbe116a14470aeb3dba6c97cb71f13d6a54b1cb5a",
+    "Assets/_Project/Scripts/Gameplay/WorldHazard.cs": "3b4c5a68a14053c9f366cad6c0257752d6544181381774fd1a269ff9b6c6d68f",
+    "Assets/_Project/Scripts/Gameplay/PatrolAgent.cs": "8d051254758c3d2f868abeaa5e4afbb1d5b354b585fac0fb9f73947456492935",
+    "Assets/_Project/Scenes/LyokhaGame.unity": "c0e5fd13e73264a0ba4c7bb3374eac2a46ce36d0b5df17c4e239e7661a9ca25d",
+    "Assets/_Project/Settings/GameConfig.asset": "3e6d9318b6d90d5ae1aedc0fa43bd5157d9d44b80e7bdd6e54bc2f4d3b44cea4"
+  }
+}

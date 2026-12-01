@@ -1,0 +1,12 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using UnityEngine;
+using LyokhaVR;
+var button=UnityEngine.Object.FindObjectsByType<UnityEngine.UI.Button>().First(b=>b.name=="RestartGame");button.onClick.Invoke();await Task.Delay(2000);
+var s=UnityEngine.Object.FindAnyObjectByType<CourtyardSession>();if(!s||s.PlayerRoot.position.x> -4||s.PlayerRoot.position.y<-.1f)throw new Exception("New game did not spawn in entrance");
+var kits=s.FindObjects.Where(i=>i&&i.Kind==ItemKind.Medkit).ToArray();if(kits.Length!=3||kits.Any(k=>string.IsNullOrEmpty(k.ItemId)||!k.PreserveAppearance))throw new Exception("Medical supplies were not registered after new game");
+int first=Time.frameCount;await Task.Delay(1000);if(Time.frameCount<=first)throw new Exception("Game not advancing");
+if(kits.Any(k=>k.transform.position.y<-.1f))throw new Exception("A medical kit fell through the new map");
+var report=new{passed=true,scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene().name,spawn=s.PlayerRoot.position.ToString("F3"),medicalKits=kits.Length,bodyHeight=s.PlayerRoot.GetComponent<CharacterController>().height,frames=Time.frameCount-first};File.WriteAllText("Verification/PADIK/menu-load.json",Newtonsoft.Json.JsonConvert.SerializeObject(report,Newtonsoft.Json.Formatting.Indented));return report;

@@ -1,0 +1,46 @@
+{
+  "scene": "Assets/_Project/Scenes/LyokhaGameVR.unity",
+  "VRMode": true,
+  "height": 1.65,
+  "offset": "(0.00, 1.65, 0.00)",
+  "mode": "Unknown",
+  "devices": [
+    {
+      "name": "Keyboard",
+      "layout": "Keyboard",
+      "usages": []
+    },
+    {
+      "name": "Mouse",
+      "layout": "Mouse",
+      "usages": []
+    },
+    {
+      "name": "Pen",
+      "layout": "Pen",
+      "usages": []
+    },
+    {
+      "name": "XRSimulatedHMD",
+      "layout": "XRSimulatedHMD",
+      "usages": []
+    },
+    {
+      "name": "XRSimulatedController",
+      "layout": "XRSimulatedController",
+      "usages": [
+        "LeftHand"
+      ]
+    },
+    {
+      "name": "XRSimulatedController1",
+      "layout": "XRSimulatedController",
+      "usages": [
+        "RightHand"
+      ]
+    }
+  ],
+  "frame": 2317,
+  "physicalHeadsetConfigured": false,
+  "controllerActionsVerified": false
+}

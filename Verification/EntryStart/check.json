@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "mainMenuInEntrance": true,
+  "newGameWorks": true,
+  "guaranteedWallet": true,
+  "walletAtBed": true,
+  "mouseGrab": true,
+  "keyboardCash": true,
+  "amount": 120,
+  "apartment": 902,
+  "freshGameRestoresWallet": true
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "bins": [
+    {
+      "name": "Loot_Rusty steel container",
+      "finds": 7,
+      "food": 2,
+      "debris": 18
+    },
+    {
+      "name": "Loot_Rubbish Skip.001",
+      "finds": 7,
+      "food": 4,
+      "debris": 16
+    },
+    {
+      "name": "Loot_Rubbish Skip",
+      "finds": 7,
+      "food": 2,
+      "debris": 15
+    }
+  ],
+  "refill": true,
+  "foodCardHidesEffect": true,
+  "frames": 31
+}

@@ -1,0 +1,36 @@
+{
+  "Mode": "police",
+  "Status": "passed",
+  "Step": "arrest-2",
+  "TravelDistance": 364.155853,
+  "elapsed": 144.266327,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "arrest-1",
+      "seconds": 81.95337,
+      "TravelDistance": 195.274872,
+      "WorldInteractions": 0,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 1680,
+      "ArrestCount": 1,
+      "ending": "None",
+      "inventory": []
+    },
+    {
+      "step": "arrest-2",
+      "seconds": 144.265686,
+      "TravelDistance": 364.155853,
+      "WorldInteractions": 0,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 2400,
+      "ArrestCount": 2,
+      "ending": "Police",
+      "inventory": []
+    }
+  ]
+}

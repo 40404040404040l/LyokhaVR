@@ -1,0 +1,144 @@
+{
+  "Status": "passed",
+  "Step": "thrown object collides and settles",
+  "frames": 2177,
+  "simulatedInputFrames": 2178,
+  "screenshots": 7,
+  "Evidence": [
+    {
+      "step": "settled authored rubbish and buried find",
+      "items": [
+        {
+          "name": "Tin_Can",
+          "position": "(12.98, 0.51, 27.22)",
+          "speed": 0.0,
+          "contacts": 1
+        },
+        {
+          "name": "Plastic_Ball",
+          "position": "(13.10, 0.68, 26.86)",
+          "speed": 0.0105018355,
+          "contacts": 3
+        },
+        {
+          "name": "Support_Box",
+          "position": "(12.22, 0.53, 27.19)",
+          "speed": 0.0,
+          "contacts": 2
+        },
+        {
+          "name": "Bottle",
+          "position": "(12.72, 0.55, 27.22)",
+          "speed": 0.0,
+          "contacts": 1
+        },
+        {
+          "name": "Cover_Upper",
+          "position": "(12.22, 0.74, 27.00)",
+          "speed": 0.0,
+          "contacts": 2
+        },
+        {
+          "name": "Right_Lower_Box",
+          "position": "(12.80, 0.52, 26.82)",
+          "speed": 0.009657879,
+          "contacts": 3
+        },
+        {
+          "name": "Right_Upper_Box",
+          "position": "(12.80, 0.73, 26.82)",
+          "speed": 0.00593980961,
+          "contacts": 2
+        },
+        {
+          "name": "Buried_Metal_Find",
+          "position": "(12.22, 0.44, 26.82)",
+          "speed": 0.0,
+          "contacts": 2
+        },
+        {
+          "name": "Cover_Lower",
+          "position": "(12.22, 0.57, 26.82)",
+          "speed": 0.0,
+          "contacts": 2
+        }
+      ],
+      "id": "item-1"
+    },
+    {
+      "step": "approach using left thumbstick",
+      "frame": 580,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "right grip Cover_Upper",
+      "frame": 675,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "right grip lift and inspect",
+      "frame": 838,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "left grip Cover_Upper",
+      "frame": 940,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "left grip Cover_Upper",
+      "frame": 984,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "left release throw with hand velocity",
+      "releaseVelocity": "(-7.64, 1.25, 0.00)",
+      "laterPosition": "(8.57, 1.96, 27.00)"
+    },
+    {
+      "step": "left grip Cover_Lower",
+      "frame": 1196,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "right grip Cover_Lower",
+      "frame": 1401,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "right grip Cover_Lower",
+      "frame": 1562,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "left grip Buried_Metal_Find",
+      "frame": 1666,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "left grip Buried_Metal_Find",
+      "id": "item-1",
+      "inventory": 1,
+      "usedSlots": 1,
+      "cash": 0,
+      "successfulStores": 1
+    },
+    {
+      "step": "thrown object collides and settles",
+      "frame": 2223,
+      "inventory": 1,
+      "cash": 0
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

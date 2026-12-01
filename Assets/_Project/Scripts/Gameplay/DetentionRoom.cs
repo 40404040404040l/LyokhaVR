@@ -11,6 +11,7 @@ namespace LyokhaVR
     {
         public bool VRMode, IsMainMenu;
         public Transform PlayerRoot;
+        public Transform MenuAnchor;
         public Camera View;
         public Shader OverlayTextShader;
         public DetentionUI UI { get; private set; }

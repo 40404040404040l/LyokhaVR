@@ -18,22 +18,32 @@ namespace LyokhaVR.Tests
             rules.TickSurvival(double.NaN);rules.TickSurvival(-1);rules.TickSurvival(double.PositiveInfinity);Assert.That(rules.State.Health,Is.EqualTo(4));
             Assert.That(rules.HungerRemaining,Is.EqualTo(90));
         }
-        [Test] public void FoodHealsImmediatelyWithoutEndingAndRejectsFullHealthOrInsufficientMoney()
+        [Test] public void FoodIsPaidStockAndOnlyHealsWhenUsed()
         {
-            Assert.That(rules.BuyFood().Success,Is.False);Earn();int cash=rules.State.Cash;
-            Assert.That(rules.BuyFood().Success,Is.False);Assert.That(rules.State.Cash,Is.EqualTo(cash));
+            Assert.That(rules.BuyFood().Success,Is.False); Earn();int cash=rules.State.Cash;
+            var purchase=rules.BuyFood();Assert.That(purchase.Success,Is.True);
+            Assert.That(purchase.HealthDelta,Is.Zero);Assert.That(rules.State.Health,Is.EqualTo(5));
+            Assert.That(rules.State.Cash,Is.EqualTo(cash-config.FoodPrice));var id=purchase.Items[0].Id;
+            Assert.That(rules.Use(id).Success,Is.False);Assert.That(rules.State.Inventory.Count,Is.EqualTo(1));
             rules.TickSurvival(270);Assert.That(rules.State.Health,Is.EqualTo(2));
-            Assert.That(rules.BuyFood().HealthDelta,Is.EqualTo(3));Assert.That(rules.State.Health,Is.EqualTo(5));
-            Assert.That(rules.State.Cash,Is.EqualTo(cash-30));Assert.That(rules.State.Ending,Is.EqualTo(Ending.None));
-            Assert.That(rules.BuyFood().Success,Is.False);rules.TickSurvival(90);rules.BuyFood();
-            rules.TickSurvival(90);Assert.That(rules.BuyFood().Success,Is.False);Assert.That(rules.State.Cash,Is.EqualTo(25));
+            Assert.That(rules.Use(id).HealthDelta,Is.EqualTo(3));Assert.That(rules.State.Health,Is.EqualTo(5));
+            Assert.That(rules.Use(id).Success,Is.False);Assert.That(rules.State.Inventory.Count,Is.Zero);
+        }
+        [Test] public void ProductPurchaseRejectsFullInventoryAndPreservesPerProductHealing()
+        {
+            Earn();for(int i=0;i<6;i++)rules.PickUp(rules.SpawnGroundItem(ItemKind.Can).Items[0].Id);
+            int cash=rules.State.Cash;Assert.That(rules.BuyInventoryProduct(ItemKind.Food,"Вода",15,1).Success,Is.False);
+            Assert.That(rules.State.Cash,Is.EqualTo(cash));rules.Drop(rules.State.Inventory[0].Id);
+            var food=rules.BuyInventoryProduct(ItemKind.Food,"Вода",15,1).Items[0];
+            rules.TickSurvival(180);Assert.That(rules.Use(food.Id).HealthDelta,Is.EqualTo(1));
+            Assert.That(rules.State.Health,Is.EqualTo(4));
         }
         [Test] public void ShopBatteryUsesInventoryCapacityUniqueIdAndNormalUse()
         {
-            Earn();var purchase=rules.BuyBattery();Assert.That(purchase.Success,Is.True);Assert.That(rules.State.Cash,Is.EqualTo(65));
+            Earn();var purchase=rules.BuyBattery();Assert.That(purchase.Success,Is.True);int cash=config.Find(ItemKind.LargeScrap).Price-config.ShopBatteryPrice;Assert.That(rules.State.Cash,Is.EqualTo(cash));
             string id=purchase.Items[0].Id;Assert.That(rules.State.Inventory[0].Id,Is.EqualTo(id));
             for(int i=0;i<5;i++)rules.PickUp(rules.SpawnGroundItem(ItemKind.Can).Items[0].Id);
-            Assert.That(rules.BuyBattery().Success,Is.False);Assert.That(rules.State.Cash,Is.EqualTo(65));
+            Assert.That(rules.BuyBattery().Success,Is.False);Assert.That(rules.State.Cash,Is.EqualTo(cash));
             rules.SetFlashlight(true);rules.TickFlashlight(90);Assert.That(rules.Use(id).Success,Is.True);
             Assert.That(rules.State.BatterySeconds,Is.EqualTo(150));Assert.That(rules.Use(id).Success,Is.False);
             var second=rules.BuyBattery();Assert.That(second.Items[0].Id,Is.Not.EqualTo(id));rules.Use(second.Items[0].Id);
@@ -50,7 +60,7 @@ namespace LyokhaVR.Tests
         [Test] public void TwelveRealMinutesReturnToNightWhenFoodKeepsPlayerAlive()
         {
             for(int i=0;i<5;i++)Earn();
-            for(int i=0;i<8;i++){rules.TickSurvival(90);Assert.That(rules.BuyFood().Success,Is.True);}
+            for(int i=0;i<8;i++){rules.TickSurvival(90);var food=rules.BuyFood();Assert.That(food.Success,Is.True);rules.Use(food.Items[0].Id);}
             Assert.That(rules.State.MinuteOfDay,Is.EqualTo(240));Assert.That(rules.State.IsNight,Is.True);
             Assert.That(rules.State.IsFinished,Is.False);Assert.That(rules.State.Health,Is.EqualTo(5));
         }
@@ -80,11 +90,11 @@ namespace LyokhaVR.Tests
                 }
             }
         }
-        [Test] public void BatteriesReallyOccurInContainerBatchesAtAboutTenPercent()
+        [Test] public void BatteriesReallyOccurInContainerBatchesAtAboutFivePercent()
         {
             var random=new Random(1337);int batteries=0,total=0;
             for(int i=0;i<4000;i++)foreach(var kind in ContainerLoot.RollBatch(random)){total++;if(kind==ItemKind.Battery)batteries++;}
-            Assert.That(batteries/(double)total,Is.InRange(.08,.12));
+            Assert.That(batteries/(double)total,Is.InRange(.04,.06));
         }
     }
 }

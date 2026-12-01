@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "frames": 1581,
+  "evidence": [
+    {
+      "test": "entrance-door",
+      "keyboardE": true,
+      "closedBlocks": true,
+      "openPasses": true,
+      "closeWorks": true,
+      "position": "(-2.357, 0.015, 2.250)"
+    },
+    {
+      "test": "shop-entry",
+      "doorOpens": true,
+      "inside": true,
+      "position": "(8.970, 0.175, 22.350)"
+    },
+    {
+      "test": "shelf-food",
+      "keyboardE": true,
+      "rejectedWithoutMoney": true,
+      "charged": 30,
+      "healthBefore": 4,
+      "healthAfter": 5
+    },
+    {
+      "test": "battery-and-full-health",
+      "batteryStored": true,
+      "fullHealthRefusesFood": true
+    }
+  ]
+}

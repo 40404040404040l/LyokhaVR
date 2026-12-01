@@ -1,0 +1,61 @@
+{
+  "Status": "passed",
+  "Step": "VR UI Pause",
+  "elapsed": 11.3492718,
+  "fixture": "Patrol disabled only during this isolated XR input test; official simulator devices driven by queued state events. UI and gameplay callbacks are never invoked by the route. Native headset not configured.",
+  "Evidence": [
+    {
+      "step": "xr-ui-start",
+      "seconds": 0.5749378,
+      "WorldInteractions": 0,
+      "inventory": 0,
+      "Paused": false,
+      "AppliedFrames": 130
+    },
+    {
+      "step": "xr-head-tracking",
+      "seconds": 0.9873538,
+      "WorldInteractions": 0,
+      "inventory": 0,
+      "Paused": false,
+      "AppliedFrames": 223
+    },
+    {
+      "step": "left-stick locomotion",
+      "distance": 1.5055021,
+      "position": "(10.23, -0.15, 29.14)",
+      "eyeHeight": 1.65
+    },
+    {
+      "step": "xr-search",
+      "seconds": 3.97302485,
+      "WorldInteractions": 1,
+      "inventory": 0,
+      "Paused": false,
+      "AppliedFrames": 881
+    },
+    {
+      "step": "xr-physical-grab-move-inspect",
+      "id": "item-7",
+      "moved": 0.393190533,
+      "turned": 17.4643841,
+      "inventory": 0
+    },
+    {
+      "step": "xr-stash",
+      "seconds": 5.72247171,
+      "WorldInteractions": 2,
+      "inventory": 1,
+      "Paused": false,
+      "AppliedFrames": 1245
+    },
+    {
+      "step": "xr-inventory-flashlight-help-pause-resume",
+      "seconds": 10.5637131,
+      "WorldInteractions": 2,
+      "inventory": 0,
+      "Paused": false,
+      "AppliedFrames": 2207
+    }
+  ]
+}

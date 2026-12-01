@@ -1,0 +1,395 @@
+{
+  "roots": [
+    {
+      "name": "Courtyard_Source",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 46,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "Daylight",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "Light",
+        "UniversalAdditionalLightData"
+      ]
+    },
+    {
+      "name": "DesktopPlayer",
+      "pos": "(12.500, 0.040, 28.950)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 1,
+      "components": [
+        "Transform",
+        "CharacterController",
+        "DesktopMotor"
+      ]
+    },
+    {
+      "name": "DaylightVolume",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "Volume"
+      ]
+    },
+    {
+      "name": "GameplayFixtures",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 367,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "CourtyardNavigation",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "CourtyardNavigation"
+      ]
+    },
+    {
+      "name": "PolicePatrol",
+      "pos": "(7.000, 0.040, -40.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 4,
+      "components": [
+        "Transform",
+        "PatrolAgent"
+      ]
+    },
+    {
+      "name": "GarbageTruck",
+      "pos": "(0.000, 0.050, 36.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 6,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "GameSession",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "GameSession"
+      ]
+    },
+    {
+      "name": "PhysicalRummageDemo",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "PhysicalRummageDemo",
+        "CourtyardSession",
+        "TimedPoliceSearch",
+        "CourtyardDayNight"
+      ]
+    },
+    {
+      "name": "One_Open_Container",
+      "pos": "(12.500, 0.000, 27.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 7,
+      "components": [
+        "Transform",
+        "RandomContainerLoot"
+      ]
+    },
+    {
+      "name": "SimplePatrolNavigation",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "CourtyardNavigation"
+      ]
+    },
+    {
+      "name": "PhysicalContainer_10",
+      "pos": "(12.500, 0.000, 10.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 5,
+      "components": [
+        "Transform",
+        "RandomContainerLoot"
+      ]
+    },
+    {
+      "name": "PhysicalContainer_-18",
+      "pos": "(12.500, 0.000, -18.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 5,
+      "components": [
+        "Transform",
+        "RandomContainerLoot"
+      ]
+    },
+    {
+      "name": "PhysicalContainer_-43",
+      "pos": "(12.500, 0.000, -43.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 5,
+      "components": [
+        "Transform",
+        "RandomContainerLoot"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(9.000, 0.281, 29.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(14.000, 0.274, 22.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(10.000, 0.274, 21.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(17.000, 0.274, 3.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(10.000, 0.381, -7.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(17.000, 0.274, -15.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(7.000, 0.274, -31.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Scrap",
+      "pos": "(17.000, 0.274, -47.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Medkit",
+      "pos": "(15.000, 0.274, 30.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Medkit",
+      "pos": "(9.000, 0.274, -11.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Medkit",
+      "pos": "(18.000, 0.274, -38.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Battery",
+      "pos": "(16.000, 0.274, 24.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "ScatteredFind_Battery",
+      "pos": "(9.000, 0.274, -24.000)",
+      "scale": "(0.200, 0.150, 0.160)",
+      "children": 0,
+      "components": [
+        "Transform",
+        "MeshFilter",
+        "BoxCollider",
+        "MeshRenderer",
+        "Rigidbody",
+        "PhysicalRummageItem"
+      ]
+    },
+    {
+      "name": "TradePoint",
+      "pos": "(9.000, 0.000, 25.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 2,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "PoliceHidingPlaces",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 3,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "FoodAndBatteryKiosk",
+      "pos": "(17.000, -0.026, 26.800)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 9,
+      "components": [
+        "Transform"
+      ]
+    },
+    {
+      "name": "NightStreetLights",
+      "pos": "(0.000, 0.000, 0.000)",
+      "scale": "(1.000, 1.000, 1.000)",
+      "children": 14,
+      "components": [
+        "Transform"
+      ]
+    }
+  ],
+  "player": "DesktopPlayer",
+  "eye": "(0.000, 1.650, 0.000)",
+  "containers": [
+    {
+      "name": "One_Open_Container",
+      "pos": "(12.500, 0.000, 27.000)"
+    },
+    {
+      "name": "PhysicalContainer_-43",
+      "pos": "(12.500, 0.000, -43.000)"
+    },
+    {
+      "name": "PhysicalContainer_-18",
+      "pos": "(12.500, 0.000, -18.000)"
+    },
+    {
+      "name": "PhysicalContainer_10",
+      "pos": "(12.500, 0.000, 10.000)"
+    }
+  ],
+  "height": 1.75
+}

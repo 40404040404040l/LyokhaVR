@@ -1,0 +1,66 @@
+{
+  "Status": "passed",
+  "Step": "drop an earlier generation and collect a refill through normal input",
+  "frames": 24920,
+  "Evidence": [
+    {
+      "step": "initial generated rigidbodies and unique ledger IDs",
+      "seed": 1774121354,
+      "batches": [
+        {
+          "z": 27.0,
+          "kinds": [
+            "Scrap",
+            "Can",
+            "Can"
+          ]
+        },
+        {
+          "z": 10.0,
+          "kinds": [
+            "Bottle",
+            "LargeScrap",
+            "Bottle",
+            "Scrap"
+          ]
+        },
+        {
+          "z": -18.0,
+          "kinds": [
+            "Bottle",
+            "Scrap"
+          ]
+        },
+        {
+          "z": -43.0,
+          "kinds": [
+            "Can",
+            "Bottle",
+            "Can",
+            "LargeScrap"
+          ]
+        }
+      ]
+    },
+    {
+      "step": "full sixty seconds and independent containers",
+      "elapsed": 60.8535233,
+      "newIds": [
+        "item-27",
+        "item-28"
+      ],
+      "kinds": [
+        "Scrap",
+        "Bottle"
+      ],
+      "secondRemaining": 14.150646813795902
+    },
+    {
+      "step": "drop an earlier generation and collect a refill through normal input",
+      "id": "item-27",
+      "frames": 24920
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

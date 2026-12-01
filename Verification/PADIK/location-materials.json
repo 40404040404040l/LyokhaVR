@@ -1,0 +1,7213 @@
+[
+  {
+    "name": "3DModel_Custom.001",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "3DModel_Custom.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "3DModel_Custom_Displacement.jpg.001"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "3DModel_Custom_Roughness.jpg.001"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      }
+    ]
+  },
+  {
+    "name": "6A_Plastic_Glossy_mqm",
+    "color": [
+      0.0290993619710207,
+      0.005206975620239973,
+      0.0011555737582966685,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map.001"
+      },
+      {
+        "type": "UVMAP",
+        "name": "UV Map.002"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output.002"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF.002",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "GROUP:Texture Diffuse"
+          ],
+          "Metallic": [
+            "GROUP:Metallic"
+          ],
+          "Roughness": [
+            "GROUP:Texture Roughness"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ],
+          "Specular IOR Level": [
+            "GROUP:Specular"
+          ],
+          "Specular Tint": [
+            "MIX:Result"
+          ],
+          "Anisotropic": [
+            "GROUP:Anisotropic"
+          ],
+          "Anisotropic Rotation": [
+            "GROUP:Anisotropic Rotation"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group.007"
+      },
+      {
+        "type": "GROUP",
+        "name": "Group.006"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.001"
+      }
+    ]
+  },
+  {
+    "name": "6G_Ceramic_Glazed_mqm",
+    "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map.001"
+      },
+      {
+        "type": "UVMAP",
+        "name": "UV Map.002"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output.002"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF.002",
+        "inputs": {
+          "Base Color": [
+            0.7800000309944153,
+            0.6600000262260437,
+            0.6600000262260437,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Metallic": [
+            "GROUP:Metallic"
+          ],
+          "Roughness": [
+            "GROUP:Texture Roughness"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ],
+          "Specular IOR Level": [
+            "GROUP:Specular"
+          ],
+          "Specular Tint": [
+            "MIX:Result"
+          ],
+          "Anisotropic": [
+            "GROUP:Anisotropic"
+          ],
+          "Anisotropic Rotation": [
+            "GROUP:Anisotropic Rotation"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group.006"
+      },
+      {
+        "type": "GROUP",
+        "name": "Group.007"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.002"
+      }
+    ]
+  },
+  {
+    "name": "Alu. Powder Coat",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp.001"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp.002"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping.001"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate.001"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.05728204548358917,
+            0.05728204548358917,
+            0.05728204548358917,
+            1.0
+          ],
+          "Metallic": 0.800000011920929,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Metallic": [
+            "VALTORGB:Color"
+          ],
+          "Roughness": [
+            "MIX:Result"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ],
+          "Specular Tint": [
+            "MIX:Result"
+          ]
+        }
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.002"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.003"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.004"
+      }
+    ]
+  },
+  {
+    "name": "bed",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "bed_albedo.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "bed_metallic.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "bed_roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "bed_normal.jpg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Big Trashbins 1",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Big Trashbins 1 Diffuse"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Big Trashbins 1 Normal v2"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      }
+    ]
+  },
+  {
+    "name": "Concrete",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "SEPARATE_COLOR:Blue"
+          ],
+          "Roughness": [
+            "SEPARATE_COLOR:Green"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Image_8"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Image_10"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Image_9"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Image_11"
+      }
+    ]
+  },
+  {
+    "name": "covered_car",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "covered_car_diff.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "covered_car_metal.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "covered_car_rough.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "covered_car_nor_gl.png"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      }
+    ]
+  },
+  {
+    "name": "Cracked asphalt road",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "normal map.jpg.003"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.8999999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ],
+          "Specular IOR Level": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "cracked-asphalt-road diffuse.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.006",
+        "image": "cracked-asphalt-road specular.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.007",
+        "image": "cracked-asphalt-road rough.jpg.001"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "cracked-asphalt-road bump.jpg.001"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "cracked-asphalt-road height.jpg"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      }
+    ]
+  },
+  {
+    "name": "Debris of bricks and a wall",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Lowpoly substance texture_Cracked wall_BaseColor.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Lowpoly substance texture_Cracked wall_Metallic.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Lowpoly substance texture_Cracked wall_Roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "Lowpoly substance texture_Cracked wall_Normal.jpg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "BSDF_DIFFUSE",
+        "name": "Диффузный BSDF"
+      },
+      {
+        "type": "GAMMA",
+        "name": "Гамма"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Изображение-текстура.002",
+        "image": "Ruins_bake_ao.jpg"
+      },
+      {
+        "type": "MIX_SHADER",
+        "name": "Микс-шейдер"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Dots Stroke",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output.001"
+      },
+      {
+        "type": "BSDF_DIFFUSE",
+        "name": "Diffuse BSDF"
+      }
+    ]
+  },
+  {
+    "name": "Dumpster PBR atlas",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "SEPARATE_COLOR:Blue"
+          ],
+          "Roughness": [
+            "SEPARATE_COLOR:Green"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Image_0.001"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Image_2.001"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Image_1.001"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Image_2.001"
+      }
+    ]
+  },
+  {
+    "name": "Fence",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Fence_Height.jpg.001"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Fence_Base_color.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Fence_Metallic.png.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Fence_Roughness.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "Fence_Normal_OpenGL.jpg.001"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8000074625015259,
+            0.15985725820064545,
+            0.0008845655247569084,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.005",
+        "image": "Fence_Mixed_AO.jpg.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      }
+    ]
+  },
+  {
+    "name": "Garbage_pile_in_the_corner.1001",
+    "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.9292893409729004,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "INVERT:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Garbage_pile_in_the_corner_normal.1001.jpeg"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "RGBTOBW",
+        "name": "RGB to BW"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Garbage_pile_in_the_corner_diffuse.1001.jpeg"
+      },
+      {
+        "type": "INVERT",
+        "name": "Invert Color"
+      }
+    ]
+  },
+  {
+    "name": "Gate",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Checker_Height.jpg"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Checker_Base_color.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Checker_Metallic.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Checker_Roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "Checker_Normal_OpenGL.jpg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.005",
+        "image": "Checker_Mixed_AO.jpg"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      }
+    ]
+  },
+  {
+    "name": "Green Used Metal",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Metallic": [
+            "INVERT:Color"
+          ],
+          "Roughness": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "TEX_VORONOI",
+        "name": "Voronoi Texture"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.001"
+      },
+      {
+        "type": "TEX_VORONOI",
+        "name": "Voronoi Texture.001"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.001"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp.002"
+      },
+      {
+        "type": "INVERT",
+        "name": "Invert Color"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Keyhole",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 1.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {}
+      }
+    ]
+  },
+  {
+    "name": "Kitchen Garbage Container",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 1.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "3DModel.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Long Trash Bag Pile",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.34545454382896423,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Long Trash Bag Pile Diffuse"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Long Trash Bag Pile Normal"
+      }
+    ]
+  },
+  {
+    "name": "Material",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8000156879425049,
+            0.0,
+            0.009665385819971561,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Material.001",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 1.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Старая фасадная стена с окнами.png"
+      }
+    ]
+  },
+  {
+    "name": "Material.002",
+    "color": [
+      0.6229000091552734,
+      0.7045000195503235,
+      0.18950000405311584,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.02344343811273575,
+            0.050760433077812195,
+            0.017926467582583427,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.8909090757369995,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {}
+      }
+    ]
+  },
+  {
+    "name": "Material.003",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.0,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.6151788830757141,
+            0.43302881717681885,
+            0.12987089157104492,
+            1.0
+          ],
+          "Emission Strength": 171.79998779296875
+        },
+        "links": {
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "TEX_GRADIENT",
+        "name": "Gradient Texture"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp"
+      },
+      {
+        "type": "TEX_WAVE",
+        "name": "Wave Texture"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "VALUE",
+        "name": "Value"
+      }
+    ]
+  },
+  {
+    "name": "Material.004",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Состаренный фасад с арочным прох"
+      }
+    ]
+  },
+  {
+    "name": "Material.005",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Material.006",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Старинный фасад с потёртой две"
+      }
+    ]
+  },
+  {
+    "name": "Material.007",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Обветшалый фасад советской мног"
+      }
+    ]
+  },
+  {
+    "name": "Material.008",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Обветшалый советский фасад с пу"
+      }
+    ]
+  },
+  {
+    "name": "Material.009",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.3954545557498932,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "BRIGHTCONTRAST:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Normal.tif.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Color.jpg.001"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "COMBXYZ",
+        "name": "Combine XYZ"
+      },
+      {
+        "type": "BRIGHTCONTRAST",
+        "name": "Brightness/Contrast"
+      }
+    ]
+  },
+  {
+    "name": "Material.010",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Material.001_Metallic.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Material.001_Roughness.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "Material.001_Normal.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.006",
+        "image": "Material.001_Mixed_AO.jpg.001"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Material.001_Height.jpg.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Material.001_Base_color.jpg.001"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.39520543813705444,
+            0.2641507089138031,
+            0.8000000715255737,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.005",
+        "image": "92-928536_dirt-texture-png.png"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping.001"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate.001"
+      }
+    ]
+  },
+  {
+    "name": "Old green rusty metal",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Roughness": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "green rusty metal rough.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "green rusty metal diffuse.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "green rusty metal bump.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "normal map.jpg.001"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "green rusty metal height.jpg"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp.001"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "ColorRamp"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      }
+    ]
+  },
+  {
+    "name": "PX_Trash_Heap_02_LOD0",
+    "color": [
+      0.5879999995231628,
+      0.5879999995231628,
+      0.5879999995231628,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "PX_Trash_Heap_02_albedo.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "PX_Trash_Heap_02_roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "PX_Trash_Heap_02_normal_LOD0.jpg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "PX_Trash_Heap_02_displacement.jpg"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      }
+    ]
+  },
+  {
+    "name": "scan texture",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX:Result"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "bucket01_basecolor.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "bucket01_roughness.jpeg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "bucket01_normal.jpeg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "bucket01_ao.jpg"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "MIX",
+        "name": "Mix"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Stainless Steel",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.5271145105361938,
+            0.5271146893501282,
+            0.5271151661872864,
+            1.0
+          ],
+          "Metallic": 1.0,
+          "Roughness": 0.1502590775489807,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "stainless_steel_02_color.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "stainless_steel_02_metallic.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "stainless_steel_02_roughness.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "stainless_steel_02_normal.jpg"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "COMBXYZ",
+        "name": "Combine XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.004",
+        "image": "stainless_steel_02_height.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Steel",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "SEPARATE_COLOR:Blue"
+          ],
+          "Roughness": [
+            "SEPARATE_COLOR:Green"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Image_4"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Image_6"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Image_5"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Image_7"
+      }
+    ]
+  },
+  {
+    "name": "tire_r13_01",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "old_tyre_diff.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "old_tyre_rough.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "old_tyre_nor_gl.png"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      }
+    ]
+  },
+  {
+    "name": "Trashbag",
+    "color": [
+      0.01042733620852232,
+      0.01042733620852232,
+      0.01042733620852232,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.36399999260902405,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "GROUP",
+        "name": "Group"
+      }
+    ]
+  },
+  {
+    "name": "Wall",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Metallic": [
+            "SEPARATE_COLOR:Blue"
+          ],
+          "Roughness": [
+            "SEPARATE_COLOR:Green"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "GROUP",
+        "name": "Group"
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "Image_0"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "Image_2"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "Image_1"
+      },
+      {
+        "type": "SEPARATE_COLOR",
+        "name": "Separate Color.001"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "Image_3"
+      }
+    ]
+  },
+  {
+    "name": "worn_plaster_wall",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Emission Strength": 1.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "NORMAL_MAP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "worn_plaster_wall_disp.jpg"
+      },
+      {
+        "type": "DISPLACEMENT",
+        "name": "Displacement"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "worn_plaster_wall_diff.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.002",
+        "image": "worn_plaster_wall_rough.png"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.003",
+        "image": "worn_plaster_wall_nor_gl.png"
+      },
+      {
+        "type": "NORMAL_MAP",
+        "name": "Normal Map"
+      },
+      {
+        "type": "MAPPING",
+        "name": "Mapping"
+      },
+      {
+        "type": "REROUTE",
+        "name": "Reroute"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame"
+      },
+      {
+        "type": "FRAME",
+        "name": "Frame.001"
+      }
+    ]
+  },
+  {
+    "name": "Баночное стекло",
+    "color": [
+      0.7799999713897705,
+      0.9200000166893005,
+      0.7400000095367432,
+      0.17000000178813934
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.7799999713897705,
+            0.9200000166893005,
+            0.7400000095367432,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.11999999731779099,
+          "Alpha": 0.04800000041723251,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Бесцветная бутылка",
+    "color": [
+      0.6899999976158142,
+      0.7799999713897705,
+      0.7099999785423279,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.6899999976158142,
+            0.7799999713897705,
+            0.7099999785423279,
+            1.0
+          ],
+          "Metallic": 0.25,
+          "Roughness": 0.1599999964237213,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Какао",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Печенье",
+    "color": [
+      0.6200000047683716,
+      0.3700000047683716,
+      0.14000000059604645,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.6200000047683716,
+            0.3700000047683716,
+            0.14000000059604645,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Сок апельсиновый",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Сок яблочный",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Соль",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Чай с жасмином",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Чай с самоваром",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Боковая печать Печать • Шоколад",
+    "color": [
+      0.3199999928474426,
+      0.1120000034570694,
+      0.04600000008940697,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.3199999928474426,
+            0.1120000034570694,
+            0.04600000008940697,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Бумага",
+    "color": [
+      0.9399999976158142,
+      0.8999999761581421,
+      0.7400000095367432,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.9399999976158142,
+            0.8999999761581421,
+            0.7400000095367432,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Бумажный скотч",
+    "color": [
+      0.6100000143051147,
+      0.4300000071525574,
+      0.25,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.6100000143051147,
+            0.4300000071525574,
+            0.25,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Драже 0",
+    "color": [
+      0.8199999928474426,
+      0.09000000357627869,
+      0.11999999731779099,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8199999928474426,
+            0.09000000357627869,
+            0.11999999731779099,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Драже 1",
+    "color": [
+      0.9399999976158142,
+      0.6499999761581421,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.9399999976158142,
+            0.6499999761581421,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Драже 2",
+    "color": [
+      0.12999999523162842,
+      0.4699999988079071,
+      0.7599999904632568,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.12999999523162842,
+            0.4699999988079071,
+            0.7599999904632568,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Драже 3",
+    "color": [
+      0.3199999928474426,
+      0.6499999761581421,
+      0.15000000596046448,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.3199999928474426,
+            0.6499999761581421,
+            0.15000000596046448,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Драже 4",
+    "color": [
+      0.8299999833106995,
+      0.25999999046325684,
+      0.5099999904632568,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8299999833106995,
+            0.25999999046325684,
+            0.5099999904632568,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Зернистый бетон • порог",
+    "color": [
+      0.3199999928474426,
+      0.30000001192092896,
+      0.25999999046325684,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.3199999928474426,
+            0.30000001192092896,
+            0.25999999046325684,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.8600000143051147,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Кармин",
+    "color": [
+      0.47999998927116394,
+      0.035999998450279236,
+      0.019999999552965164,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.47999998927116394,
+            0.035999998450279236,
+            0.019999999552965164,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Картон крафт",
+    "color": [
+      0.46000000834465027,
+      0.2849999964237213,
+      0.14499999582767487,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.46000000834465027,
+            0.2849999964237213,
+            0.14499999582767487,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Кремовая эмаль • локальные сколы",
+    "color": [
+      0.7200000286102295,
+      0.6100000143051147,
+      0.4300000071525574,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.7200000286102295,
+            0.6100000143051147,
+            0.4300000071525574,
+            1.0
+          ],
+          "Metallic": 0.3100000023841858,
+          "Roughness": 0.6000000238418579,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.001"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.002"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Лампа",
+    "color": [
+      0.9800000190734863,
+      0.8399999737739563,
+      0.5400000214576721,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.9800000190734863,
+            0.8399999737739563,
+            0.5400000214576721,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            0.8399999737739563,
+            0.5699999928474426,
+            1.0
+          ],
+          "Emission Strength": 3.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Огурчики",
+    "color": [
+      0.2199999988079071,
+      0.28999999165534973,
+      0.03500000014901161,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.2199999988079071,
+            0.28999999165534973,
+            0.03500000014901161,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 0",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag0.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 1",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag1.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 10",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag10.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 11",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag11.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 2",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag2.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 3",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag3.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 4",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag4.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 5",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag5.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 6",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag6.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 7",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag7.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 8",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag8.png"
+      }
+    ]
+  },
+  {
+    "name": "Оранжевый ценник 9",
+    "color": [
+      0.8999999761581421,
+      0.17000000178813934,
+      0.029999999329447746,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.8999999761581421,
+            0.17000000178813934,
+            0.029999999329447746,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.550000011920929,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "tag9.png"
+      }
+    ]
+  },
+  {
+    "name": "Охра",
+    "color": [
+      0.9399999976158142,
+      0.47999998927116394,
+      0.05999999865889549,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.9399999976158142,
+            0.47999998927116394,
+            0.05999999865889549,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.1599999964237213,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Оцинкованная сталь",
+    "color": [
+      0.4699999988079071,
+      0.5,
+      0.4699999988079071,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.4699999988079071,
+            0.5,
+            0.4699999988079071,
+            1.0
+          ],
+          "Metallic": 0.8299999833106995,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Оцинковка • окисление",
+    "color": [
+      0.38999998569488525,
+      0.41999998688697815,
+      0.4000000059604645,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.38999998569488525,
+            0.41999998688697815,
+            0.4000000059604645,
+            1.0
+          ],
+          "Metallic": 0.3100000023841858,
+          "Roughness": 0.6000000238418579,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.001"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.002"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Водка",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p9.png"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Горошек",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Какао",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p3.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Лимонад",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p10.png"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Минеральная вода",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p11.png"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Печенье",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p2.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Пиво",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p8.png"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Сок апельсиновый",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p7.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Сок яблочный",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p6.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Соль",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p5.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Чай с жасмином",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p0.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Чай с самоваром",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p1.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Печать • Шоколад",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "MIX_RGB:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p14.png"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "MIX_RGB",
+        "name": "Mix (Legacy)"
+      }
+    ]
+  },
+  {
+    "name": "Помидоры",
+    "color": [
+      0.6700000166893005,
+      0.0949999988079071,
+      0.03500000014901161,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.6700000166893005,
+            0.0949999988079071,
+            0.03500000014901161,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Ситец • полоска и цветы",
+    "color": [
+      0.6499999761581421,
+      0.4000000059604645,
+      0.28999999165534973,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.6499999761581421,
+            0.4000000059604645,
+            0.28999999165534973,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "curtain.png"
+      }
+    ]
+  },
+  {
+    "name": "Стекло",
+    "color": [
+      0.7099999785423279,
+      0.8999999761581421,
+      0.8999999761581421,
+      0.11999999731779099
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.7099999785423279,
+            0.8999999761581421,
+            0.8999999761581421,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.11999999731779099,
+          "Alpha": 0.04800000041723251,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Сушки пшеничные",
+    "color": [
+      0.7400000095367432,
+      0.4300000071525574,
+      0.17000000178813934,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.7400000095367432,
+            0.4300000071525574,
+            0.17000000178813934,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Какао",
+    "color": [
+      0.7568628191947937,
+      0.37254902720451355,
+      0.20784315466880798,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Печенье",
+    "color": [
+      0.9019608497619629,
+      0.5843137502670288,
+      0.20784315466880798,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Сок апельсиновый",
+    "color": [
+      0.9764706492424011,
+      0.8823530077934265,
+      0.686274528503418,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Сок яблочный",
+    "color": [
+      0.9647059440612793,
+      0.874509871006012,
+      0.6823529601097107,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Соль",
+    "color": [
+      0.6470588445663452,
+      0.6784313917160034,
+      0.7647059559822083,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Чай с жасмином",
+    "color": [
+      0.3529411852359772,
+      0.45098042488098145,
+      0.2196078598499298,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Чай с самоваром",
+    "color": [
+      0.6196078658103943,
+      0.09019608050584793,
+      0.08627451211214066,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Торец • Шоколад",
+    "color": [
+      0.6274510025978088,
+      0.29411765933036804,
+      0.16470588743686676,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • floor",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "floor.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "floor-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • metal",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.7799999713897705,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "metal.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "metal-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • plastic",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "plastic.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "plastic-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • roof",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.6800000071525574,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "roof.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "roof-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • rubber",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "rubber.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "rubber-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      }
+    ]
+  },
+  {
+    "name": "Фактура • wood",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.6499999761581421,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "TEX_IMAGE:Color"
+          ],
+          "Roughness": [
+            "TEX_IMAGE:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "wood.jpg"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture.001",
+        "image": "wood-surface.jpg"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      }
+    ]
+  },
+  {
+    "name": "Фанера",
+    "color": [
+      0.4399999976158142,
+      0.25,
+      0.11999999731779099,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.4399999976158142,
+            0.25,
+            0.11999999731779099,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.5,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  },
+  {
+    "name": "Шуршащая плёнка • складки",
+    "color": [
+      0.8500000238418579,
+      0.8299999833106995,
+      0.7099999785423279,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "BSDF_TRANSPARENT",
+        "name": "Transparent BSDF"
+      },
+      {
+        "type": "BSDF_GLOSSY",
+        "name": "Glossy BSDF"
+      },
+      {
+        "type": "MIX_SHADER",
+        "name": "Mix Shader"
+      },
+      {
+        "type": "FRESNEL",
+        "name": "Fresnel"
+      }
+    ]
+  },
+  {
+    "name": "Эмаль • единый физический масштаб",
+    "color": [
+      0.0820000022649765,
+      0.24500000476837158,
+      0.2240000069141388,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.0820000022649765,
+            0.24500000476837158,
+            0.2240000069141388,
+            1.0
+          ],
+          "Metallic": 0.3100000023841858,
+          "Roughness": 0.6000000238418579,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "VALTORGB:Color"
+          ],
+          "Normal": [
+            "BUMP:Normal"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_COORD",
+        "name": "Texture Coordinate"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.001"
+      },
+      {
+        "type": "TEX_NOISE",
+        "name": "Noise Texture.002"
+      },
+      {
+        "type": "SEPXYZ",
+        "name": "Separate XYZ"
+      },
+      {
+        "type": "MATH",
+        "name": "Math"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.001"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.002"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.003"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.004"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.005"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.006"
+      },
+      {
+        "type": "MATH",
+        "name": "Math.007"
+      },
+      {
+        "type": "VALTORGB",
+        "name": "Color Ramp"
+      },
+      {
+        "type": "BUMP",
+        "name": "Bump"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.001",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.002",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.003",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.004",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.005",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.006",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Этикетка • рыбные консервы.007",
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Metallic": 0.0,
+          "Roughness": 0.41999998688697815,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {
+          "Base Color": [
+            "HUE_SAT:Color"
+          ]
+        }
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      },
+      {
+        "type": "TEX_IMAGE",
+        "name": "Image Texture",
+        "image": "p4.png"
+      },
+      {
+        "type": "HUE_SAT",
+        "name": "Hue/Saturation/Value"
+      }
+    ]
+  },
+  {
+    "name": "Янтарное стекло",
+    "color": [
+      0.25,
+      0.09000000357627869,
+      0.017999999225139618,
+      1.0
+    ],
+    "nodes": [
+      {
+        "type": "BSDF_PRINCIPLED",
+        "name": "Principled BSDF",
+        "inputs": {
+          "Base Color": [
+            0.25,
+            0.09000000357627869,
+            0.017999999225139618,
+            1.0
+          ],
+          "Metallic": 0.25,
+          "Roughness": 0.1599999964237213,
+          "Alpha": 1.0,
+          "Emission Color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Emission Strength": 0.0
+        },
+        "links": {}
+      },
+      {
+        "type": "OUTPUT_MATERIAL",
+        "name": "Material Output"
+      }
+    ]
+  }
+]

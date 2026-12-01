@@ -81,10 +81,10 @@ namespace LyokhaVR.Testing
             Check(session.Rules.State.Health==session.Demo.Config.MaxHealth&&session.Rules.State.Inventory.Count==0,"UI use must restore full HP and consume one kit.");Record();
             yield return Shot("desktop-full-heal");
             Step="flashlight real light and charge";
-            yield return Click("ToggleLamp");var charge=session.Rules.State.BatterySeconds;
+            yield return Press(Key.I);yield return Press(Key.F);var charge=session.Rules.State.BatterySeconds;
             yield return new WaitForSeconds(.45f);
-            Check(session.Flashlight.enabled&&session.Rules.State.BatterySeconds<charge-.2f,"Menu toggle must enable actual light and consume real-time charge.");
-            yield return Press(Key.I);yield return Press(Key.F);Check(!session.Rules.State.FlashlightOn,"F must switch lamp off.");Record();
+            Check(session.Flashlight.enabled&&session.Rules.State.BatterySeconds<charge-.2f,"F must enable actual light and consume real-time charge.");
+            yield return Press(Key.F);Check(!session.Rules.State.FlashlightOn,"F must switch lamp off.");Record();
             var battery=session.FindObjects.First(x=>x.Kind==ItemKind.Battery);
             yield return GoTo(battery.Body.position+Vector3.forward*.9f);yield return GrabAndStore(battery);
             yield return Press(Key.I);yield return Click("ItemSlot0");var beforeCharge=session.Rules.State.BatterySeconds;

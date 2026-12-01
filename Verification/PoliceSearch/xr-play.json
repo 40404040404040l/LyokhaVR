@@ -1,0 +1,79 @@
+{
+  "Status": "passed",
+  "Step": "outside all zones loses at deadline",
+  "frames": 30241,
+  "Evidence": [
+    {
+      "step": "warning closes inventory and starts full countdown",
+      "frame": 5678,
+      "phase": "Hiding",
+      "remaining": 29.992533376207575,
+      "occupied": -1,
+      "searched": -1,
+      "warnings": 1,
+      "ending": "None"
+    },
+    {
+      "step": "walk into hiding zone using actual input",
+      "frame": 6429,
+      "phase": "Hiding",
+      "remaining": 27.874437031685375,
+      "occupied": 0,
+      "searched": -1,
+      "warnings": 1,
+      "ending": "None"
+    },
+    {
+      "step": "walk into hiding zone using actual input",
+      "frame": 6576,
+      "phase": "Hiding",
+      "remaining": 27.571389243355952,
+      "occupied": 0,
+      "searched": -1,
+      "warnings": 1,
+      "ending": "None"
+    },
+    {
+      "step": "safe outcome",
+      "frame": 19797,
+      "phase": "Waiting",
+      "remaining": 149.99730828835163,
+      "occupied": 0,
+      "searched": 2,
+      "warnings": 1,
+      "ending": "None"
+    },
+    {
+      "step": "selected hiding zone ends game",
+      "frame": 34641,
+      "phase": "Caught",
+      "remaining": 0.0,
+      "occupied": 0,
+      "searched": 0,
+      "warnings": 2,
+      "ending": "Police"
+    },
+    {
+      "step": "restart through actual UI pointer",
+      "frame": 35386,
+      "phase": "Waiting",
+      "remaining": 178.68546650570352,
+      "occupied": -1,
+      "searched": -1,
+      "warnings": 0,
+      "ending": "None"
+    },
+    {
+      "step": "outside all zones loses at deadline",
+      "frame": 35671,
+      "phase": "Caught",
+      "remaining": 0.0,
+      "occupied": -1,
+      "searched": 2,
+      "warnings": 1,
+      "ending": "Police"
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

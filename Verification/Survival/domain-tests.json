@@ -1,0 +1,335 @@
+{
+  "status": "completed",
+  "duration": 0.47,
+  "summary": {
+    "total": 46,
+    "passed": 46,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "LyokhaVR.Tests.ContainerLootTests.BatchesVaryInCountAndValueAndAreReproducibleWithSeed",
+      "Status": "Passed",
+      "Duration": 0.0259462,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.ContainerLootTests.RefillRequiresFullMinuteOfContinuousEmptinessAndResetsWhenFindReturned",
+      "Status": "Passed",
+      "Duration": 0.0010188,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.ArrestPenaltyCannotMakeCashNegativeAndThresholdIsConfigurable",
+      "Status": "Passed",
+      "Duration": 0.0023359,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.BuyingFoodRequiresGoalAndSpendsMoneyOnlyOnce",
+      "Status": "Passed",
+      "Duration": 0.0021686,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.DistantSearchHasHigherAverageResaleValueThanStartingArea",
+      "Status": "Passed",
+      "Duration": 0.0015929,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FailedTradeDoesNotAdvanceTime",
+      "Status": "Passed",
+      "Duration": 0.0001384,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FineOnlyArrestContinuesPreservesInventoryAndNeverMakesCashNegative",
+      "Status": "Passed",
+      "Duration": 0.0005545,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FinishingExtinguishesFlashlightAndNotifiesObserverWithEnding",
+      "Status": "Passed",
+      "Duration": 0.0004567,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FirstArrestConfiscatesPhoneAdvancesHalfDayAndDoesNotFinish",
+      "Status": "Passed",
+      "Duration": 0.000395,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FlashlightDrainsOnlyWhenOnStopsAtZeroAndBatteryRestoresIt",
+      "Status": "Passed",
+      "Duration": 0.0010576,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.FullHealingOptionCapsAtMaximum",
+      "Status": "Passed",
+      "Duration": 0.0002902,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.HazardsApplyConfiguredDamage(Glass,1)",
+      "Status": "Passed",
+      "Duration": 0.0004127,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.HazardsApplyConfiguredDamage(Needle,2)",
+      "Status": "Passed",
+      "Duration": 7.23E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.HazardsApplyConfiguredDamage(Rat,1)",
+      "Status": "Passed",
+      "Duration": 6.88E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.InvalidFlashlightDeltaCannotIncreaseOrCorruptCharge",
+      "Status": "Passed",
+      "Duration": 0.0001145,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.InventoryCapacityIsSixSlotsAndLargeScrapConsumesTwo",
+      "Status": "Passed",
+      "Duration": 0.0004394,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.KeepingWalletPaysOnceAndPreventsLaterReturn",
+      "Status": "Passed",
+      "Duration": 0.0001731,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.MedkitPreservesFullHealthKitAndThenHealsConfiguredAmount",
+      "Status": "Passed",
+      "Duration": 0.0005504,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.OriginalImmediateContainerEndingCanBeConfigured",
+      "Status": "Passed",
+      "Duration": 0.0001392,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.PhoneAlertsOnlyWhenPickedUpAndHeld",
+      "Status": "Passed",
+      "Duration": 0.0001718,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.RestartClearsAllSessionStateAndRestoresSeededSearches",
+      "Status": "Passed",
+      "Duration": 0.0015576,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.RiskySearchCanApplyRealDamageButStartingSearchIsSafe",
+      "Status": "Passed",
+      "Duration": 0.0001886,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SafeExitBeforeTruckAvoidsContainerEndingAndStayingProducesIt",
+      "Status": "Passed",
+      "Duration": 0.0001701,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SameItemCannotBePickedUpTwiceOrSoldTwice",
+      "Status": "Passed",
+      "Duration": 0.0001625,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SearchProducesOneToThreeUniqueFindsAndExhaustionDoesNotDeleteThem",
+      "Status": "Passed",
+      "Duration": 0.0004718,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SearchSequenceIsReproducibleForTheSameSeed",
+      "Status": "Passed",
+      "Duration": 0.0009676,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SelectedSaleLeavesOtherSameCategoryItemsAndRejectsDuplicate",
+      "Status": "Passed",
+      "Duration": 0.000209,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.SellingOnlyAcceptsTheRequestedCategoryAndDiscoversActualPrices",
+      "Status": "Passed",
+      "Duration": 0.0005641,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.TimeProgressesThroughNightAndNextDayByActions",
+      "Status": "Passed",
+      "Duration": 0.0002678,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.TruckClearsPendingLootResetsSearchAndRetainsInventory",
+      "Status": "Passed",
+      "Duration": 0.0007362,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.UncollectedWalletCanBeRecreatedAfterTruckButCannotBeDuplicated",
+      "Status": "Passed",
+      "Duration": 0.0001308,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.WalletRequiresPossessionAndReturningItProducesJobEnding",
+      "Status": "Passed",
+      "Duration": 0.0001861,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.GameRulesTests.ZeroHealthProducesHealthEndingAndFurtherActionsAreBlocked",
+      "Status": "Passed",
+      "Duration": 0.0001929,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.PoliceSearchTests.FirstWarningAfter180SecondsAllowsFull30Seconds",
+      "Status": "Passed",
+      "Duration": 0.0016464,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.PoliceSearchTests.FoundByPoliceEndsImmediatelyWithoutFineOrTimeSkipAndBlocksActions",
+      "Status": "Passed",
+      "Duration": 0.0007221,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.PoliceSearchTests.InvalidDeltaCannotSkipCountdownAndCaughtCycleStops",
+      "Status": "Passed",
+      "Duration": 0.0001677,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.PoliceSearchTests.RandomDrawIsIndependentOfPlayerAndMatchingZoneLoses",
+      "Status": "Passed",
+      "Duration": 0.0007269,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.PoliceSearchTests.SurvivingKeepsStartToStartCadenceAndAllZonesCanBeDrawn",
+      "Status": "Passed",
+      "Duration": 0.0022101,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.BatteriesReallyOccurInContainerBatchesAtAboutTenPercent",
+      "Status": "Passed",
+      "Duration": 0.000999,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.FoodHealsImmediatelyWithoutEndingAndRejectsFullHealthOrInsufficientMoney",
+      "Status": "Passed",
+      "Duration": 0.0008626,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.FourSirenTypesHaveRandomIntervalsAndOnlyPoliceCanCatch",
+      "Status": "Passed",
+      "Duration": 0.0027693,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.NightStartRealTimeDayCycleAndHungerAreIndependentOfTransactions",
+      "Status": "Passed",
+      "Duration": 0.0003357,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.PoliceDrawIsIndependentOfOccupiedZoneAndFalseAlarmsAreSafeEverywhere",
+      "Status": "Passed",
+      "Duration": 0.0009817,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.ShopBatteryUsesInventoryCapacityUniqueIdAndNormalUse",
+      "Status": "Passed",
+      "Duration": 0.0007996,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.StarvationEndsWithoutArrestAndRestartResetsClocks",
+      "Status": "Passed",
+      "Duration": 0.0002593,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "LyokhaVR.Tests.SurvivalRulesTests.TwelveRealMinutesReturnToNightWhenFoodKeepsPlayerAlive",
+      "Status": "Passed",
+      "Duration": 0.0002843,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

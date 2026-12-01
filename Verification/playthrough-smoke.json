@@ -1,0 +1,42 @@
+{
+  "Mode": "smoke",
+  "Status": "passed",
+  "Step": "search-pickup-drop-repickup-sale",
+  "TravelDistance": 22.6552238,
+  "elapsed": 7.51091862,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "searched-start_bin",
+      "seconds": 3.81678772,
+      "TravelDistance": 8.21217251,
+      "WorldInteractions": 4,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 3,
+      "TotalMinutes": 1005,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery"
+      ]
+    },
+    {
+      "step": "search-pickup-drop-repickup-sale",
+      "seconds": 7.51020145,
+      "TravelDistance": 22.6552238,
+      "WorldInteractions": 6,
+      "Cash": 30,
+      "Health": 5,
+      "UsedSlots": 1,
+      "TotalMinutes": 1025,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Battery"
+      ]
+    }
+  ]
+}

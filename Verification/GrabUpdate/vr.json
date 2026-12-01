@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "frames": 1425,
+  "controllerFrames": 1425,
+  "headsetTested": false,
+  "evidence": [
+    {
+      "test": "VR-door-grip",
+      "before": 0.0,
+      "after": 54.89477
+    },
+    {
+      "test": "XR-door-passage",
+      "position": "(-1.608, 0.037, 2.303)"
+    },
+    {
+      "test": "VR-shop-door",
+      "gripOpens": true,
+      "stickEnters": true,
+      "angle": -86.5727844
+    },
+    {
+      "test": "VR-food",
+      "gripInspects": true,
+      "triggerBuys": true,
+      "price": 20,
+      "healsOnPurchase": false
+    },
+    {
+      "test": "VR-inventory",
+      "foodUseButton": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "Status": "passed",
+  "Step": "walkable hiding place 2",
+  "frames": 28654,
+  "Evidence": [
+    {
+      "step": "walkable hiding place 0",
+      "frame": 5033,
+      "phase": "Waiting",
+      "remaining": 171.15049730974715,
+      "occupied": 0,
+      "searched": -1,
+      "warnings": 0,
+      "ending": "None"
+    },
+    {
+      "step": "walkable hiding place 1",
+      "frame": 9847,
+      "phase": "Waiting",
+      "remaining": 162.83391526457854,
+      "occupied": 1,
+      "searched": -1,
+      "warnings": 0,
+      "ending": "None"
+    },
+    {
+      "step": "walkable hiding place 2",
+      "frame": 32196,
+      "phase": "Waiting",
+      "remaining": 118.79799942183308,
+      "occupied": 2,
+      "searched": -1,
+      "warnings": 0,
+      "ending": "None"
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

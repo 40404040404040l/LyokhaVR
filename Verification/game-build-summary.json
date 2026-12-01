@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "buildId": "build_2c9d6faa9150",
+  "result": "Succeeded",
+  "platform": "StandaloneOSX",
+  "outputPath": "/Users/l40404040404040/Project_inProcess/PlayUnity/LyokhaVR/Build/LyokhaVR.app",
+  "totalSizeBytes": 184986424,
+  "buildTimeMs": 56755,
+  "totalWarnings": 1,
+  "totalErrors": 0
+}

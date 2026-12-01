@@ -43,11 +43,12 @@ namespace LyokhaVR
 
         // Scene-authored unique finds (wallet, batteries and medical supplies) also use the same pickup path.
         public ActionResult SpawnItem(ItemKind kind) => SpawnGroundItem(kind);
+        public bool RemoveGroundItem(string id) => id != null && State.Ground.Remove(id);
 
         public ActionResult SpawnGroundItem(ItemKind kind)
         {
             if (State.IsFinished) return Failed("Игра завершена.");
-            if (kind == ItemKind.Wallet && State.WalletFound) return Failed("Кошелёк уже найден.");
+            if (!config.ContinuousSurvival && kind == ItemKind.Wallet && State.WalletFound) return Failed("Кошелёк уже найден.");
             var item = CreateItem(kind);
             State.Ground.Add(item.Id, item);
             if (kind == ItemKind.Wallet) State.WalletFound = true;
@@ -168,12 +169,27 @@ namespace LyokhaVR
                 State.Health = Math.Min(Math.Max(1, config.MaxHealth), State.Health + healing);
                 result.HealthDelta = State.Health - old;
             }
+            else if (item.IsTrashFood)
+            {
+                int old = State.Health;
+                State.Health = Math.Max(0, State.Health - 1);
+                result.HealthDelta = State.Health - old;
+                result.Message = "Съедено: " + item.Name;
+                if (State.Health == 0) End(Ending.Health);
+            }
+            else if (item.Kind == ItemKind.Food)
+            {
+                if (State.Health >= config.MaxHealth) return Failed("Здоровье уже полное. Еду можно оставить на потом.");
+                int old = State.Health;
+                State.Health = Math.Min(config.MaxHealth, State.Health + Math.Max(1, item.Healing));
+                result.HealthDelta = State.Health - old;
+            }
             else if (item.Kind == ItemKind.Battery)
             {
                 if (State.BatterySeconds >= Math.Max(0, config.BatteryCapacitySeconds)) return Failed("Батарея фонарика полная.");
                 State.BatterySeconds = Math.Min(Math.Max(0, config.BatteryCapacitySeconds), State.BatterySeconds + Math.Max(0, config.BatteryRefillSeconds));
             }
-            else return Failed(item.Kind == ItemKind.Wallet ? "В кошельке есть визитка. Вернуть владельцу или оставить деньги?" : "Эту находку можно продать.");
+            else return Failed(item.Kind == ItemKind.Wallet ? "Достань кошелёк из инвентаря: деньги вытягиваются из него рукой, а возврат — через почтовый ящик." : "Эту находку можно продать.");
             State.InventoryItems.Remove(item);
             result.Items.Add(item);
             return Finish(result);
@@ -260,52 +276,80 @@ namespace LyokhaVR
         public ActionResult ResolveWallet(bool returnToOwner)
         {
             if (State.IsFinished) return Failed("Игра завершена.");
-            if (State.WalletResolved) return Failed("Судьба кошелька уже решена.");
+            if (config.ContinuousSurvival) return Failed("Возьми кошелёк в руку. Купюры можно вытянуть, а кошелёк — вернуть в нужный почтовый ящик.");
+            if (!config.ContinuousSurvival && State.WalletResolved) return Failed("Судьба кошелька уже решена.");
             ItemInstance wallet = null;
             foreach (var item in State.InventoryItems) if (item.Kind == ItemKind.Wallet) { wallet = item; break; }
             if (wallet == null) return Failed("Сначала подбери кошелёк.");
             State.InventoryItems.Remove(wallet);
             State.WalletResolved = true;
-            var result = Success(returnToOwner ? "Владелец благодарит Лёху и предлагает работу и ночлег." : "Деньги из кошелька остались у Лёхи. Визитка потеряна.");
+            var result = Success(returnToOwner ? "Владелец благодарит Лёху и предлагает работу и ночлег." : "Из кошелька получено " + wallet.WalletCash + " руб.");
             result.Items.Add(wallet);
             Advance(config.TradeMinutes, result);
             if (returnToOwner) End(Ending.Job);
-            else { result.CashDelta = Math.Max(0, config.WalletCash); State.Cash += result.CashDelta; }
+            else { result.CashDelta = wallet.WalletCash; State.Cash += result.CashDelta; }
             return Finish(result);
         }
 
+        public ActionResult TakeWalletCash(string id)
+        {
+            if (State.IsFinished) return Failed("Игра завершена.");
+            if (id == null || !State.Ground.TryGetValue(id, out var wallet) || wallet.Kind != ItemKind.Wallet || wallet.WalletReturned)
+                return Failed("Возьми кошелёк в руку.");
+            if (wallet.WalletCashTaken) return Failed("Кошелёк уже пуст.");
+            wallet.WalletCashTaken = true; State.Cash += wallet.WalletCash;
+            var result = Success("Из кошелька получено " + wallet.WalletCash + " руб.");
+            result.CashDelta = wallet.WalletCash; result.Items.Add(wallet); return Finish(result);
+        }
+
+        public ActionResult ReturnWallet(string id, int apartment)
+        {
+            if (State.IsFinished) return Failed("Игра завершена.");
+            if (id == null || !State.Ground.TryGetValue(id, out var wallet) || wallet.Kind != ItemKind.Wallet || wallet.WalletReturned)
+                return Failed("Сначала достань кошелёк из инвентаря.");
+            if (Array.IndexOf(GameConfig.WalletApartments, apartment) < 0 || wallet.OwnerApartment != apartment)
+                return Failed("На кошельке указана квартира " + wallet.OwnerApartment + ".");
+            int reward = wallet.WalletCashTaken ? 0 : Math.Max(0, config.WalletReturnReward);
+            wallet.WalletReturned = true; State.Ground.Remove(id); State.Cash += reward;
+            var result = Success("Кошелёк возвращён в квартиру " + apartment + (reward > 0 ? ". Благодарность: " + reward + " руб." : "."));
+            result.CashDelta = reward; result.Items.Add(wallet); return Finish(result);
+        }
+
+        public ActionResult BuyInventoryProduct(ItemKind kind, string name, int price, int healing = 0)
+        {
+            if (State.IsFinished) return Failed("Игра завершена.");
+            if (kind != ItemKind.Food && kind != ItemKind.Battery) return Failed("Этот товар не продаётся.");
+            price = Math.Max(1, price);
+            if (State.Cash < price) return Failed("Не хватает денег: нужно " + price + " руб.");
+            var definition = new ItemDefinition(kind, name, ItemCategory.Special, 1, 0);
+            if (State.FreeSlots < definition.Slots) return Failed("Нет места в инвентаре.");
+            var item = new ItemInstance("item-" + (++nextItem), definition, healing);
+            State.Cash -= price; State.InventoryItems.Add(item);
+            var result = Success("Куплено: " + name + ". В инвентаре — «Использовать».");
+            result.CashDelta = -price; result.Items.Add(item); return Finish(result);
+        }
+        public ActionResult BuyTicket()
+        {
+            if (State.IsFinished) return Failed("Игра завершена.");
+            int price = Math.Max(1, config.CashGoal);
+            if (State.Cash < price) return Failed("На билет нужно " + price + " руб.");
+            State.Cash -= price;
+            End(Ending.Ticket);
+            return Finish(new ActionResult { Success = true, CashDelta = -price, Message = "Билет домой куплен. Лёха возвращается домой!" });
+        }
         public ActionResult BuyFood()
         {
+            if (config.ContinuousSurvival) return BuyInventoryProduct(ItemKind.Food, "Еда", config.FoodPrice, config.FoodHealing);
             if (State.IsFinished) return Failed("Игра завершена.");
-            if (config.ContinuousSurvival)
-            {
-                if (State.Health >= config.MaxHealth) return Failed("Ты уже сыт: здоровье полное.");
-                int price = Math.Max(1, config.FoodPrice);
-                if (State.Cash < price) return Failed("На еду нужно " + price + " руб.");
-                int before = State.Health;
-                State.Cash -= price; State.Health = Math.Min(config.MaxHealth, State.Health + Math.Max(1, config.FoodHealing));
-                return Finish(new ActionResult { Success = true, CashDelta = -price, HealthDelta = State.Health - before, Message = "Еда съедена. Здоровье +" + (State.Health - before) + "." });
-            }
-            if (State.Cash < Math.Max(1, config.CashGoal)) return Failed("На еду нужно " + Math.Max(1, config.CashGoal) + " ₽. Пока не хватает " + (Math.Max(1, config.CashGoal) - State.Cash) + " ₽.");
+            if (State.Cash < Math.Max(1, config.CashGoal)) return Failed("Не хватает денег на еду.");
             var result = Success("Еда куплена. Сегодня Лёха не останется голодным.");
-            result.CashDelta = -Math.Max(1, config.CashGoal);
-            State.Cash += result.CashDelta;
-            Advance(config.TradeMinutes, result);
-            End(Ending.Food);
-            return Finish(result);
+            result.CashDelta = -Math.Max(1, config.CashGoal); State.Cash += result.CashDelta;
+            Advance(config.TradeMinutes, result); End(Ending.Food); return Finish(result);
         }
-
         public ActionResult BuyBattery()
         {
-            if (State.IsFinished) return Failed("Игра завершена.");
             if (State.BatterySeconds >= config.BatteryCapacitySeconds) return Failed("Фонарик уже полностью заряжен.");
-            int price = Math.Max(1, config.ShopBatteryPrice);
-            if (State.Cash < price) return Failed("На батарейку нужно " + price + " руб.");
-            var battery = CreateItem(ItemKind.Battery);
-            if (State.FreeSlots < battery.Slots) return Failed("Для батарейки нужна свободная ячейка.");
-            State.Cash -= price; State.InventoryItems.Add(battery);
-            var result = Success("Батарейка в кармане. Выбери её и нажми «Использовать».");
-            result.CashDelta = -price; result.Items.Add(battery); return Finish(result);
+            return BuyInventoryProduct(ItemKind.Battery, "Батарейка", config.ShopBatteryPrice);
         }
 
         public ActionResult TickSurvival(double seconds)
@@ -321,7 +365,7 @@ namespace LyokhaVR
             if (ticks <= 0) return new ActionResult { Success = true };
             hungerElapsed -= ticks * Math.Max(1, config.HungerIntervalSeconds); State.Health -= ticks;
             if (State.Health == 0) End(Ending.Health);
-            return Finish(new ActionResult { Success = true, HealthDelta = -ticks, Message = State.Health == 0 ? "Сил больше нет. Лёха не смог продержаться без еды." : "Голод отнимает силы. Купи еду в киоске: здоровье −" + ticks + "." });
+            return Finish(new ActionResult { Success = true, HealthDelta = -ticks, Message = State.Health == 0 ? "Сил больше нет. Лёха не смог продержаться без еды." : "Голод отнимает силы. Купи еду в магазине: здоровье −" + ticks + "." });
         }
 
         public ActionResult EnterContainer()
@@ -360,7 +404,14 @@ namespace LyokhaVR
             return Finish(result);
         }
 
-        private ItemInstance CreateItem(ItemKind kind) => new ItemInstance("item-" + (++nextItem), config.Find(kind));
+        private ItemInstance CreateItem(ItemKind kind)
+        {
+            int minimum = Math.Max(0, config.WalletCash);
+            int maximum = Math.Max(minimum, config.WalletCashMaximum);
+            int cash = kind == ItemKind.Wallet ? minimum + (int)(random.NextDouble() * ((long)maximum - minimum + 1)) : 0;
+            int apartment = kind == ItemKind.Wallet && config.ContinuousSurvival ? GameConfig.WalletApartments[random.Next(GameConfig.WalletApartments.Length)] : 0;
+            return new ItemInstance("item-" + (++nextItem), config.Find(kind), walletCash: cash, ownerApartment: apartment);
+        }
         private ItemInstance FindInventory(string id)
         { foreach (var item in State.InventoryItems) if (item.Id == id) return item; return null; }
         private void Advance(int minutes, ActionResult result)

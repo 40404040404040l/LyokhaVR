@@ -1,0 +1,9 @@
+{
+  "method": "Official XRSimulatedController left thumbstick via InputState.Change and DynamicMoveProvider; no root transform movement in test",
+  "root": "(10.33, -0.16, 29.07)",
+  "height": 1.65,
+  "distanceFromRecordedSpawn": 1.636942,
+  "enabled": true,
+  "isGrounded": false,
+  "AppliedFrames": 15565
+}

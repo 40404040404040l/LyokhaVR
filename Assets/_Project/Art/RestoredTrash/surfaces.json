@@ -1,0 +1,4315 @@
+{
+  "materials": [
+    {
+      "name": "Restored_Material_001_cc2d4352",
+      "source": "Material.001",
+      "baseTexture": null,
+      "color": [
+        0.006512084044516087,
+        0.0065120854414999485,
+        0.006512091029435396,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_001_cc2d4352_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_002_745ae0eb",
+      "source": "Material.002",
+      "baseTexture": null,
+      "color": [
+        0.6634593605995178,
+        0.6634593605995178,
+        0.6634593605995178,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_002_745ae0eb_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_022_f98620f6",
+      "source": "Material.022",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_022_f98620f6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_021_1b072e73",
+      "source": "Material.021",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_021_1b072e73_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_023_e16da30a",
+      "source": "Material.023",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_023_e16da30a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.21166008710861206,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_020_18bd508c",
+      "source": "Material.020",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_020_18bd508c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_026_92c6471d",
+      "source": "Material.026",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_026_92c6471d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_025_e85fe586",
+      "source": "Material.025",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_025_e85fe586_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_027_564848e6",
+      "source": "Material.027",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_027_564848e6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_024_c0a1511e",
+      "source": "Material.024",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_024_c0a1511e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_030_df4d40dc",
+      "source": "Material.030",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_030_df4d40dc_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_029_01f0be10",
+      "source": "Material.029",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_029_01f0be10_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_031_d95cbde0",
+      "source": "Material.031",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_031_d95cbde0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_028_6a23f294",
+      "source": "Material.028",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_028_6a23f294_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_034_b4983d72",
+      "source": "Material.034",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_034_b4983d72_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_033_0e986915",
+      "source": "Material.033",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_033_0e986915_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_035_de4361d5",
+      "source": "Material.035",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_035_de4361d5_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_032_b9dae29d",
+      "source": "Material.032",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_032_b9dae29d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_038_fccbf3e9",
+      "source": "Material.038",
+      "baseTexture": "Textures/Image_2_003_b9865255.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_038_fccbf3e9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_037_6d7b27c8",
+      "source": "Material.037",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_037_6d7b27c8_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_039_0abf9c0f",
+      "source": "Material.039",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_039_0abf9c0f_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_036_60c65b04",
+      "source": "Material.036",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_036_60c65b04_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_042_d7d48861",
+      "source": "Material.042",
+      "baseTexture": "Textures/Image_2_003_b9865255.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_042_d7d48861_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_041_a8e2abd8",
+      "source": "Material.041",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_041_a8e2abd8_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_043_49e10cf2",
+      "source": "Material.043",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_043_49e10cf2_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_040_3a307ee8",
+      "source": "Material.040",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_040_3a307ee8_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_052_e93188b1",
+      "source": "Material.052",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_052_e93188b1_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_051_22ea805e",
+      "source": "Material.051",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_051_22ea805e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_053_36218d4a",
+      "source": "Material.053",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_053_36218d4a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_049_fd707bda",
+      "source": "Material.049",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_049_fd707bda_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_050_687cce47",
+      "source": "Material.050",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_050_687cce47_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_057_fa4e08bd",
+      "source": "Material.057",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_057_fa4e08bd_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_056_300e1305",
+      "source": "Material.056",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_056_300e1305_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_058_62984530",
+      "source": "Material.058",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_058_62984530_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_054_bf1b4ed0",
+      "source": "Material.054",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_054_bf1b4ed0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_055_d45c3f37",
+      "source": "Material.055",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_055_d45c3f37_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_062_3c759b04",
+      "source": "Material.062",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_062_3c759b04_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_061_9fc152ab",
+      "source": "Material.061",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_061_9fc152ab_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_063_01d52f49",
+      "source": "Material.063",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_063_01d52f49_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_059_e38d8912",
+      "source": "Material.059",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_059_e38d8912_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_060_b3b8f1b0",
+      "source": "Material.060",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_060_b3b8f1b0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_067_55fecd24",
+      "source": "Material.067",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_067_55fecd24_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_066_2e89faee",
+      "source": "Material.066",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_066_2e89faee_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_068_2e689b31",
+      "source": "Material.068",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_068_2e689b31_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_064_2b774a3a",
+      "source": "Material.064",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_064_2b774a3a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_065_91425a31",
+      "source": "Material.065",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_065_91425a31_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_072_664a620e",
+      "source": "Material.072",
+      "baseTexture": "Textures/Image_2_003_b9865255.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_072_664a620e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_071_bab46cd9",
+      "source": "Material.071",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_071_bab46cd9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_073_c640e272",
+      "source": "Material.073",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_073_c640e272_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_069_28597151",
+      "source": "Material.069",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_069_28597151_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_070_c28139cf",
+      "source": "Material.070",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_070_c28139cf_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_077_45aea741",
+      "source": "Material.077",
+      "baseTexture": "Textures/Image_2_003_b9865255.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_077_45aea741_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_076_2f576601",
+      "source": "Material.076",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_076_2f576601_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_078_ad6523ac",
+      "source": "Material.078",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_078_ad6523ac_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_074_736d1336",
+      "source": "Material.074",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_074_736d1336_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_075_31267594",
+      "source": "Material.075",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_075_31267594_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_018_55231626",
+      "source": "Material.018",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_018_55231626_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_017_7e9b28af",
+      "source": "Material.017",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_017_7e9b28af_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_019_1d33286d",
+      "source": "Material.019",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_019_1d33286d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.21166008710861206,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_016_63e94deb",
+      "source": "Material.016",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_016_63e94deb_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_045_077b1c79",
+      "source": "Material.045",
+      "baseTexture": "Textures/Image_3_002_a2e598fb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_045_077b1c79_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_047_676cc5df",
+      "source": "Material.047",
+      "baseTexture": "Textures/Image_1_003_12b35fd5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_047_676cc5df_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.30000001192092896,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_046_0f7e3536",
+      "source": "Material.046",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_046_0f7e3536_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22043728828430176,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_048_d757e837",
+      "source": "Material.048",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_048_d757e837_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_Material_044_ce3c9dbb",
+      "source": "Material.044",
+      "baseTexture": "Textures/Image_0_004_80b58501.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_044_ce3c9dbb_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5999999940395355,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_AppleMat_001_73f0eee0",
+      "source": "AppleMat.001",
+      "baseTexture": "Textures/Image_0_001_d532886b.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_AppleMat_001_73f0eee0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.22484493255615234,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_LunchBoxMat_001_f7e6e3da",
+      "source": "LunchBoxMat.001",
+      "baseTexture": "Textures/Image_3_1083cbea.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_LunchBoxMat_001_f7e6e3da_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.6861070394515991,
+      "metallic": 0.8275044560432434
+    },
+    {
+      "name": "Restored_Glass_745b5a48",
+      "source": "Glass",
+      "baseTexture": "Textures/Image_4_001_0d695883.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Glass_745b5a48_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.7620019912719727,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_CorkLabels_4150e0d0",
+      "source": "CorkLabels",
+      "baseTexture": "Textures/Image_0_002_b69cb846.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_CorkLabels_4150e0d0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_BrnGlass_76b32b62",
+      "source": "BrnGlass",
+      "baseTexture": "Textures/Image_2_001_30b0027f.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_BrnGlass_76b32b62_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.7620019912719727,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Syringe___Imported_atlas___correcte_d1971091",
+      "source": "Syringe · Imported atlas / corrected transparency",
+      "baseTexture": "Textures/Image_0_011_a4780931.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Syringe___Imported_atlas___correcte_d1971091_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7286288142204285,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Material_d8169782",
+      "source": "Material",
+      "baseTexture": "Textures/Legacy_Emission_Color.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_d8169782_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.25,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Russkaya___Clear_moulded_glass_79bf5251",
+      "source": "Russkaya · Clear moulded glass",
+      "baseTexture": null,
+      "color": [
+        0.9750000238418579,
+        0.9909999966621399,
+        1.0,
+        1.0
+      ],
+      "normalTexture": "Textures/Russkaya___Normal_1b4ecd1b_Normal.png",
+      "metalSmooth": "Textures/Restored_Russkaya___Clear_moulded_glass_79bf5251_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Russkaya___Inner_clear_glass_95a07a32",
+      "source": "Russkaya · Inner clear glass",
+      "baseTexture": null,
+      "color": [
+        0.9800000190734863,
+        0.9909999966621399,
+        1.0,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Russkaya___Inner_clear_glass_95a07a32_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Russkaya___Printed_paper_label_381eb6b6",
+      "source": "Russkaya · Printed paper label",
+      "baseTexture": "Textures/Russkaya___BaseColor_c68f6896.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Russkaya___Normal_1b4ecd1b_Normal.png",
+      "metalSmooth": "Textures/Restored_Russkaya___Printed_paper_label_381eb6b6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7070110142230988,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Russkaya___Lacquered_metal_closure_353eea3f",
+      "source": "Russkaya · Lacquered metal closure",
+      "baseTexture": "Textures/Russkaya___BaseColor_c68f6896.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Russkaya___Normal_1b4ecd1b_Normal.png",
+      "metalSmooth": "Textures/Restored_Russkaya___Lacquered_metal_closure_353eea3f_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7070110142230988,
+      "metallic": 0.08826594054698944
+    },
+    {
+      "name": "Restored_Material_003_fe34cad6",
+      "source": "Material.003",
+      "baseTexture": null,
+      "color": [
+        0.00748876016587019,
+        0.00748876016587019,
+        0.00748876016587019,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Material_003_fe34cad6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.948598101735115,
+      "metallic": 0.12149500101804733
+    },
+    {
+      "name": "Restored_baton1mat_33a43adc",
+      "source": "baton1mat",
+      "baseTexture": "Textures/Image_0_010_67abf42f.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Image_2_009_3ca7e920_Normal.png",
+      "metalSmooth": "Textures/Restored_baton1mat_33a43adc_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.6169202625751495,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Radio_texture_a616286c",
+      "source": "Radio_texture",
+      "baseTexture": "Textures/Image_0_009_782f40f3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Image_2_008_f7d58e34_Normal.png",
+      "metalSmooth": "Textures/Restored_Radio_texture_a616286c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5950090289115906,
+      "metallic": 0.06625452637672424
+    },
+    {
+      "name": "Restored_M_PL_Film_opaque_dirty_010101_fc11f5e1",
+      "source": "M_PL_Film_opaque_dirty_010101",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Film_opaque_dirty_010101_fc11f5e1_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 1.0,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Film_white_dirty_bag_carrier_t_c042c452",
+      "source": "M_PL_Film_white_dirty_bag_carrier_thanks",
+      "baseTexture": "Textures/bag_carrier_thanks_png_61271c3c.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Film_white_dirty_bag_carrier_t_c042c452_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 1.0,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Clear_pet_clean_818994_0e139161",
+      "source": "M_PL_Clear_pet_clean_818994",
+      "baseTexture": null,
+      "color": [
+        0.8199999928474426,
+        0.8999999761581421,
+        0.949999988079071,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Clear_pet_clean_818994_0e139161_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_print_bot_clearbrook_clean_8856da7e",
+      "source": "M_PL_print_bot_clearbrook_clean",
+      "baseTexture": "Textures/bot_clearbrook_png_3ec54ecb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_bot_clearbrook_clean_8856da7e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.640000008046627,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_LabelBack_clean_619b8c6d",
+      "source": "M_PL_LabelBack_clean",
+      "baseTexture": null,
+      "color": [
+        0.8600000143051147,
+        0.8500000238418579,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_LabelBack_clean_619b8c6d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.1499999761581421,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_plastic_clean_041544_1e6099df",
+      "source": "M_PL_plastic_clean_041544",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_plastic_clean_041544_1e6099df_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5249999910593033,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Liquid_water_8240495b",
+      "source": "M_PL_Liquid_water",
+      "baseTexture": null,
+      "color": [
+        0.9200000166893005,
+        0.9599999785423279,
+        1.0,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Liquid_water_8240495b_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Clear_pet_crushed_818994_fcd4bc23",
+      "source": "M_PL_Clear_pet_crushed_818994",
+      "baseTexture": null,
+      "color": [
+        0.8199999928474426,
+        0.8999999761581421,
+        0.949999988079071,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Clear_pet_crushed_818994_fcd4bc23_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_print_bot_clearbrook_worn_crus_7adca22c",
+      "source": "M_PL_print_bot_clearbrook_worn_crushed",
+      "baseTexture": "Textures/bot_clearbrook_worn_png_8c0d2621.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_bot_clearbrook_worn_crus_7adca22c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.640000008046627,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_LabelBack_crushed_52b5dd6f",
+      "source": "M_PL_LabelBack_crushed",
+      "baseTexture": null,
+      "color": [
+        0.7799999713897705,
+        0.75,
+        0.6600000262260437,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_LabelBack_crushed_52b5dd6f_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.1499999761581421,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_plastic_crushed_041544_d33ef26a",
+      "source": "M_PL_plastic_crushed_041544",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_plastic_crushed_041544_d33ef26a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5249999910593033,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Clear_pet_dirty_818994_ee0935b3",
+      "source": "M_PL_Clear_pet_dirty_818994",
+      "baseTexture": null,
+      "color": [
+        0.8199999928474426,
+        0.8999999761581421,
+        0.949999988079071,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Clear_pet_dirty_818994_ee0935b3_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_print_bot_clearbrook_worn_dirt_d7ee3008",
+      "source": "M_PL_print_bot_clearbrook_worn_dirty",
+      "baseTexture": "Textures/bot_clearbrook_worn_png_8c0d2621.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_bot_clearbrook_worn_dirt_d7ee3008_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.640000008046627,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_LabelBack_dirty_f6d7cf3b",
+      "source": "M_PL_LabelBack_dirty",
+      "baseTexture": null,
+      "color": [
+        0.7400000095367432,
+        0.699999988079071,
+        0.6000000238418579,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_LabelBack_dirty_f6d7cf3b_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.1499999761581421,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Liquid_murky_981e3e07",
+      "source": "M_PL_Liquid_murky",
+      "baseTexture": null,
+      "color": [
+        0.8500000238418579,
+        0.8500000238418579,
+        0.75,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Liquid_murky_981e3e07_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8799999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_Aluminium_c92d0edd",
+      "source": "M_PL_Aluminium",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Aluminium_c92d0edd_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_M_PL_print_can_volt_worn_crushed_3a213289",
+      "source": "M_PL_print_can_volt_worn_crushed",
+      "baseTexture": "Textures/can_volt_worn_png_f06db583.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_can_volt_worn_crushed_3a213289_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7700000032782555,
+      "metallic": 0.6350000232458083
+    },
+    {
+      "name": "Restored_M_CL_Score_c1026089",
+      "source": "M_CL_Score",
+      "baseTexture": null,
+      "color": [
+        0.1599999964237213,
+        0.1599999964237213,
+        0.17000000178813934,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_CL_Score_c1026089_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.6500000059604645,
+      "metallic": 0.8999999761581421
+    },
+    {
+      "name": "Restored_M_PL_Void_53735e7e",
+      "source": "M_PL_Void",
+      "baseTexture": null,
+      "color": [
+        0.00800000037997961,
+        0.00800000037997961,
+        0.008999999612569809,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_Void_53735e7e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.10000002384185791,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_print_can_fizz_clean_4bfb8af7",
+      "source": "M_PL_print_can_fizz_clean",
+      "baseTexture": "Textures/can_fizz_png_509712a8.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_can_fizz_clean_4bfb8af7_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7700000032782555,
+      "metallic": 0.3499999940395355
+    },
+    {
+      "name": "Restored_M_PL_print_can_fizz_worn_crushed_387a871b",
+      "source": "M_PL_print_can_fizz_worn_crushed",
+      "baseTexture": "Textures/can_fizz_worn_png_43896b61.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_can_fizz_worn_crushed_387a871b_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7700000032782555,
+      "metallic": 0.6350000232458083
+    },
+    {
+      "name": "Restored_M_PL_print_can_fizz_worn_dirty_283101da",
+      "source": "M_PL_print_can_fizz_worn_dirty",
+      "baseTexture": "Textures/can_fizz_worn_png_43896b61.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_print_can_fizz_worn_dirty_283101da_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.7700000032782555,
+      "metallic": 0.3499999940395355
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_flat_large_ff9163ef",
+      "source": "M_PL_cardboard_dirty_cb_flat_large",
+      "baseTexture": "Textures/cb_flat_large_png_d94d0fb0.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_flat_large_ff9163ef_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_dirty_cb_flute_dou_8dfdb206",
+      "source": "M_PL_sheet_flute_dirty_cb_flute_double",
+      "baseTexture": "Textures/cb_flute_double_png_7c2ca3bf.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_dirty_cb_flute_dou_8dfdb206_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_flat_medium_a9575e71",
+      "source": "M_PL_cardboard_dirty_cb_flat_medium",
+      "baseTexture": "Textures/cb_flat_medium_png_e5cdc09d.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_flat_medium_a9575e71_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_dirty_cb_flute_65afed98",
+      "source": "M_PL_sheet_flute_dirty_cb_flute",
+      "baseTexture": "Textures/cb_flute_png_e17aa457.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_dirty_cb_flute_65afed98_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_print_cube_cedc9525",
+      "source": "M_PL_cardboard_dirty_cb_print_cube",
+      "baseTexture": "Textures/cb_print_cube_png_ead0daac.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_print_cube_cedc9525_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_print_small_3da383ff",
+      "source": "M_PL_cardboard_dirty_cb_print_small",
+      "baseTexture": "Textures/cb_print_small_png_27889b59.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_print_small_3da383ff_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_kraft_dirty_594627_b20b9219",
+      "source": "M_PL_sheet_kraft_dirty_594627",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_kraft_dirty_594627_b20b9219_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_flat_medium_ccdef2c0",
+      "source": "M_PL_cardboard_clean_cb_flat_medium",
+      "baseTexture": "Textures/cb_flat_medium_png_e5cdc09d.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_flat_medium_ccdef2c0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_clean_cb_flute_9bb71607",
+      "source": "M_PL_sheet_flute_clean_cb_flute",
+      "baseTexture": "Textures/cb_flute_png_e17aa457.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_clean_cb_flute_9bb71607_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_mailer_26e70fc3",
+      "source": "M_PL_cardboard_clean_cb_mailer",
+      "baseTexture": "Textures/cb_mailer_png_abb8eb36.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_mailer_26e70fc3_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_label_clean_cb_label_ade4ba9a",
+      "source": "M_PL_sheet_label_clean_cb_label",
+      "baseTexture": "Textures/cb_label_png_c854256f.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_label_clean_cb_label_ade4ba9a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_print_mediu_f7de49a2",
+      "source": "M_PL_cardboard_clean_cb_print_medium",
+      "baseTexture": "Textures/cb_print_medium_png_c3189be1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_print_mediu_f7de49a2_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_tape_clean_1cfe87f9",
+      "source": "M_PL_sheet_tape_clean",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_tape_clean_1cfe87f9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_print_cube_28b3db54",
+      "source": "M_PL_cardboard_clean_cb_print_cube",
+      "baseTexture": "Textures/cb_print_cube_png_ead0daac.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_print_cube_28b3db54_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_crushed_cb_print_cub_3a09e2b6",
+      "source": "M_PL_cardboard_crushed_cb_print_cube",
+      "baseTexture": "Textures/cb_print_cube_png_ead0daac.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_crushed_cb_print_cub_3a09e2b6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_crushed_cb_flute_8bc1bf7c",
+      "source": "M_PL_sheet_flute_crushed_cb_flute",
+      "baseTexture": "Textures/cb_flute_png_e17aa457.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_crushed_cb_flute_8bc1bf7c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_tape_crushed_42d9e563",
+      "source": "M_PL_sheet_tape_crushed",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_tape_crushed_42d9e563_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_tape_dirty_d0ad1085",
+      "source": "M_PL_sheet_tape_dirty",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_tape_dirty_d0ad1085_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_print_large_97f5acf6",
+      "source": "M_PL_cardboard_clean_cb_print_large",
+      "baseTexture": "Textures/cb_print_large_png_e362524b.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_print_large_97f5acf6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_clean_cb_flute_dou_9b4c4123",
+      "source": "M_PL_sheet_flute_clean_cb_flute_double",
+      "baseTexture": "Textures/cb_flute_double_png_7c2ca3bf.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_clean_cb_flute_dou_9b4c4123_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_tape_clean_cb_tape_fragi_12bed420",
+      "source": "M_PL_sheet_tape_clean_cb_tape_fragile",
+      "baseTexture": "Textures/cb_tape_fragile_png_4a308f00.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_tape_clean_cb_tape_fragi_12bed420_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_print_long_96c553d6",
+      "source": "M_PL_cardboard_dirty_cb_print_long",
+      "baseTexture": "Textures/cb_print_long_png_562ea0da.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_print_long_96c553d6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_label_dirty_cb_label_3517270d",
+      "source": "M_PL_sheet_label_dirty_cb_label",
+      "baseTexture": "Textures/cb_label_png_c854256f.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_label_dirty_cb_label_3517270d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_crushed_cb_print_med_36084824",
+      "source": "M_PL_cardboard_crushed_cb_print_medium",
+      "baseTexture": "Textures/cb_print_medium_png_c3189be1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_crushed_cb_print_med_36084824_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_label_crushed_cb_label_6408b2e1",
+      "source": "M_PL_sheet_label_crushed_cb_label",
+      "baseTexture": "Textures/cb_label_png_c854256f.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_label_crushed_cb_label_6408b2e1_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_cb_print_mediu_85791416",
+      "source": "M_PL_cardboard_dirty_cb_print_medium",
+      "baseTexture": "Textures/cb_print_medium_png_c3189be1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_cb_print_mediu_85791416_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_cb_print_small_d5130ebc",
+      "source": "M_PL_cardboard_clean_cb_print_small",
+      "baseTexture": "Textures/cb_print_small_png_27889b59.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_cb_print_small_d5130ebc_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_crushed_cb_print_sma_33ff7c4a",
+      "source": "M_PL_cardboard_crushed_cb_print_small",
+      "baseTexture": "Textures/cb_print_small_png_27889b59.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_crushed_cb_print_sma_33ff7c4a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_coated_clean_cb_shoebox_fcadf213",
+      "source": "M_PL_sheet_coated_clean_cb_shoebox",
+      "baseTexture": "Textures/cb_shoebox_png_687d6fac.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_coated_clean_cb_shoebox_fcadf213_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_board_clean_777673_0219977c",
+      "source": "M_PL_sheet_board_clean_777673",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_board_clean_777673_0219977c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_board_clean_c0e79693",
+      "source": "M_PL_sheet_board_clean",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_board_clean_c0e79693_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_flute_dirty_cb_flute_fac_fe50755e",
+      "source": "M_PL_sheet_flute_dirty_cb_flute_face",
+      "baseTexture": "Textures/cb_flute_face_png_4f890c5b.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_flute_dirty_cb_flute_fac_fe50755e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_kraft_dirty_291706_ec12207d",
+      "source": "M_PL_sheet_kraft_dirty_291706",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_kraft_dirty_291706_ec12207d_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_cig_paper_tan_dirty_c822ed11",
+      "source": "M_PL_drawn_cig_paper_tan_dirty",
+      "baseTexture": "Textures/cig_paper_tan_png_55a12e20.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cig_paper_tan_dirty_c822ed11_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_filter_end_dirty_9554522f",
+      "source": "M_PL_drawn_filter_end_dirty",
+      "baseTexture": "Textures/filter_end_png_03c06cff.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_filter_end_dirty_9554522f_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_CigChar_75ff1189",
+      "source": "M_PL_CigChar",
+      "baseTexture": null,
+      "color": [
+        0.029999999329447746,
+        0.026000000536441803,
+        0.02199999988079071,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_CigChar_75ff1189_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.10000002384185791,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_cig_ash_dirty_f5351700",
+      "source": "M_PL_drawn_cig_ash_dirty",
+      "baseTexture": "Textures/cig_ash_png_38e88100.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cig_ash_dirty_f5351700_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_cig_paper_white_dirty_8b25703a",
+      "source": "M_PL_drawn_cig_paper_white_dirty",
+      "baseTexture": "Textures/cig_paper_white_png_455fe6c4.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cig_paper_white_dirty_8b25703a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_steel_clean_440203_a702ee5a",
+      "source": "M_PL_steel_clean_440203",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_steel_clean_440203_a702ee5a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4400000094622373,
+      "metallic": 0.3499999940395355
+    },
+    {
+      "name": "Restored_M_PL_drawn_cap_top_red_clean_3a91f307",
+      "source": "M_PL_drawn_cap_top_red_clean",
+      "baseTexture": "Textures/cap_top_red_png_af26a91e.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cap_top_red_clean_3a91f307_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.4000000059604645
+    },
+    {
+      "name": "Restored_M_PL_plastic_clean_747471_cf7e2c16",
+      "source": "M_PL_plastic_clean_747471",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_plastic_clean_747471_cf7e2c16_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5249999910593033,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_steel_clean_021707_097f8d89",
+      "source": "M_PL_steel_clean_021707",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_steel_clean_021707_097f8d89_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4400000094622373,
+      "metallic": 0.3499999940395355
+    },
+    {
+      "name": "Restored_M_PL_drawn_cap_top_green_clean_8ad84b83",
+      "source": "M_PL_drawn_cap_top_green_clean",
+      "baseTexture": "Textures/cap_top_green_png_9a63ec7a.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cap_top_green_clean_8ad84b83_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.4000000059604645
+    },
+    {
+      "name": "Restored_M_PL_steel_clean_543709_ab79e504",
+      "source": "M_PL_steel_clean_543709",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_steel_clean_543709_ab79e504_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4400000094622373,
+      "metallic": 0.3499999940395355
+    },
+    {
+      "name": "Restored_M_PL_drawn_cap_top_gold_clean_4b54e191",
+      "source": "M_PL_drawn_cap_top_gold_clean",
+      "baseTexture": "Textures/cap_top_gold_png_55795c9e.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_cap_top_gold_clean_4b54e191_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.4000000059604645
+    },
+    {
+      "name": "Restored_M_PL_sheet_paper_crushed_pa_letter_c57ba319",
+      "source": "M_PL_sheet_paper_crushed_pa_letter",
+      "baseTexture": "Textures/pa_letter_png_81147994.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_paper_crushed_pa_letter_c57ba319_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_news_dirty_pa_news_front_628a3a02",
+      "source": "M_PL_sheet_news_dirty_pa_news_front",
+      "baseTexture": "Textures/pa_news_front_png_5096c6eb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_news_dirty_pa_news_front_628a3a02_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_news_dirty_pa_news_back_0a483d55",
+      "source": "M_PL_sheet_news_dirty_pa_news_back",
+      "baseTexture": "Textures/pa_news_back_png_6ba8a4e6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_news_dirty_pa_news_back_0a483d55_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_sheet_news_dirty_pa_page_edge_1af1f89e",
+      "source": "M_PL_sheet_news_dirty_pa_page_edge",
+      "baseTexture": "Textures/pa_page_edge_png_a2c7e19b.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_sheet_news_dirty_pa_page_edge_1af1f89e_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_burger_pattern_crushed_09ba7cb1",
+      "source": "M_PL_drawn_burger_pattern_crushed",
+      "baseTexture": "Textures/burger_pattern_png_d1622120.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_burger_pattern_crushed_09ba7cb1_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_burger_logo_dirty_crushe_fa0e2fff",
+      "source": "M_PL_drawn_burger_logo_dirty_crushed",
+      "baseTexture": "Textures/burger_logo_dirty_png_17daf22e.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_burger_logo_dirty_crushe_fa0e2fff_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_board_white_dirty_crushe_10e01538",
+      "source": "M_PL_drawn_board_white_dirty_crushed",
+      "baseTexture": "Textures/board_white_dirty_png_a03af840.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_board_white_dirty_crushe_10e01538_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_coffee_wrap_clean_clean_071196cf",
+      "source": "M_PL_drawn_coffee_wrap_clean_clean",
+      "baseTexture": "Textures/coffee_wrap_clean_png_048b0bf7.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_coffee_wrap_clean_clean_071196cf_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_board_white_clean_2dc5de08",
+      "source": "M_PL_drawn_board_white_clean",
+      "baseTexture": "Textures/board_white_png_f354d387.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_board_white_clean_2dc5de08_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_clean_coffee_sleeve_345a00ed",
+      "source": "M_PL_cardboard_clean_coffee_sleeve",
+      "baseTexture": "Textures/coffee_sleeve_png_a1ed1e08.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_clean_coffee_sleeve_345a00ed_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_plastic_clean_898987_7658bb7c",
+      "source": "M_PL_plastic_clean_898987",
+      "baseTexture": null,
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_plastic_clean_898987_7658bb7c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.5249999910593033,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_coffee_wrap_dirty_crushe_76aef609",
+      "source": "M_PL_drawn_coffee_wrap_dirty_crushed",
+      "baseTexture": "Textures/coffee_wrap_dirty_png_67089176.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_coffee_wrap_dirty_crushe_76aef609_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_crushed_coffee_sleev_8a40c637",
+      "source": "M_PL_cardboard_crushed_coffee_sleeve",
+      "baseTexture": "Textures/coffee_sleeve_png_a1ed1e08.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_crushed_coffee_sleev_8a40c637_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_coffee_wrap_dirty_dirty_614590bb",
+      "source": "M_PL_drawn_coffee_wrap_dirty_dirty",
+      "baseTexture": "Textures/coffee_wrap_dirty_png_67089176.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_coffee_wrap_dirty_dirty_614590bb_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_board_white_dirty_dirty_fedd23d9",
+      "source": "M_PL_drawn_board_white_dirty_dirty",
+      "baseTexture": "Textures/board_white_dirty_png_a03af840.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_board_white_dirty_dirty_fedd23d9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_dirty_coffee_sleeve_a8a62523",
+      "source": "M_PL_cardboard_dirty_coffee_sleeve",
+      "baseTexture": "Textures/coffee_sleeve_png_a1ed1e08.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_dirty_coffee_sleeve_a8a62523_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_lid_coffee_stain_dirty_389727ca",
+      "source": "M_PL_drawn_lid_coffee_stain_dirty",
+      "baseTexture": "Textures/lid_coffee_stain_png_f8a90599.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_lid_coffee_stain_dirty_389727ca_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_fries_carton_dirty_crush_1a8601a0",
+      "source": "M_PL_drawn_fries_carton_dirty_crushed",
+      "baseTexture": "Textures/fries_carton_dirty_png_cc81d9e1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_fries_carton_dirty_crush_1a8601a0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_cardboard_crushed_pizza_atlas__a12691f8",
+      "source": "M_PL_cardboard_crushed_pizza_atlas_dirty",
+      "baseTexture": "Textures/pizza_atlas_dirty_png_ac13d531.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_cardboard_crushed_pizza_atlas__a12691f8_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_soda_wrap_dirty_dirty_c7589baf",
+      "source": "M_PL_drawn_soda_wrap_dirty_dirty",
+      "baseTexture": "Textures/soda_wrap_dirty_png_5d4a71bc.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_soda_wrap_dirty_dirty_c7589baf_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_board_white_dirty_0501f2d7",
+      "source": "M_PL_drawn_board_white_dirty",
+      "baseTexture": "Textures/board_white_png_f354d387.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_board_white_dirty_0501f2d7_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_pet_dirty_929394_ee4e1d49",
+      "source": "M_PL_pet_dirty_929394",
+      "baseTexture": null,
+      "color": [
+        0.9300000071525574,
+        0.9399999976158142,
+        0.949999988079071,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_pet_dirty_929394_ee4e1d49_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.6699999999999999,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_M_PL_drawn_straw_stripes_red_dirty_746aeb06",
+      "source": "M_PL_drawn_straw_stripes_red_dirty",
+      "baseTexture": "Textures/straw_stripes_red_png_bf0d4b89.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_M_PL_drawn_straw_stripes_red_dirty_746aeb06_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.47000000067055225,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Broken_bottle___Refractive_glass__13fef5cc",
+      "source": "Broken bottle · Refractive glass ",
+      "baseTexture": null,
+      "color": [
+        0.8700000047683716,
+        0.9629999995231628,
+        0.925000011920929,
+        1.0
+      ],
+      "normalTexture": "Textures/Image_3_003_114fa187_Normal.png",
+      "metalSmooth": "Textures/Restored_Broken_bottle___Refractive_glass__13fef5cc_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8785352110862732,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Broken_bottle___Refractive_glass_00_53292e21",
+      "source": "Broken bottle · Refractive glass 001",
+      "baseTexture": null,
+      "color": [
+        0.8700000047683716,
+        0.9629999995231628,
+        0.925000011920929,
+        1.0
+      ],
+      "normalTexture": "Textures/Image_3_004_bb960847_Normal.png",
+      "metalSmooth": "Textures/Restored_Broken_bottle___Refractive_glass_00_53292e21_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8785352110862732,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Broken_bottle___Refractive_glass_00_4e0ba728",
+      "source": "Broken bottle · Refractive glass 002",
+      "baseTexture": null,
+      "color": [
+        0.8700000047683716,
+        0.9629999995231628,
+        0.925000011920929,
+        1.0
+      ],
+      "normalTexture": "Textures/Image_3_005_0768e457_Normal.png",
+      "metalSmooth": "Textures/Restored_Broken_bottle___Refractive_glass_00_4e0ba728_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8785352110862732,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_standardSurface2_1001_051ba622",
+      "source": "standardSurface2_1001",
+      "baseTexture": "Textures/Image_0_008_261468fe.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Image_2_007_68c101f2_Normal.png",
+      "metalSmooth": "Textures/Restored_standardSurface2_1001_051ba622_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.25643348693847656,
+      "metallic": 0.0633012130856514
+    },
+    {
+      "name": "Restored_Broken_bottle___Refractive_glass_00_f18f0953",
+      "source": "Broken bottle · Refractive glass 004",
+      "baseTexture": null,
+      "color": [
+        0.8700000047683716,
+        0.9629999995231628,
+        0.925000011920929,
+        1.0
+      ],
+      "normalTexture": "Textures/Image_3_006_522e08ee_Normal.png",
+      "metalSmooth": "Textures/Restored_Broken_bottle___Refractive_glass_00_f18f0953_MetalSmooth.png",
+      "glass": true,
+      "smoothness": 0.8785352110862732,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_blinn8_9341bca0",
+      "source": "blinn8",
+      "baseTexture": "Textures/file4_1b641bf4.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn8_9341bca0_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_blinn3_d848db34",
+      "source": "blinn3",
+      "baseTexture": null,
+      "color": [
+        0.0007950000581331551,
+        0.0008607845520600677,
+        0.0010000000474974513,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn3_d848db34_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_lambert2_15e4b98c",
+      "source": "lambert2",
+      "baseTexture": null,
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_lambert2_15e4b98c_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4472135901451111,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_blinn4_632337dd",
+      "source": "blinn4",
+      "baseTexture": null,
+      "color": [
+        0.007710475008934736,
+        0.008085636422038078,
+        0.00887948926538229,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn4_632337dd_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_blinn5_03a2f38b",
+      "source": "blinn5",
+      "baseTexture": "Textures/file2_cb99b709.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn5_03a2f38b_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_lambert5_a4fad488",
+      "source": "lambert5",
+      "baseTexture": null,
+      "color": [
+        0.08399999886751175,
+        0.08399999886751175,
+        0.08399999886751175,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_lambert5_a4fad488_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4472135901451111,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_blinn2_ad7347c7",
+      "source": "blinn2",
+      "baseTexture": null,
+      "color": [
+        0.00432201661169529,
+        0.004600880667567253,
+        0.005190965719521046,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn2_ad7347c7_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_lambert4_db86a7d9",
+      "source": "lambert4",
+      "baseTexture": null,
+      "color": [
+        0.03999999910593033,
+        0.03999999910593033,
+        0.03999999910593033,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_lambert4_db86a7d9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4472135901451111,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_buttons_23396acb",
+      "source": "buttons",
+      "baseTexture": null,
+      "color": [
+        0.006334343459457159,
+        0.006687138695269823,
+        0.0074336645193398,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_buttons_23396acb_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4472135901451111,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_blinn6_9ab0a7ef",
+      "source": "blinn6",
+      "baseTexture": null,
+      "color": [
+        0.79830002784729,
+        0.8034999966621399,
+        0.814300000667572,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn6_9ab0a7ef_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_blinn7_9e10e7c4",
+      "source": "blinn7",
+      "baseTexture": null,
+      "color": [
+        0.2840000092983246,
+        0.2840000092983246,
+        0.2840000092983246,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_blinn7_9e10e7c4_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.2512328028678894,
+      "metallic": 0.5
+    },
+    {
+      "name": "Restored_lambert6_7a264fb1",
+      "source": "lambert6",
+      "baseTexture": null,
+      "color": [
+        1.0,
+        0.09600001573562622,
+        0.09600001573562622,
+        1.0
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_lambert6_7a264fb1_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.4472135901451111,
+      "metallic": 1.0
+    },
+    {
+      "name": "Restored_trashbag_787383e9",
+      "source": "trashbag",
+      "baseTexture": "Textures/trashbag_diff_png_15ad6057.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/trashbag_nor_gl_png_b6b2b098_Normal.png",
+      "metalSmooth": "Textures/Restored_trashbag_787383e9_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.8231244087219238,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_trashbag_001_40ea3da6",
+      "source": "trashbag.001",
+      "baseTexture": "Textures/trashbag_diff_png_15ad6057.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/trashbag_nor_gl_png_b6b2b098_Normal.png",
+      "metalSmooth": "Textures/Restored_trashbag_001_40ea3da6_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.8231244087219238,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Default_808d7dca",
+      "source": "Default",
+      "baseTexture": "Textures/Image_0_013_658a3879.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": "Textures/Image_2_011_adf6c766_Normal.png",
+      "metalSmooth": "Textures/Restored_Default_808d7dca_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.007674276828765869,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Rubles___100___Prop_Print_e2557db2",
+      "source": "Rubles · 100 · Prop Print",
+      "baseTexture": "Textures/Rubles_100_BaseColor_png_28d11bd0.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Rubles___100___Prop_Print_e2557db2_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.26999998092651367,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Rubles___500___Prop_Print_ad392d2a",
+      "source": "Rubles · 500 · Prop Print",
+      "baseTexture": "Textures/Rubles_500_BaseColor_png_bad32145.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Rubles___500___Prop_Print_ad392d2a_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.26999998092651367,
+      "metallic": 0.0
+    },
+    {
+      "name": "Restored_Rubles___50___Prop_Print_3f225125",
+      "source": "Rubles · 50 · Prop Print",
+      "baseTexture": "Textures/Rubles_50_BaseColor_png_45607913.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": "Textures/Restored_Rubles___50___Prop_Print_3f225125_MetalSmooth.png",
+      "glass": false,
+      "smoothness": 0.26999998092651367,
+      "metallic": 0.0
+    },
+    {
+      "name": "CompleteTrash_067_Layered",
+      "source": "Layered native Blender material CompleteTrash_067",
+      "baseTexture": "Textures/CompleteTrash_067_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_068_Layered",
+      "source": "Layered native Blender material CompleteTrash_068",
+      "baseTexture": "Textures/CompleteTrash_068_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_069_Layered",
+      "source": "Layered native Blender material CompleteTrash_069",
+      "baseTexture": "Textures/CompleteTrash_069_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_070_Layered",
+      "source": "Layered native Blender material CompleteTrash_070",
+      "baseTexture": "Textures/CompleteTrash_070_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_071_Layered",
+      "source": "Layered native Blender material CompleteTrash_071",
+      "baseTexture": "Textures/CompleteTrash_071_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_072_Layered",
+      "source": "Layered native Blender material CompleteTrash_072",
+      "baseTexture": "Textures/CompleteTrash_072_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_073_Layered",
+      "source": "Layered native Blender material CompleteTrash_073",
+      "baseTexture": "Textures/CompleteTrash_073_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_074_Layered",
+      "source": "Layered native Blender material CompleteTrash_074",
+      "baseTexture": "Textures/CompleteTrash_074_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_075_Layered",
+      "source": "Layered native Blender material CompleteTrash_075",
+      "baseTexture": "Textures/CompleteTrash_075_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_076_Layered",
+      "source": "Layered native Blender material CompleteTrash_076",
+      "baseTexture": "Textures/CompleteTrash_076_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_077_Layered",
+      "source": "Layered native Blender material CompleteTrash_077",
+      "baseTexture": "Textures/CompleteTrash_077_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_078_Layered",
+      "source": "Layered native Blender material CompleteTrash_078",
+      "baseTexture": "Textures/CompleteTrash_078_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_079_Layered",
+      "source": "Layered native Blender material CompleteTrash_079",
+      "baseTexture": "Textures/CompleteTrash_079_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_080_Layered",
+      "source": "Layered native Blender material CompleteTrash_080",
+      "baseTexture": "Textures/CompleteTrash_080_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_081_Layered",
+      "source": "Layered native Blender material CompleteTrash_081",
+      "baseTexture": "Textures/CompleteTrash_081_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_082_Layered",
+      "source": "Layered native Blender material CompleteTrash_082",
+      "baseTexture": "Textures/CompleteTrash_082_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_083_Layered",
+      "source": "Layered native Blender material CompleteTrash_083",
+      "baseTexture": "Textures/CompleteTrash_083_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    },
+    {
+      "name": "CompleteTrash_084_Layered",
+      "source": "Layered native Blender material CompleteTrash_084",
+      "baseTexture": "Textures/CompleteTrash_084_Layered.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalTexture": null,
+      "metalSmooth": null,
+      "glass": false,
+      "smoothness": 0.15,
+      "metallic": 0
+    }
+  ],
+  "products": [
+    {
+      "name": "CompleteTrash_000",
+      "sources": [
+        "Cube.001",
+        "Cube"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_001",
+      "sources": [
+        "FoodCan.001_Material.022_0",
+        "FoodCan.001_Material.021_0",
+        "CanCover.001_Material.023_0",
+        "CanCover.001_Material.020_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_002",
+      "sources": [
+        "FoodCan.002_Material.026_0",
+        "FoodCan.002_Material.025_0",
+        "CanCover.002_Material.027_0",
+        "CanCover.002_Material.024_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_003",
+      "sources": [
+        "FoodCan.003_Material.030_0",
+        "FoodCan.003_Material.029_0",
+        "CanCover.004_Material.031_0",
+        "CanCover.004_Material.028_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_004",
+      "sources": [
+        "FoodCan.004_Material.034_0",
+        "FoodCan.004_Material.033_0",
+        "CanCover.005_Material.035_0",
+        "CanCover.005_Material.032_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_005",
+      "sources": [
+        "FoodCan.005_Material.038_0",
+        "FoodCan.005_Material.037_0",
+        "CanCover.006_Material.039_0",
+        "CanCover.006_Material.036_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_006",
+      "sources": [
+        "FoodCan.006_Material.042_0",
+        "FoodCan.006_Material.041_0",
+        "CanCover.007_Material.043_0",
+        "CanCover.007_Material.040_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_007",
+      "sources": [
+        "FoodCan.008_Material.052_0",
+        "FoodCan.008_Material.051_0",
+        "CanCover.009_Material.053_0",
+        "CanCover.009_Material.049_0",
+        "Food.001_Material.050_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_008",
+      "sources": [
+        "FoodCan.009_Material.057_0",
+        "FoodCan.009_Material.056_0",
+        "CanCover.010_Material.058_0",
+        "CanCover.010_Material.054_0",
+        "Food.002_Material.055_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_009",
+      "sources": [
+        "FoodCan.010_Material.062_0",
+        "FoodCan.010_Material.061_0",
+        "CanCover.011_Material.063_0",
+        "CanCover.011_Material.059_0",
+        "Food.003_Material.060_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_010",
+      "sources": [
+        "FoodCan.011_Material.067_0",
+        "FoodCan.011_Material.066_0",
+        "CanCover.012_Material.068_0",
+        "CanCover.012_Material.064_0",
+        "Food.004_Material.065_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_011",
+      "sources": [
+        "FoodCan.012_Material.072_0",
+        "FoodCan.012_Material.071_0",
+        "CanCover.013_Material.073_0",
+        "CanCover.013_Material.069_0",
+        "Food.005_Material.070_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_012",
+      "sources": [
+        "FoodCan.013_Material.077_0",
+        "FoodCan.013_Material.076_0",
+        "CanCover.014_Material.078_0",
+        "CanCover.014_Material.074_0",
+        "Food.006_Material.075_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_013",
+      "sources": [
+        "FoodCan_Material.018_0",
+        "FoodCan_Material.017_0",
+        "CanCover.003_Material.019_0",
+        "CanCover.003_Material.016_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_014",
+      "sources": [
+        "Food_Material.045_0",
+        "FoodCan.007_Material.047_0",
+        "FoodCan.007_Material.046_0",
+        "CanCover.008_Material.048_0",
+        "CanCover.008_Material.044_0"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_015",
+      "sources": [
+        "LunchApple_AppleMat_0"
+      ],
+      "kind": "TrashApple",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_016",
+      "sources": [
+        "LunchApple_LunchBoxMat_0"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_017",
+      "sources": [
+        "Object_101",
+        "Object_100"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_018",
+      "sources": [
+        "Object_104",
+        "Object_103"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_019",
+      "sources": [
+        "Object_107",
+        "Object_106"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_020",
+      "sources": [
+        "Object_11",
+        "Object_10"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_021",
+      "sources": [
+        "Object_110",
+        "Object_109"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_022",
+      "sources": [
+        "Object_14",
+        "Object_13"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_023",
+      "sources": [
+        "Object_17",
+        "Object_16"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_024",
+      "sources": [
+        "Object_2"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_025",
+      "sources": [
+        "Object_20",
+        "Object_19"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_026",
+      "sources": [
+        "Object_23",
+        "Object_22"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_027",
+      "sources": [
+        "Object_26",
+        "Object_25"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_028",
+      "sources": [
+        "Object_29",
+        "Object_28"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_029",
+      "sources": [
+        "Object_32",
+        "Object_31"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_030",
+      "sources": [
+        "Object_35",
+        "Object_34"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_031",
+      "sources": [
+        "Object_38",
+        "Object_37"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_032",
+      "sources": [
+        "Object_4"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_033",
+      "sources": [
+        "Object_41",
+        "Object_40"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_034",
+      "sources": [
+        "Object_44",
+        "Object_43"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_035",
+      "sources": [
+        "Object_47",
+        "Object_46"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_036",
+      "sources": [
+        "Object_5",
+        "Object_4.001"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_037",
+      "sources": [
+        "Object_50",
+        "Object_49"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_038",
+      "sources": [
+        "Object_53",
+        "Object_52"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_039",
+      "sources": [
+        "Object_56",
+        "Object_55"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_040",
+      "sources": [
+        "Object_59",
+        "Object_58"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_041",
+      "sources": [
+        "Object_62",
+        "Object_61"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_042",
+      "sources": [
+        "Object_65",
+        "Object_64"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_043",
+      "sources": [
+        "Object_68",
+        "Object_67"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_044",
+      "sources": [
+        "Object_71",
+        "Object_70"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_045",
+      "sources": [
+        "Object_74",
+        "Object_73"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_046",
+      "sources": [
+        "Object_77",
+        "Object_76"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_047",
+      "sources": [
+        "Object_8",
+        "Object_7"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_048",
+      "sources": [
+        "Object_8.001",
+        "Object_6",
+        "Object_4.002"
+      ],
+      "kind": "Scrap",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_049",
+      "sources": [
+        "Object_80",
+        "Object_79"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_050",
+      "sources": [
+        "Object_83",
+        "Object_82"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_051",
+      "sources": [
+        "Object_86",
+        "Object_85"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_052",
+      "sources": [
+        "Object_89",
+        "Object_88"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_053",
+      "sources": [
+        "Object_92",
+        "Object_91"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_054",
+      "sources": [
+        "Object_95",
+        "Object_94"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_055",
+      "sources": [
+        "Object_98",
+        "Object_97"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_056",
+      "sources": [
+        "Plane_baton)1)mat_0"
+      ],
+      "kind": "TrashBread",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_057",
+      "sources": [
+        "Radio_Radio_texture_0"
+      ],
+      "kind": "LargeScrap",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_058",
+      "sources": [
+        "SM_PL_Bags_BinBag50L_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Bag"
+    },
+    {
+      "name": "CompleteTrash_059",
+      "sources": [
+        "SM_PL_Bags_CarrierBagEmpty_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Bag"
+    },
+    {
+      "name": "CompleteTrash_060",
+      "sources": [
+        "SM_PL_Bottles_Water500_clean"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_061",
+      "sources": [
+        "SM_PL_Bottles_Water500_crushed"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_062",
+      "sources": [
+        "SM_PL_Bottles_Water500_dirty"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_063",
+      "sources": [
+        "SM_PL_Cans_Energy500_crushed"
+      ],
+      "kind": "Scrap",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_064",
+      "sources": [
+        "SM_PL_Cans_Soda330_clean"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_065",
+      "sources": [
+        "SM_PL_Cans_Soda330_crushed"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_066",
+      "sources": [
+        "SM_PL_Cans_Soda330_dirty"
+      ],
+      "kind": "Can",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_067",
+      "sources": [
+        "SM_PL_Cardboard_FlatBundle_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_068",
+      "sources": [
+        "SM_PL_Cardboard_FlatMedium_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_069",
+      "sources": [
+        "SM_PL_Cardboard_Mailer_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_070",
+      "sources": [
+        "SM_PL_Cardboard_OpenMedium_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_071",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_072",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_073",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_074",
+      "sources": [
+        "SM_PL_Cardboard_ShipLarge_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_075",
+      "sources": [
+        "SM_PL_Cardboard_ShipLong_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_076",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_077",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_078",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_079",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_080",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_081",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_082",
+      "sources": [
+        "SM_PL_Cardboard_ShoeBox_clean"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_083",
+      "sources": [
+        "SM_PL_Cardboard_TornMedium_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_084",
+      "sources": [
+        "SM_PL_Cardboard_WetMedium_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Box"
+    },
+    {
+      "name": "CompleteTrash_085",
+      "sources": [
+        "SM_PL_Debris_CigaretteButtsLot_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_086",
+      "sources": [
+        "SM_PL_Debris_CrownCapsLot_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_087",
+      "sources": [
+        "SM_PL_Paper_BallMedium_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_088",
+      "sources": [
+        "SM_PL_Paper_NewspaperFolded_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_089",
+      "sources": [
+        "SM_PL_Takeout_BurgerBox_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_090",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_clean"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_091",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_092",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_093",
+      "sources": [
+        "SM_PL_Takeout_FriesCarton_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_094",
+      "sources": [
+        "SM_PL_Takeout_PizzaBox_crushed"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_095",
+      "sources": [
+        "SM_PL_Takeout_SodaCup_dirty"
+      ],
+      "kind": "Junk",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_096",
+      "sources": [
+        "defaultMaterial"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_097",
+      "sources": [
+        "defaultMaterial.001"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_098",
+      "sources": [
+        "defaultMaterial.002"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_099",
+      "sources": [
+        "defaultMaterial.003"
+      ],
+      "kind": "Battery",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_100",
+      "sources": [
+        "defaultMaterial.004"
+      ],
+      "kind": "Bottle",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_101",
+      "sources": [
+        "pCube9"
+      ],
+      "kind": "PhoneBox",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_102",
+      "sources": [
+        "polySurface27",
+        "pCube11"
+      ],
+      "kind": "Phone",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_103",
+      "sources": [
+        "polySurface28",
+        "pCube12"
+      ],
+      "kind": "Phone",
+      "category": "Other"
+    },
+    {
+      "name": "CompleteTrash_104",
+      "sources": [
+        "trashbag"
+      ],
+      "kind": "Junk",
+      "category": "Bag"
+    },
+    {
+      "name": "CompleteTrash_105",
+      "sources": [
+        "trashbag.001"
+      ],
+      "kind": "Junk",
+      "category": "Bag"
+    },
+    {
+      "name": "CompleteTrash_106",
+      "sources": [
+        "wallet_closed",
+        "money_from_wallet"
+      ],
+      "kind": "Wallet",
+      "category": "Other"
+    }
+  ],
+  "sourceMeshes": 198,
+  "preservedUV": true
+}

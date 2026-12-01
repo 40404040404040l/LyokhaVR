@@ -1,0 +1,147 @@
+{
+  "scene": "Assets/_Project/Scenes/Preparation.unity",
+  "spawn": {
+    "x": 8.999999,
+    "y": 0.0322013237,
+    "z": 29.9999943
+  },
+  "meshCount": 45,
+  "triangles": 79552,
+  "materials": [
+    {
+      "name": "LadaMaterial",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Material",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Old plaster wall",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "Old plaster wall_BaseColor"
+    },
+    {
+      "name": "Material.006",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "photo_2026-11-02_23-46-56"
+    },
+    {
+      "name": "Old painted wall",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "wall07_diffuse"
+    },
+    {
+      "name": "Material.005",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "photo_2026-11-02_23-33-10"
+    },
+    {
+      "name": "Nostalgic Damaged Wall Paint",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "glossy_paint_green_basecolor"
+    },
+    {
+      "name": "latky_2_final2_u1_v1",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "latky_2_final2_u1_v1_diffuse_3"
+    },
+    {
+      "name": "latky_1_final_u1_v1",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "latky_1_final_u1_v1_diffuse_4a_<UDIM>"
+    },
+    {
+      "name": "large_iron_gate",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "large_iron_gate_diff_8k"
+    },
+    {
+      "name": "Long Trash Bag Pile",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Default OBJ.066",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Concrete Road Block 1",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "tire_r13_01",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "old_tyre_diff_4k"
+    },
+    {
+      "name": "material.005",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "a4bd56a83660de0349e865d4c2af712e_color"
+    },
+    {
+      "name": "Material.004",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Material.003",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "Cracked asphalt road",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "cracked-asphalt-road diffuse"
+    },
+    {
+      "name": "GWC Skip 01",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "GWC Skip 01_Base_Color"
+    },
+    {
+      "name": "Garbage_pile_in_the_corner2.1001",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "Garbage_pile_in_the_corner2_diffuse.1001"
+    },
+    {
+      "name": "OldBench",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": null
+    },
+    {
+      "name": "PX_Trash_Heap_01_LOD0",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "PX_Trash_Heap_01_albedo"
+    },
+    {
+      "name": "PX_Trash_Heap_02_LOD0",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "PX_Trash_Heap_02_albedo"
+    },
+    {
+      "name": "tex_u1_v1",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "tex_u1_v1_diffuse"
+    },
+    {
+      "name": "材质.015",
+      "shader": "Universal Render Pipeline/Lit",
+      "texture": "door4_4_BaseColor"
+    }
+  ],
+  "quality": [
+    "Mobile",
+    "PC"
+  ],
+  "currentQuality": "PC",
+  "pipeline": "PC_RPAsset",
+  "hdr": true,
+  "postProcessing": true,
+  "texturesExtracted": true,
+  "importedTextureCount": 44
+}

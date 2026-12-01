@@ -1,0 +1,149 @@
+{
+  "Mode": "food",
+  "Status": "passed",
+  "Step": "food-ending",
+  "TravelDistance": 416.346527,
+  "elapsed": 132.345825,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "searched-start_bin",
+      "seconds": 5.20293331,
+      "TravelDistance": 8.718751,
+      "WorldInteractions": 4,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 3,
+      "TotalMinutes": 1005,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery"
+      ]
+    },
+    {
+      "step": "searched-start_bags",
+      "seconds": 10.7900143,
+      "TravelDistance": 19.2657433,
+      "WorldInteractions": 6,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 4,
+      "TotalMinutes": 1050,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery",
+        "Can"
+      ]
+    },
+    {
+      "step": "searched-start_box",
+      "seconds": 17.0203323,
+      "TravelDistance": 31.8226662,
+      "WorldInteractions": 9,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 6,
+      "TotalMinutes": 1095,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery",
+        "Can",
+        "Can",
+        "Can"
+      ]
+    },
+    {
+      "step": "searched-middle_bin",
+      "seconds": 39.519146,
+      "TravelDistance": 100.641457,
+      "WorldInteractions": 14,
+      "Cash": 90,
+      "Health": 5,
+      "UsedSlots": 4,
+      "TotalMinutes": 1180,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Battery",
+        "LargeScrap",
+        "Battery"
+      ]
+    },
+    {
+      "step": "replan-after-arrest",
+      "seconds": 51.48983,
+      "TravelDistance": 152.796768,
+      "WorldInteractions": 15,
+      "Cash": 140,
+      "Health": 5,
+      "UsedSlots": 2,
+      "TotalMinutes": 1920,
+      "ArrestCount": 1,
+      "ending": "None",
+      "inventory": [
+        "Battery",
+        "Battery"
+      ]
+    },
+    {
+      "step": "searched-middle_bags",
+      "seconds": 70.53816,
+      "TravelDistance": 210.429047,
+      "WorldInteractions": 17,
+      "Cash": 140,
+      "Health": 5,
+      "UsedSlots": 3,
+      "TotalMinutes": 1965,
+      "ArrestCount": 1,
+      "ending": "None",
+      "inventory": [
+        "Battery",
+        "Battery",
+        "Scrap"
+      ]
+    },
+    {
+      "step": "searched-far_skip",
+      "seconds": 105.16597,
+      "TravelDistance": 321.810883,
+      "WorldInteractions": 21,
+      "Cash": 180,
+      "Health": 5,
+      "UsedSlots": 5,
+      "TotalMinutes": 2030,
+      "ArrestCount": 1,
+      "ending": "None",
+      "inventory": [
+        "Battery",
+        "Battery",
+        "LargeScrap",
+        "Scrap"
+      ]
+    },
+    {
+      "step": "food-ending",
+      "seconds": 132.344879,
+      "TravelDistance": 416.346527,
+      "WorldInteractions": 23,
+      "Cash": 55,
+      "Health": 5,
+      "UsedSlots": 2,
+      "TotalMinutes": 2070,
+      "ArrestCount": 1,
+      "ending": "Food",
+      "inventory": [
+        "Battery",
+        "Battery"
+      ]
+    }
+  ]
+}

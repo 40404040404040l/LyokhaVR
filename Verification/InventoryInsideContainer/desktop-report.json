@@ -1,0 +1,68 @@
+{
+  "Status": "passed",
+  "Step": "store held find inside container with E",
+  "frames": 4074,
+  "Evidence": [
+    {
+      "step": "click to capture controls",
+      "frame": 4494,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "click to capture controls",
+      "frame": 4642,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "approach with WASD",
+      "frame": 4859,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Cover_Upper",
+      "frame": 5087,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse carry inspect and throw",
+      "frame": 5898,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Cover_Lower",
+      "frame": 6041,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "uncover pre-existing find",
+      "frame": 6917,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Support_Box",
+      "frame": 7182,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Find_Scrap_2",
+      "frame": 8146,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "store held find inside container with E",
+      "frame": 8321,
+      "inventory": 1,
+      "cash": 0
+    }
+  ],
+  "Errors": []
+}

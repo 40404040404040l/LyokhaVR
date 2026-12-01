@@ -1,0 +1,114 @@
+{
+  "Status": "passed",
+  "Step": "main menu teaches all four sirens and new game resets survival",
+  "frames": 14869,
+  "Evidence": [
+    {
+      "step": "night start and actual flashlight input",
+      "scene": "CourtyardDesktop",
+      "frame": 1906,
+      "health": 5,
+      "cash": 0
+    },
+    {
+      "step": "real hunger boundary and dawn lighting",
+      "scene": "CourtyardDesktop",
+      "frame": 2332,
+      "health": 4,
+      "cash": 0
+    },
+    {
+      "step": "walk to distinct kiosk using WASD or left stick",
+      "scene": "CourtyardDesktop",
+      "frame": 3552,
+      "health": 5,
+      "cash": 35
+    },
+    {
+      "step": "purchased battery drop real pickup and use",
+      "scene": "CourtyardDesktop",
+      "frame": 5524,
+      "health": 5,
+      "cash": 35
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Traffic",
+      "searched": -1,
+      "remaining": 177.25759142914629,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Traffic",
+      "searched": -1,
+      "remaining": 180.98007221559465,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Traffic",
+      "searched": -1,
+      "remaining": 265.31897131362393,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Fire",
+      "searched": -1,
+      "remaining": 235.7926913688018,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Ambulance",
+      "searched": -1,
+      "remaining": 195.00842824619167,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Traffic",
+      "searched": -1,
+      "remaining": 290.38821065496086,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Ambulance",
+      "searched": -1,
+      "remaining": 254.41817718722768,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Fire",
+      "searched": -1,
+      "remaining": 225.26368674455807,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "all four real sirens neutral warning and false alarms",
+      "kind": "Police",
+      "searched": 0,
+      "remaining": 142.45672382266503,
+      "realFifteenSeconds": true
+    },
+    {
+      "step": "unhidden police event loads explorable van",
+      "scene": "DetentionDesktop",
+      "frame": 13403,
+      "health": -1,
+      "cash": -1
+    },
+    {
+      "step": "main menu teaches all four sirens and new game resets survival",
+      "scene": "CourtyardDesktop",
+      "frame": 16226,
+      "health": 5,
+      "cash": 0
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

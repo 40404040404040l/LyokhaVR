@@ -21,7 +21,9 @@ namespace LyokhaVR
 
         void Awake()
         {
-            Rules = new GameRules(Config ? Config : GameConfig.CreateDefault(), 1);
+            int seed = Session ? (Session.LayoutSeed == 0 ? Random.Range(1, int.MaxValue) : Session.LayoutSeed) : 1;
+            if (Session) Session.LayoutSeed = seed;
+            Rules = new GameRules(Config ? Config : GameConfig.CreateDefault(), seed);
             // The authored find is already in the scene. This only registers its unique ledger ID.
             if (Session)
             {
@@ -50,7 +52,7 @@ namespace LyokhaVR
             panelRect.anchorMin = panelRect.anchorMax = panelRect.pivot = new Vector2(.5f, 0);
             panelRect.anchoredPosition = new Vector2(0, 20); panelRect.sizeDelta = new Vector2(1100, 130);
             var background = panel.GetComponent<UnityEngine.UI.Image>(); background.color = new Color(.025f, .055f, .065f, .92f); background.raycastTarget = false;
-            desktopHint = MakeText("Controls", panel.transform, new Vector2(1060, 115), 22);
+            desktopHint = MakeText("Controls", panel.transform, new Vector2(1060, 115), 19);
             crosshair = MakeText("Crosshair", ui.transform, new Vector2(40, 40), 30); crosshair.text = "+";
         }
 
@@ -67,17 +69,27 @@ namespace LyokhaVR
 
         public bool IsExposed(PhysicalRummageItem item)
         {
+            if (Session)
+            {
+                var bin = item.GetComponentInParent<RandomContainerLoot>();
+                // Only a find still inside its bin must be uncovered. A ceiling must not block regrabbing a wallet in the entrance.
+                if (!bin || !bin.Contains(item.Body.worldCenterOfMass)) return true;
+            }
             var p = item.GetComponent<Collider>().bounds.center;
             var start = new Vector3(p.x, Mathf.Max(RimHeight + .5f, p.y + .5f), p.z);
             if (!Physics.Raycast(start, Vector3.down, out var hit, start.y - p.y + .1f, ~(1 << 2), QueryTriggerInteraction.Ignore))
                 return false;
-            return hit.rigidbody == item.Body;
+            return hit.rigidbody == item.Body || hit.collider.GetComponentInParent<PhysicalWallet>()?.Item == item;
         }
 
         public bool TryStore(PhysicalRummageItem item)
         {
             if (!item || item.Stored || Rules.State.IsFinished) return false;
+            var product = item.GetComponent<ShopShelfProduct>();
+            if (product && !product.Sold) return product.PurchaseToInventory();
             if (Session && Session.MenuOpen) return false;
+            var wallet = item.GetComponent<PhysicalWallet>();
+            if (wallet && (wallet.Returning || wallet.CashBeingPulled)) { Message = "Сначала отпусти купюры."; return false; }
             if (!item.Valuable) { Message = "Это обычный мусор. За него нет награды."; return false; }
             bool held = item.Grab && item.Grab.isSelected;
             var desktop = FindAnyObjectByType<DesktopMotor>();
@@ -103,7 +115,7 @@ namespace LyokhaVR
                 crosshair.enabled = desktopMotor.ControlCaptured;
                 if (Session && Session.MenuOpen) crosshair.enabled = false;
                 desktopHint.text = desktopMotor.ControlCaptured
-                    ? "WASD — ходьба  •  мышь — обзор  •  ЛКМ — взять / отпустить  •  ПКМ — вращать\nQ — наклон  •  E — в карман  •  I — инвентарь  •  B — киоск  •  F — фонарь  •  Esc — курсор\nИнвентарь: " + Rules.State.UsedSlots + "/" + Rules.State.Capacity + (Session ? "  Деньги: " + Rules.State.Cash + " руб.  Здоровье: " + Rules.State.Health + "/" + Config.MaxHealth : "") + "   |   " + Message
+                    ? "WASD — ходьба • Shift — бег • Мышь — обзор • ЛКМ — взять / отпустить • ПКМ — вращать\nE — в карман / купить • I — инвентарь • F — фонарь • Q — наклон • Дверь: держи ЛКМ или толкай\nИнвентарь: " + Rules.State.UsedSlots + "/" + Rules.State.Capacity + (Session ? "  Деньги: " + Rules.State.Cash + " руб.  Здоровье: " + Rules.State.Health + "/" + Config.MaxHealth : "") + "   |   " + Message
                     : "<size=32>Щёлкни по игре или нажми Enter, чтобы начать</size>\nWASD — ходьба  •  мышь — обзор  •  ЛКМ — предметы\nEsc освобождает курсор. Для продолжения снова щёлкни по игре.";
             }
             if (StatusText) StatusText.text = "ФИЗИЧЕСКИЙ ПОИСК\n" +

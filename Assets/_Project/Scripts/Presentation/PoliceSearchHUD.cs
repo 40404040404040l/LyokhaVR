@@ -15,6 +15,12 @@ namespace LyokhaVR
         public void Initialize(TimedPoliceSearch owner)
         {
             search = owner; var session = search.Session;
+            if (session.Demo.VRMode)
+            {
+                var wrist = gameObject.AddComponent<VRWristHUD>(); wrist.Initialize(owner);
+                Panel = wrist.Panel; Message = wrist.AlertText;
+                return;
+            }
             font = TMP_FontAsset.CreateFontAsset(Resources.Load<Font>("LyokhaLiberationSans"), 64, 8, GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic, true);
             var go = new GameObject("PoliceWarningCanvas", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler));
             go.transform.SetParent(transform, false); root = go.GetComponent<RectTransform>();
@@ -38,7 +44,7 @@ namespace LyokhaVR
         }
         void LateUpdate()
         {
-            if (search.Cycle == null) return;
+            if (search.Cycle == null || search.Session.Demo.VRMode) return;
             var session = search.Session; bool active = search.Cycle.Phase == PoliceSearchPhase.Hiding;
             bool hidden = search.OccupiedZone >= 0;
             Panel.SetActive(!session.Rules.State.IsFinished&&!session.MenuOpen);
@@ -48,13 +54,7 @@ namespace LyokhaVR
                     (hidden ? "Укрытие: " + search.Zones[search.OccupiedZone].DisplayName + ". Оставайся до конца отсчёта." : "Определи службу по звуку. Реши, нужно ли прятаться.")
                 : Time.time < search.OutcomeUntil ? search.LastOutcome
                 : FormatTime(session.Rules.State.MinuteOfDay) + "   •   HP " + session.Rules.State.Health + "/" + session.Demo.Config.MaxHealth +
-                    "   •   " + (hidden ? "Укрытие: " + search.Zones[search.OccupiedZone].DisplayName : "Еда и батарейки — в киоске. Слушай сирены.");
-            if (session.Demo.VRMode)
-            {
-                // A small HUD at comfortable depth; head tracking is never frozen by the event.
-                root.position = session.View.transform.position + session.View.transform.forward * 1.5f;
-                root.rotation = session.View.transform.rotation;
-            }
+                    "   •   " + (hidden ? "Укрытие: " + search.Zones[search.OccupiedZone].DisplayName : "Еда и батарейки — в магазине. Слушай сирены.");
         }
         static string FormatTime(int minute) => (minute/60).ToString("00")+":"+(minute%60).ToString("00");
         void OnDestroy() { if (root) Destroy(root.gameObject); if (font) Destroy(font); }

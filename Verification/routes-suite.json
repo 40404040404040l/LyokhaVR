@@ -1,0 +1,18 @@
+{
+  "Status": "passed",
+  "CurrentRoute": "phone",
+  "Results": [
+    {
+      "mode": "rat_hide",
+      "status": "passed",
+      "path": "Verification/playthrough-rat_hide.json",
+      "travelled": 167.0346
+    },
+    {
+      "mode": "phone",
+      "status": "passed",
+      "path": "Verification/playthrough-phone.json",
+      "travelled": 93.9147
+    }
+  ]
+}

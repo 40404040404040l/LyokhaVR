@@ -1,0 +1,128 @@
+{
+  "Mode": "systems",
+  "Status": "passed",
+  "Step": "container-escape",
+  "TravelDistance": 208.976532,
+  "elapsed": 109.008804,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "searched-start_bin",
+      "seconds": 5.209543,
+      "TravelDistance": 8.750042,
+      "WorldInteractions": 4,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 3,
+      "TotalMinutes": 1005,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery"
+      ]
+    },
+    {
+      "step": "searched-start_bags",
+      "seconds": 10.8092632,
+      "TravelDistance": 19.38515,
+      "WorldInteractions": 6,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 4,
+      "TotalMinutes": 1050,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery",
+        "Can"
+      ]
+    },
+    {
+      "step": "searched-start_box",
+      "seconds": 17.0502453,
+      "TravelDistance": 31.9425564,
+      "WorldInteractions": 9,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 6,
+      "TotalMinutes": 1095,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Bottle",
+        "Battery",
+        "Can",
+        "Can",
+        "Can"
+      ]
+    },
+    {
+      "step": "physical-inventory-carry-inspect-flashlight",
+      "seconds": 23.1798153,
+      "TravelDistance": 44.6971741,
+      "WorldInteractions": 11,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 5,
+      "TotalMinutes": 1095,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Can",
+        "Can",
+        "Can",
+        "Medkit"
+      ]
+    },
+    {
+      "step": "healing-night-shelter-truck-sound-events",
+      "seconds": 86.9956055,
+      "TravelDistance": 195.432816,
+      "WorldInteractions": 12,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 4,
+      "TotalMinutes": 2640,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": [
+        "Bottle",
+        "Can",
+        "Can",
+        "Can"
+      ]
+    },
+    {
+      "step": "systems-restart",
+      "seconds": 87.09744,
+      "TravelDistance": 195.432816,
+      "WorldInteractions": 0,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 960,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": []
+    },
+    {
+      "step": "container-escape",
+      "seconds": 109.007942,
+      "TravelDistance": 208.976532,
+      "WorldInteractions": 1,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 1170,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": []
+    }
+  ]
+}

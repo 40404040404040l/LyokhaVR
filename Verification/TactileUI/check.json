@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "frames": 2620,
+  "headsetTested": false,
+  "pokeHighlight": true,
+  "depression": 0.949373245,
+  "singleClickWhileHeld": true,
+  "rayFallback": true,
+  "gripMovesBoard": true,
+  "releasedBoardStatic": true,
+  "pokeUsesBattery": true,
+  "pokeSellsItem": true,
+  "terminalMounted": true
+}

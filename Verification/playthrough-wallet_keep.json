@@ -1,0 +1,23 @@
+{
+  "Mode": "wallet_keep",
+  "Status": "passed",
+  "Step": "wallet_keep",
+  "TravelDistance": 84.44891,
+  "elapsed": 24.1988983,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "wallet_keep",
+      "seconds": 24.1983032,
+      "TravelDistance": 84.44891,
+      "WorldInteractions": 1,
+      "Cash": 100,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 980,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": []
+    }
+  ]
+}

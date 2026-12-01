@@ -13,7 +13,9 @@ namespace LyokhaVR
         public PhysicalRummageDemo Demo;
         public PhysicalRummageItem[] FindObjects;
         public Transform PlayerRoot, SalePoint;
+        public Transform TradePanelAnchor;
         public Transform ShopPoint;
+        public BoxCollider ShopVolume;
         public Camera View;
         public float SaleRadius = 2.6f;
         public int LayoutSeed;
@@ -21,7 +23,8 @@ namespace LyokhaVR
         public Light Flashlight { get; private set; }
         public bool MenuOpen => Menu && Menu.IsOpen;
         public bool CanTrade => SalePoint && Vector3.Distance(PlayerRoot.position, SalePoint.position) <= SaleRadius;
-        public bool CanShop => ShopPoint && Vector3.Distance(PlayerRoot.position, ShopPoint.position) <= SaleRadius;
+        public bool CanShop => ShopVolume ? ShopVolume.bounds.Contains(PlayerRoot.position + Vector3.up * .5f) :
+            ShopPoint && Vector3.Distance(PlayerRoot.position, ShopPoint.position) <= SaleRadius;
         public string PoliceMessage { get; set; } = "При предупреждении полиции прячься в отмеченной зоне.";
         public GameRules Rules => Demo.Rules;
         InputAction menuAction, lampAction;
@@ -31,25 +34,38 @@ namespace LyokhaVR
         bool[] providerStates;
         TMPro.TextMeshPro[] worldLabels;
         bool[] labelStates;
+        bool healthEndingShown;
         Vector3 spawn;
         Quaternion spawnRotation;
 
         public void PrepareFinds()
         {
+#if UNITY_EDITOR
+            bool testWallet = Demo.Config && Demo.Config.SpawnTestWalletInEditor;
+#else
+            bool testWallet = false;
+#endif
+            if (!testWallet)
+            {
+                foreach (var item in FindObjects.Where(i => i && i.FixedKind && i.Kind == ItemKind.Wallet))
+                    Destroy(item.gameObject);
+                FindObjects = FindObjects.Where(i => i && !(i.FixedKind && i.Kind == ItemKind.Wallet)).ToArray();
+            }
             var seed = LayoutSeed == 0 ? UnityEngine.Random.Range(1, int.MaxValue) : LayoutSeed;
             LayoutSeed = seed;
             var random = new System.Random(seed);
-            var tradable = FindObjects.Where(x => x.Kind != ItemKind.Medkit && x.Kind != ItemKind.Battery).ToArray();
+            var tradable = FindObjects.Where(x => !x.FixedKind && x.Kind != ItemKind.Medkit && x.Kind != ItemKind.Battery).ToArray();
             foreach (var item in tradable) item.Kind = ContainerLoot.RollKind(random);
             foreach (var item in FindObjects) PrepareFind(item);
         }
 
         static void PrepareColor(PhysicalRummageItem item)
         {
+            if (item.PreserveAppearance) return;
             var color = item.Kind == ItemKind.Medkit ? new Color(.8f,.18f,.17f) : item.Kind == ItemKind.Battery ? new Color(.2f,.55f,.8f) :
                 item.Kind == ItemKind.Bottle ? new Color(.2f,.6f,.35f) : item.Kind == ItemKind.Can ? new Color(.65f,.72f,.75f) : new Color(.85f,.61f,.2f);
             var properties = new MaterialPropertyBlock(); properties.SetColor("_BaseColor", color);
-            item.GetComponent<Renderer>().SetPropertyBlock(properties);
+            foreach (var renderer in item.GetComponentsInChildren<Renderer>()) renderer.SetPropertyBlock(properties);
         }
         void PrepareFind(PhysicalRummageItem item)
         {
@@ -60,6 +76,7 @@ namespace LyokhaVR
         {
             TrackFind(item, Rules.SpawnGroundItem(item.Kind).Items[0].Id);
         }
+        public void TrackPurchasedItem(PhysicalRummageItem item, string id) => TrackFind(item, id);
         void TrackFind(PhysicalRummageItem item, string id)
         {
             PrepareFind(item); item.ItemId = id;
@@ -77,11 +94,13 @@ namespace LyokhaVR
         {
             spawn = PlayerRoot.position; spawnRotation = PlayerRoot.rotation;
             Menu = gameObject.AddComponent<InventoryTradeMenu>(); Menu.Initialize(this);
+            var healthFeedback = View.gameObject.AddComponent<PlayerHealthFeedback>();
+            healthFeedback.Initialize(this);
             var lamp = new GameObject("SearchFlashlight"); lamp.transform.SetParent(View.transform, false);
-            lamp.transform.localPosition = new Vector3(.08f,-.06f,.08f);
+            lamp.transform.localPosition = new Vector3(.025f,-.015f,.04f);
             Flashlight = lamp.AddComponent<Light>(); Flashlight.type = LightType.Spot;
             Flashlight.range = 18; Flashlight.spotAngle = 58; Flashlight.innerSpotAngle = 32;
-            Flashlight.intensity = 8; Flashlight.shadows = LightShadows.Soft; Flashlight.enabled = false;
+            Flashlight.intensity = 5; Flashlight.renderMode = LightRenderMode.ForcePixel; Flashlight.shadows = LightShadows.None; Flashlight.enabled = false;
             hands = PlayerRoot.GetComponentsInChildren<NearFarInteractor>(true);
             farCasting = hands.Select(h=>h.enableFarCasting).ToArray();
             providers = PlayerRoot.GetComponentsInChildren<LocomotionProvider>(true);
@@ -92,7 +111,7 @@ namespace LyokhaVR
             lampAction = new InputAction("Flashlight",InputActionType.Button,"<XRController>{RightHand}/primaryButton");
             menuAction.performed += OnMenu; lampAction.performed += OnLamp;
             menuAction.Enable(); lampAction.Enable();
-            Demo.SetMessage("Ночь. F — фонарик. Находки сдавай у зелёной стойки; еда и батарейки — в киоске.");
+            Demo.SetMessage("Ночь. " + (Demo.VRMode ? "A" : "F") + " — фонарик. Находки сдавай у зелёной стойки; еда и батарейки — в магазине.");
         }
         void OnMenu(InputAction.CallbackContext context) => ToggleMenu();
         void OnLamp(InputAction.CallbackContext context) => ToggleFlashlight();
@@ -122,24 +141,11 @@ namespace LyokhaVR
         public void OpenShop()
         {
             if (Rules.State.IsFinished) return;
-            if (!CanShop) { Demo.SetMessage("Для покупки подойди к освещённому киоску."); return; }
-            SetMenu(true); Menu.ShowShop();
+            if (!CanShop) { Demo.SetMessage("Для покупки подойди к освещённому магазину."); return; }
+            Demo.SetMessage("Возьми товар с полки: GRIP / ЛКМ. TRIGGER / E — купить в инвентарь.");
         }
-        public bool BuyFood()
-        {
-            if (!CanShop || !MenuOpen || !Menu.IsShop) { Demo.SetMessage("Еда продаётся только в киоске."); return false; }
-            var result = Rules.BuyFood(); Demo.SetMessage(result.Message); return result.Success;
-        }
-        public bool BuyBattery()
-        {
-            if (!CanShop || !MenuOpen || !Menu.IsShop) { Demo.SetMessage("Батарейки продаются только в киоске."); return false; }
-            var result = Rules.BuyBattery(); Demo.SetMessage(result.Message);
-            if (!result.Success) return false;
-            var prefab = FindAnyObjectByType<RandomContainerLoot>().FindPrefab;
-            var physical = Instantiate(prefab,PlayerRoot.position + Vector3.up,Quaternion.identity);
-            physical.Kind = ItemKind.Battery; TrackFind(physical,result.Items[0].Id); physical.MarkStored();
-            return true;
-        }
+        public bool BuyFood() { Demo.SetMessage("Возьми еду с полки, затем TRIGGER / E — купить в карман."); return false; }
+        public bool BuyBattery() { Demo.SetMessage("Возьми батарейку с полки, затем TRIGGER / E — купить в карман."); return false; }
         public void GoToMainMenu() => GameSceneFlow.Travel(GameSceneFlow.MainMenu(Demo.VRMode), Demo.VRMode);
         public bool Sell(string id)
         {
@@ -148,7 +154,15 @@ namespace LyokhaVR
         }
         public bool Use(string id)
         {
-            var result = Rules.Use(id); Demo.SetMessage(result.Message); return result.Success;
+            var result = Rules.Use(id);
+            Demo.SetMessage(result.Message); return result.Success;
+        }
+        public void BuyTicket()
+        {
+            var result = Rules.BuyTicket(); Demo.SetMessage(result.Message);
+            if (!result.Success) return;
+            PoliceMessage = result.Message;
+            SetMenu(true);
         }
         public bool Drop(string id)
         {
@@ -204,12 +218,12 @@ namespace LyokhaVR
         void Update()
         {
             if (Rules == null) return;
-            bool finishedBefore = Rules.State.IsFinished;
             var hunger = Rules.TickSurvival(Time.deltaTime);
             if (hunger.HealthDelta < 0) Demo.SetMessage(hunger.Message);
-            if (!finishedBefore && Rules.State.Ending == Ending.Health)
+            if (!healthEndingShown && Rules.State.Ending == Ending.Health)
             {
-                PoliceMessage = "Сил больше нет. Чтобы выжить, покупай еду в киоске.";
+                healthEndingShown = true;
+                PoliceMessage = "Сил больше нет. Чтобы выжить, покупай еду в магазине.";
                 SetMenu(true);
                 foreach (var item in FindObjectsByType<PhysicalRummageItem>()) Release(item);
             }

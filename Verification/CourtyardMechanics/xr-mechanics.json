@@ -1,0 +1,45 @@
+{
+  "Status": "passed",
+  "Step": "XR flashlight buttons",
+  "frames": 2533,
+  "simulatedInputFrames": 2534,
+  "Evidence": [
+    {
+      "step": "XR physical ground find",
+      "frame": 1035,
+      "cash": 0,
+      "inventory": 1,
+      "health": 5
+    },
+    {
+      "step": "left primary button opens world UI",
+      "frame": 1225,
+      "cash": 0,
+      "inventory": 1,
+      "health": 5
+    },
+    {
+      "step": "walk to counter with XR stick",
+      "frame": 1877,
+      "cash": 15,
+      "inventory": 0,
+      "health": 5
+    },
+    {
+      "step": "XR medkit use button",
+      "frame": 2124,
+      "cash": 15,
+      "inventory": 0,
+      "health": 5
+    },
+    {
+      "step": "XR flashlight buttons",
+      "frame": 2558,
+      "cash": 15,
+      "inventory": 0,
+      "health": 5
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

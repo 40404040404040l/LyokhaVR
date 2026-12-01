@@ -16,12 +16,20 @@ namespace LyokhaVR.Tests
             {
                 var batch = ContainerLoot.RollBatch(a);
                 Assert.That(batch, Is.EqualTo(ContainerLoot.RollBatch(b)));
-                Assert.That(batch.Length, Is.InRange(1, 4)); counts.Add(batch.Length);
+                Assert.That(batch.Length, Is.InRange(5, 7)); counts.Add(batch.Length);
                 foreach (var kind in batch) kinds.Add(kind);
                 values.Add(batch.Sum(k => k == ItemKind.Bottle ? 15 : k == ItemKind.Can ? 20 : k == ItemKind.Scrap ? 40 : k == ItemKind.LargeScrap ? 85 : 0));
             }
-            Assert.That(counts.Count, Is.EqualTo(4)); Assert.That(kinds.SetEquals(new[]{ItemKind.Bottle,ItemKind.Can,ItemKind.Scrap,ItemKind.LargeScrap,ItemKind.Battery}), Is.True);
+            Assert.That(counts.Count, Is.EqualTo(3)); Assert.That(kinds.SetEquals(new[]{ItemKind.Bottle,ItemKind.Can,ItemKind.Scrap,ItemKind.LargeScrap,ItemKind.Battery,ItemKind.Phone,ItemKind.Wallet,ItemKind.PhoneBox}), Is.True);
             Assert.That(values.Max() - values.Min(), Is.GreaterThan(100));
+        }
+        [Test]
+        public void PhoneAndWalletAreRareButOccurAcrossManyGames()
+        {
+            var random=new Random(1234);int phone=0,wallet=0,total=0;
+            for(int i=0;i<10000;i++)foreach(var kind in ContainerLoot.RollBatch(random))
+            {total++;if(kind==ItemKind.Phone)phone++;if(kind==ItemKind.Wallet)wallet++;}
+            Assert.That(phone/(double)total,Is.InRange(.003,.007));Assert.That(wallet/(double)total,Is.InRange(.016,.024));
         }
         [Test]
         public void RefillRequiresFullMinuteOfContinuousEmptinessAndResetsWhenFindReturned()

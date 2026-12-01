@@ -1,0 +1,12 @@
+{
+  "mode": "EditMode",
+  "passed": 17,
+  "failed": 0,
+  "suites": {
+    "LootEconomyTests": 5,
+    "WalletReturnTests": 3,
+    "SurvivalRulesTests": 9
+  },
+  "fullSuiteRun": false,
+  "reason": "Targeted checks per user request"
+}

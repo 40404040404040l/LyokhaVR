@@ -1,0 +1,10 @@
+{
+  "method": "Native keyboard via Computer Use: Enter/E/D/R/Escape",
+  "resetDistance": 5.80097458E-06,
+  "resetPassed": true,
+  "cursorReleased": true,
+  "grounded": false,
+  "interactions": 1,
+  "dPressed": false,
+  "frameCount": 228429
+}

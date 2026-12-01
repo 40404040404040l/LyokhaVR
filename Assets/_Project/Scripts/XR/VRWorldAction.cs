@@ -76,7 +76,10 @@ namespace LyokhaVR
             if (rig == null || rig.ViewCamera == null) return;
             // Collider surface distance permits large bins while preventing remote searches across a courtyard.
             var collider = GetComponent<Collider>();
-            var point = collider != null ? collider.ClosestPoint(rig.ViewCamera.transform.position) : transform.position;
+            var mesh = collider as MeshCollider;
+            var point = mesh != null && !mesh.convex
+                ? mesh.bounds.ClosestPoint(rig.ViewCamera.transform.position)
+                : collider != null ? collider.ClosestPoint(rig.ViewCamera.transform.position) : transform.position;
             if (Vector3.Distance(point, rig.ViewCamera.transform.position) > rig.MaximumReach) return;
             lastInvocationFrame = Time.frameCount;
             nextAllowedTime = Time.unscaledTime + 0.25f;

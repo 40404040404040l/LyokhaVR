@@ -1,0 +1,68 @@
+{
+  "Status": "passed",
+  "Step": "one-time physical pickup with E",
+  "frames": 2452,
+  "Evidence": [
+    {
+      "step": "click to capture controls",
+      "frame": 166,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "click to capture controls",
+      "frame": 255,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "approach with WASD",
+      "frame": 392,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Cover_Upper",
+      "frame": 518,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse carry inspect and throw",
+      "frame": 1024,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Cover_Lower",
+      "frame": 1103,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "uncover pre-existing find",
+      "frame": 1519,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Support_Box",
+      "frame": 1647,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "mouse grab Find_Scrap_2",
+      "frame": 2131,
+      "inventory": 0,
+      "cash": 0
+    },
+    {
+      "step": "one-time physical pickup with E",
+      "frame": 2455,
+      "inventory": 1,
+      "cash": 0
+    }
+  ],
+  "Errors": []
+}

@@ -1,0 +1,78 @@
+{
+  "Status": "passed",
+  "Step": "fine and continue",
+  "frames": 16580,
+  "Evidence": [
+    {
+      "step": "physical rummaging regression",
+      "frame": 2456,
+      "cash": 0,
+      "slots": 1,
+      "health": 5
+    },
+    {
+      "step": "inventory outside trade point",
+      "frame": 2608,
+      "cash": 0,
+      "slots": 1,
+      "health": 5
+    },
+    {
+      "step": "drop same physical object from inventory",
+      "frame": 3253,
+      "cash": 0,
+      "slots": 1,
+      "health": 5
+    },
+    {
+      "step": "walk to point and sell selected item",
+      "frame": 3991,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "find and use medkit with full heal",
+      "frame": 5740,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "flashlight real light and charge",
+      "frame": 6084,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "flashlight real light and charge",
+      "frame": 7370,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "patrol and pursuit",
+      "frame": 11013,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "distance escape",
+      "frame": 14263,
+      "cash": 40,
+      "slots": 0,
+      "health": 5
+    },
+    {
+      "step": "fine and continue",
+      "frame": 16508,
+      "cash": 5,
+      "slots": 0,
+      "health": 5
+    }
+  ],
+  "Errors": []
+}

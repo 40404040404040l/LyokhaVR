@@ -1,0 +1,532 @@
+{
+  "sourceMeshes": 198,
+  "prefabs": 105,
+  "materials": 192,
+  "items": [
+    {
+      "name": "CompleteTrash_000",
+      "size": "(0.5970, 0.6315, 0.4128)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_001",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_002",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_003",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_004",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_005",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_006",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_007",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_008",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_009",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_010",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_011",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_012",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_013",
+      "size": "(0.1350, 0.0509, 0.1350)",
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_014",
+      "size": "(0.1350, 0.1190, 0.1350)",
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_015",
+      "size": "(0.0679, 0.0810, 0.0679)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_016",
+      "size": "(0.2350, 0.2107, 0.1050)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_017",
+      "size": "(0.0868, 0.2930, 0.0883)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_018",
+      "size": "(0.1076, 0.1850, 0.0383)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_019",
+      "size": "(0.1010, 0.1600, 0.1038)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_020",
+      "size": "(0.0707, 0.2600, 0.0718)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_021",
+      "size": "(0.0846, 0.1900, 0.0502)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_022",
+      "size": "(0.0979, 0.1600, 0.0979)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_023",
+      "size": "(0.0892, 0.2350, 0.0892)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_024",
+      "size": "(0.0229, 0.1450, 0.0132)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_025",
+      "size": "(0.0868, 0.2930, 0.0881)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_026",
+      "size": "(0.1076, 0.1850, 0.0377)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_027",
+      "size": "(0.1010, 0.1600, 0.1026)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_028",
+      "size": "(0.0846, 0.1900, 0.0505)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_029",
+      "size": "(0.1813, 0.2950, 0.1841)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_030",
+      "size": "(0.0897, 0.2550, 0.0910)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_031",
+      "size": "(0.0707, 0.2600, 0.0718)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_032",
+      "size": "(0.1304, 0.0784, 0.2350)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_033",
+      "size": "(0.0979, 0.1600, 0.0979)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_034",
+      "size": "(0.0892, 0.2350, 0.0892)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_035",
+      "size": "(0.0660, 0.2822, 0.0670)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_036",
+      "size": "(0.1813, 0.2950, 0.1841)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_037",
+      "size": "(0.1076, 0.1850, 0.0377)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_038",
+      "size": "(0.1010, 0.1600, 0.1026)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_039",
+      "size": "(0.0846, 0.1900, 0.0496)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_040",
+      "size": "(0.1813, 0.2950, 0.1842)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_041",
+      "size": "(0.0897, 0.2550, 0.0911)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_042",
+      "size": "(0.0707, 0.2600, 0.0719)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_043",
+      "size": "(0.0979, 0.1600, 0.0982)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_044",
+      "size": "(0.0892, 0.2350, 0.0892)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_045",
+      "size": "(0.0868, 0.2930, 0.0883)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_046",
+      "size": "(0.1076, 0.1850, 0.0383)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_047",
+      "size": "(0.0897, 0.2550, 0.0910)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_048",
+      "size": "(0.4600, 0.0594, 0.3899)",
+      "materials": 3
+    },
+    {
+      "name": "CompleteTrash_049",
+      "size": "(0.1010, 0.1600, 0.1038)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_050",
+      "size": "(0.0846, 0.1900, 0.0502)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_051",
+      "size": "(0.1813, 0.2950, 0.1842)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_052",
+      "size": "(0.0897, 0.2550, 0.0911)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_053",
+      "size": "(0.0707, 0.2600, 0.0719)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_054",
+      "size": "(0.0979, 0.1600, 0.0982)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_055",
+      "size": "(0.0892, 0.2350, 0.0892)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_056",
+      "size": "(0.2400, 0.1275, 0.1556)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_057",
+      "size": "(0.3400, 0.2436, 0.2067)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_058",
+      "size": "(0.3625, 0.3923, 0.3646)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_059",
+      "size": "(0.1463, 0.0850, 0.1294)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_060",
+      "size": "(0.0662, 0.2240, 0.0662)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_061",
+      "size": "(0.0653, 0.2057, 0.1627)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_062",
+      "size": "(0.0663, 0.2069, 0.0662)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_063",
+      "size": "(0.1173, 0.0659, 0.1452)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_064",
+      "size": "(0.0660, 0.1158, 0.0660)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_065",
+      "size": "(0.1263, 0.0442, 0.0903)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_066",
+      "size": "(0.1215, 0.0658, 0.0703)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_067",
+      "size": "(1.0438, 0.0804, 0.8539)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_068",
+      "size": "(0.7090, 0.0269, 0.6020)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_069",
+      "size": "(0.2500, 0.0804, 0.1758)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_070",
+      "size": "(0.4792, 0.4429, 0.4808)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_071",
+      "size": "(0.3509, 0.3544, 0.3500)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_072",
+      "size": "(0.4716, 0.2113, 0.4670)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_073",
+      "size": "(0.3514, 0.3544, 0.3508)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_074",
+      "size": "(0.6009, 0.4074, 0.4000)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_075",
+      "size": "(0.9010, 0.1558, 0.2007)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_076",
+      "size": "(0.4008, 0.3044, 0.3003)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_077",
+      "size": "(0.4650, 0.1876, 0.3873)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_078",
+      "size": "(0.4015, 0.3049, 0.3010)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_079",
+      "size": "(0.3008, 0.1546, 0.2003)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_080",
+      "size": "(0.3520, 0.0904, 0.2483)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_081",
+      "size": "(0.3010, 0.1546, 0.2012)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_082",
+      "size": "(0.3342, 0.1216, 0.2042)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_083",
+      "size": "(0.4013, 0.3047, 0.3672)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_084",
+      "size": "(0.4530, 0.2893, 0.3377)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_087",
+      "size": "(0.0715, 0.0662, 0.0631)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_088",
+      "size": "(0.2813, 0.0395, 0.2158)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_089",
+      "size": "(0.1425, 0.0883, 0.1417)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_090",
+      "size": "(0.0944, 0.1197, 0.0944)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_091",
+      "size": "(0.1329, 0.0344, 0.1351)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_092",
+      "size": "(0.1159, 0.0938, 0.1360)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_093",
+      "size": "(0.1356, 0.0175, 0.1544)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_094",
+      "size": "(0.3399, 0.3017, 0.3395)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_095",
+      "size": "(0.1413, 0.0947, 0.2295)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_096",
+      "size": "(0.0621, 0.1850, 0.0621)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_097",
+      "size": "(0.0621, 0.1850, 0.0621)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_098",
+      "size": "(0.0621, 0.1850, 0.0621)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_099",
+      "size": "(0.0139, 0.0500, 0.0139)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_100",
+      "size": "(0.0621, 0.1850, 0.0621)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_101",
+      "size": "(0.1680, 0.0487, 0.0998)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_102",
+      "size": "(0.0821, 0.0105, 0.1510)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_103",
+      "size": "(0.0821, 0.0105, 0.1510)",
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_104",
+      "size": "(0.6253, 0.6800, 0.5477)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_105",
+      "size": "(0.4966, 0.5400, 0.4349)",
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_106",
+      "size": "(0.0290, 0.1045, 0.1250)",
+      "materials": 2
+    }
+  ]
+}

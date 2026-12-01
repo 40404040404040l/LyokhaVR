@@ -1,0 +1,17 @@
+{
+  "sourceMeshes": 198,
+  "coveredMeshes": 198,
+  "models": 107,
+  "scenes": [
+    {
+      "scene": "CourtyardDesktop",
+      "variants": 107,
+      "lights": 27
+    },
+    {
+      "scene": "CourtyardVR",
+      "variants": 107,
+      "lights": 27
+    }
+  ]
+}

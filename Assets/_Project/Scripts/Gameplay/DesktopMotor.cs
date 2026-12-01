@@ -15,9 +15,13 @@ namespace LyokhaVR
         public PhysicalRummageItem AimedRummageItem { get; private set; }
         public WorldAction AimedAction { get; private set; }
         public Rigidbody CarriedBody { get; private set; }
+        public HingedDoor HeldDoor { get; private set; }
+        float doorDistance;
         private CharacterController body;
         private float pitch, verticalSpeed, carryDistance = 1.2f;
         private bool carriedGravity;
+        private bool inspectCarry;
+        private Quaternion inspectionOffset;
         private Vector3 eyeRestLocalPosition;
         public bool ControlCaptured => Cursor.lockState == CursorLockMode.Locked;
         public bool Leaning { get; private set; }
@@ -87,10 +91,12 @@ namespace LyokhaVR
 
         private void FixedUpdate()
         {
+            if (HeldDoor && View) HeldDoor.MoveDesktopGrab(View.transform.position + View.transform.forward * doorDistance);
             if (!CarriedBody || !View) return;
             var target = View.transform.position + View.transform.forward * carryDistance;
             CarriedBody.linearVelocity = Vector3.ClampMagnitude((target - CarriedBody.position) * 12f, 7f);
             CarriedBody.angularVelocity = Vector3.zero;
+            if (inspectCarry) CarriedBody.MoveRotation(View.transform.rotation * inspectionOffset);
         }
 
         private void Aim()
@@ -123,8 +129,11 @@ namespace LyokhaVR
 
         public void ReleaseCarry()
         {
+            if (HeldDoor) HeldDoor.EndDesktopGrab();
+            HeldDoor = null;
             if (CarriedBody) { CarriedBody.useGravity = carriedGravity; if (!Rummage) CarriedBody.linearVelocity = Vector3.zero; }
             CarriedBody = null;
+            inspectCarry = false;
         }
 
         // Same rigidbodies as VR; no timed search or random reward in this mode.
@@ -162,7 +171,10 @@ namespace LyokhaVR
             }
             var look = m.delta.ReadValue() * Sensitivity;
             if (CarriedBody && m.rightButton.isPressed)
-                CarriedBody.transform.Rotate(View.transform.up, look.x * 2, Space.World);
+            {
+                if (inspectCarry) inspectionOffset = Quaternion.Euler(-look.y * 2, look.x * 2, 0) * inspectionOffset;
+                else CarriedBody.transform.Rotate(View.transform.up, look.x * 2, Space.World);
+            }
             else
             {
                 transform.Rotate(0, look.x, 0);
@@ -174,21 +186,48 @@ namespace LyokhaVR
             Move((transform.right * direction.x + transform.forward * direction.y) * (k.leftShiftKey.isPressed ? RunSpeed : WalkSpeed));
             SetLean(k.qKey.isPressed);
             AimedRummageItem = null;
+            AimedAction = null;
+            HingedDoor aimedDoor = null;
+            Vector3 doorContact = default;
             if (Physics.Raycast(View.transform.position, View.transform.forward, out var hit, 2.5f, ~(1 << 2), QueryTriggerInteraction.Ignore))
+            {
                 AimedRummageItem = hit.collider.GetComponentInParent<PhysicalRummageItem>();
+                aimedDoor = hit.collider.GetComponentInParent<HingedDoor>(); doorContact = hit.point;
+                AimedAction = hit.collider.GetComponentInParent<WorldAction>();
+            }
             if (m.leftButton.wasPressedThisFrame)
             {
                 if (CarriedBody) ReleaseCarry();
-                else if (AimedRummageItem && (!AimedRummageItem.Valuable || Rummage.IsExposed(AimedRummageItem)))
+                else if (aimedDoor) { HeldDoor = aimedDoor; doorDistance = Vector3.Distance(View.transform.position, doorContact); HeldDoor.BeginDesktopGrab(doorContact); }
+                else if (AimedRummageItem && (!AimedRummageItem.Valuable || AimedRummageItem.GetComponent<ShopShelfProduct>() || Rummage.IsExposed(AimedRummageItem)))
                 {
+                    var product = AimedRummageItem.GetComponent<ShopShelfProduct>();
+                    if (product && !product.Sold) product.PrepareDesktopGrab();
                     CarriedBody = AimedRummageItem.Body;
                     carriedGravity = CarriedBody.useGravity;
                     CarriedBody.useGravity = false;
-                    carryDistance = Mathf.Clamp(Vector3.Distance(CarriedBody.position, View.transform.position), .7f, 1.8f);
+                    var size = AimedRummageItem.GetComponent<Collider>().bounds.size;
+                    carryDistance = Mathf.Clamp(Mathf.Max(size.x, Mathf.Max(size.y, size.z)) * 1.6f, .45f, .85f);
+                    inspectCarry = AimedRummageItem.HasInspectionPose;
+                    if (inspectCarry)
+                    {
+                        inspectionOffset = Quaternion.Euler(AimedRummageItem.InspectionEuler);
+                        CarriedBody.rotation = View.transform.rotation * inspectionOffset;
+                    }
                 }
+                else if (AimedAction && AimedAction.Available) AimedAction.Activate();
             }
-            if (k.eKey.wasPressedThisFrame && CarriedBody) Rummage.TryStore(CarriedBody.GetComponent<PhysicalRummageItem>());
-            if (CarriedBody) carryDistance = Mathf.Clamp(carryDistance + m.scroll.ReadValue().y * .001f, .7f, 1.8f);
+            if (m.leftButton.wasReleasedThisFrame && HeldDoor) { HeldDoor.EndDesktopGrab(); HeldDoor = null; }
+            if (k.eKey.wasPressedThisFrame)
+            {
+                var wallet = CarriedBody ? CarriedBody.GetComponent<PhysicalWallet>() : null;
+                if (wallet) wallet.PullCashOnDesktop();
+                else if (CarriedBody) Rummage.TryStore(CarriedBody.GetComponent<PhysicalRummageItem>());
+                else if (AimedAction && AimedAction.Available) AimedAction.Activate();
+            }
+            if (k.rKey.wasPressedThisFrame && CarriedBody && CarriedBody.GetComponent<PhysicalWallet>())
+                Rummage.TryStore(CarriedBody.GetComponent<PhysicalRummageItem>());
+            if (CarriedBody) carryDistance = Mathf.Clamp(carryDistance + m.scroll.ReadValue().y * .001f, .35f, 1.8f);
         }
 
         private void SetLean(bool lean)

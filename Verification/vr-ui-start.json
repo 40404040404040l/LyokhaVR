@@ -1,0 +1,6 @@
+{
+  "method": "Official simulated devices through XRUIInputModule: Start hover then trigger press/release; no UI callback or game-start method invoked",
+  "Started": true,
+  "IsMovementAllowed": true,
+  "AppliedFrames": 15441
+}

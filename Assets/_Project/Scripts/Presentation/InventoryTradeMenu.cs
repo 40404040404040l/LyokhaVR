@@ -4,164 +4,180 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
-using UnityEngine.TextCore.LowLevel;
 using UnityEngine.XR.Interaction.Toolkit.UI;
 
 namespace LyokhaVR
 {
-    /// <summary>One item per sale; the world stays visible around the panel in both modes.</summary>
+    /// <summary>World-anchored pockets and a separate placement at the recycling counter.</summary>
     public sealed class InventoryTradeMenu : MonoBehaviour
     {
         public bool IsOpen { get; private set; }
+        public bool IsTrading { get; private set; }
+        // Kept for old playtest callers. Shopping now uses physical shelf products.
+        public bool IsShop => false;
         public string SelectedId { get; private set; }
         public GameObject Panel { get; private set; }
-        public GameObject ShopPanel { get; private set; }
-        public bool IsShop { get; private set; }
+        public RectTransform Root => root;
         CourtyardSession session;
         RectTransform root;
         TMP_FontAsset font;
-        TMP_Text stats, detail, result;
+        TMP_Text title, stats, detail, result, endingMessage, endingTitle;
         readonly UnityEngine.UI.Button[] slots = new UnityEngine.UI.Button[6];
-        UnityEngine.UI.Button sell, use, drop;
-        Canvas canvas;
+        UnityEngine.UI.Button sell, use, drop, ticket;
+        UnityEngine.UI.Button pocketsTab, tradeTab;
         GameObject endingPanel;
-        TMP_Text endingMessage;
-        TMP_Text shopStats, shopFeedback;
-        UnityEngine.UI.Button food, battery, openShop;
-        Material overlay;
+        TactilePanel skin;
 
         public void Initialize(CourtyardSession owner)
         {
-            session = owner;
-            font=TMP_FontAsset.CreateFontAsset(Resources.Load<Font>("LyokhaLiberationSans"),64,8,GlyphRenderMode.SDFAA,1024,1024,AtlasPopulationMode.Dynamic,true);
+            session = owner; font = SpatialUI.CreateFont();
+            var go = new GameObject("InventoryTradeCanvas", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler));
+            go.transform.SetParent(transform, false); root = go.GetComponent<RectTransform>();
+            var canvas = go.GetComponent<Canvas>(); canvas.sortingOrder = 100; canvas.worldCamera = session.View;
+            var scaler = go.GetComponent<UnityEngine.UI.CanvasScaler>();
+            scaler.referenceResolution = new Vector2(1280, 720); scaler.matchWidthOrHeight = .5f;
+            canvas.renderMode = session.Demo.VRMode ? RenderMode.WorldSpace : RenderMode.ScreenSpaceOverlay;
+            scaler.uiScaleMode = session.Demo.VRMode ? UnityEngine.UI.CanvasScaler.ScaleMode.ConstantPixelSize : UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
             if (session.Demo.VRMode)
             {
-                font.material.shader = Shader.Find("TextMeshPro/Mobile/Distance Field Overlay");
-                overlay = new Material(Shader.Find("UI/Default")); overlay.SetInt("unity_GUIZTestMode",(int)UnityEngine.Rendering.CompareFunction.Always);
+                root.sizeDelta = new Vector2(1200, 800); root.localScale = Vector3.one * .00055f;
+                var ray = go.AddComponent<TrackedDeviceGraphicRaycaster>(); ray.checkFor3DOcclusion = true; ray.blockingMask = ~(1 << 2); ray.ignoreReversedGraphics = false; ray.checkFor2DOcclusion = false;
             }
-            var go=new GameObject("InventoryTradeCanvas",typeof(RectTransform),typeof(Canvas),typeof(UnityEngine.UI.CanvasScaler),typeof(UnityEngine.UI.GraphicRaycaster));
-            go.transform.SetParent(transform,false);canvas=go.GetComponent<Canvas>();root=go.GetComponent<RectTransform>();
-            canvas.sortingOrder=100;canvas.worldCamera=session.View;
-            var scaler=go.GetComponent<UnityEngine.UI.CanvasScaler>();scaler.referenceResolution=new Vector2(1280,720);scaler.matchWidthOrHeight=.5f;
-            canvas.renderMode=session.Demo.VRMode?RenderMode.WorldSpace:RenderMode.ScreenSpaceOverlay;
-            scaler.uiScaleMode=session.Demo.VRMode?UnityEngine.UI.CanvasScaler.ScaleMode.ConstantPixelSize:UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            if(session.Demo.VRMode){root.sizeDelta=new Vector2(1200,800);root.localScale=Vector3.one*.001f;var ray=go.AddComponent<TrackedDeviceGraphicRaycaster>();ray.checkFor3DOcclusion=false;ray.checkFor2DOcclusion=false;}
-            var eventSystem=FindAnyObjectByType<EventSystem>();
-            if(!eventSystem)eventSystem=new GameObject("TradeEventSystem").AddComponent<EventSystem>();
+            else go.AddComponent<UnityEngine.UI.GraphicRaycaster>();
+            var events = FindAnyObjectByType<EventSystem>();
+            if (!events) events = new GameObject("TradeEventSystem").AddComponent<EventSystem>();
+            if (session.Demo.VRMode)
+            {
+                foreach (var module in events.GetComponents<BaseInputModule>()) if (!(module is XRUIInputModule)) { module.enabled = false; Destroy(module); }
+                if (!events.GetComponent<XRUIInputModule>()) events.gameObject.AddComponent<XRUIInputModule>();
+            }
+            else if (!events.GetComponent<InputSystemUIInputModule>()) events.gameObject.AddComponent<InputSystemUIInputModule>();
+
+            Panel = SpatialUI.Box("InventoryTradePanel", root, new Vector2(.04f, .04f), new Vector2(.96f, .96f), SpatialUI.Background).gameObject;
+            var panel = Panel.transform;
+            SpatialUI.Box("Accent", panel, new Vector2(.035f, .957f), new Vector2(.965f, .965f), SpatialUI.Accent);
+            title = Label("Title", panel, "КАРМАНЫ", 36, new Vector2(.04f, .855f), new Vector2(.50f, .94f));
+            pocketsTab = Button("PocketsTab", panel, "Карманы", () => { IsTrading = false; Refresh(); }, new Vector2(.54f, .86f), new Vector2(.74f, .94f));
+            tradeTab = Button("TradeTab", panel, "Приём", () => { if (session.CanTrade) { IsTrading = true; Refresh(); } }, new Vector2(.76f, .86f), new Vector2(.96f, .94f));
+            stats = Label("Stats", panel, "", 23, new Vector2(.04f, .73f), new Vector2(.96f, .85f));
+            for (int i = 0; i < slots.Length; i++)
+            {
+                int index = i; float x = .04f + i % 2 * .295f, top = .70f - i / 2 * .19f;
+                slots[i] = Button("ItemSlot" + i, panel, "Пусто", () => Select(index), new Vector2(x, top - .165f), new Vector2(x + .27f, top));
+                var label = slots[i].GetComponentInChildren<TMP_Text>(); label.enableAutoSizing = true; label.fontSizeMin = 21; label.fontSizeMax = 27;
+            }
+            detail = Label("SelectedItem", panel, "Выбери находку.", 24, new Vector2(.65f, .43f), new Vector2(.96f, .70f));
+            sell = Button("SellSelected", panel, "Продать", () => { session.Sell(SelectedId); Refresh(); }, new Vector2(.65f, .295f), new Vector2(.96f, .405f));
+            use = Button("UseSelected", panel, "Использовать", () => { session.Use(SelectedId); Refresh(); }, new Vector2(.65f, .295f), new Vector2(.96f, .405f));
+            drop = Button("DropSelected", panel, "Достать", () => { session.Drop(SelectedId); Refresh(); }, new Vector2(.65f, .165f), new Vector2(.96f, .275f));
+            ticket = Button("BuyTicket", panel, "Купить билет · " + session.Demo.Config.CashGoal + " руб.", session.BuyTicket, new Vector2(.04f, .035f), new Vector2(.61f, .105f));
+            result = Label("Feedback", panel, "", 17, new Vector2(.04f, .11f), new Vector2(.61f, .15f));
+            result.enableAutoSizing = true; result.fontSizeMin = 14; result.fontSizeMax = 17;
+            Button("CloseInventory", panel, "Закрыть", () => session.SetMenu(false), new Vector2(.65f, .035f), new Vector2(.96f, .145f));
+
+            endingPanel = SpatialUI.Box("PoliceGameOverPanel", root, new Vector2(.10f, .18f), new Vector2(.90f, .82f), SpatialUI.Background).gameObject;
+            endingTitle = Label("GameOverTitle", endingPanel.transform, "ИГРА ОКОНЧЕНА", 38, new Vector2(.06f, .7f), new Vector2(.94f, .91f));
+            endingMessage = Label("GameOverReason", endingPanel.transform, "", 27, new Vector2(.06f, .35f), new Vector2(.94f, .68f));
+            Button("RestartGame", endingPanel.transform, "Начать заново", session.RestartGame, new Vector2(.07f, .09f), new Vector2(.49f, .28f));
+            Button("MainMenu", endingPanel.transform, "Главное меню", session.GoToMainMenu, new Vector2(.53f, .09f), new Vector2(.93f, .28f));
             if(session.Demo.VRMode)
             {
-                foreach(var module in eventSystem.GetComponents<BaseInputModule>())if(!(module is XRUIInputModule))Destroy(module);
-                if(!eventSystem.GetComponent<XRUIInputModule>())eventSystem.gameObject.AddComponent<XRUIInputModule>();
+                Canvas.ForceUpdateCanvases();
+                skin=TactilePanel.Attach(Panel,TactilePanelStyle.Organizer);
+                TactilePanel.Attach(endingPanel,TactilePanelStyle.Detention);
+                VRPanelHands.Ensure(session.PlayerRoot);
             }
-            else if(!eventSystem.GetComponent<InputSystemUIInputModule>())eventSystem.gameObject.AddComponent<InputSystemUIInputModule>();
-            Panel=Box("InventoryTradePanel",root,new Vector2(.08f,.07f),new Vector2(.92f,.93f),new Color(.035f,.07f,.08f,.96f)).gameObject;
-            var panel=Panel.transform;
-            Label("Title",panel,"КАРМАНЫ / ПРИЁМ НАХОДОК",30,new Vector2(.04f,.86f),new Vector2(.96f,.97f));
-            stats=Label("Stats",panel,"",22,new Vector2(.04f,.74f),new Vector2(.96f,.86f));
-            for(int i=0;i<slots.Length;i++)
-            {
-                int index=i;float top=.71f-i*.085f;
-                slots[i]=Button("ItemSlot"+i,panel,"Пусто",()=>Select(index),new Vector2(.04f,top-.075f),new Vector2(.49f,top));
-            }
-            detail=Label("SelectedItem",panel,"Выбери находку слева.",24,new Vector2(.54f,.46f),new Vector2(.96f,.71f));
-            sell=Button("SellSelected",panel,"Продать",()=>{session.Sell(SelectedId);Refresh();},new Vector2(.54f,.35f),new Vector2(.96f,.44f));
-            use=Button("UseSelected",panel,"Использовать",()=>{session.Use(SelectedId);Refresh();},new Vector2(.54f,.24f),new Vector2(.96f,.33f));
-            drop=Button("DropSelected",panel,"Достать из кармана",()=>{session.Drop(SelectedId);Refresh();},new Vector2(.54f,.13f),new Vector2(.96f,.22f));
-            result=Label("Feedback",panel,"",19,new Vector2(.04f,.095f),new Vector2(.49f,.20f));
-            Button("ToggleLamp",panel,"Фонарик",session.ToggleFlashlight,new Vector2(.04f,.02f),new Vector2(.28f,.085f));
-            openShop=Button("OpenKiosk",panel,"Киоск",session.OpenShop,new Vector2(.32f,.02f),new Vector2(.68f,.085f));
-            Button("CloseInventory",panel,"Закрыть",()=>session.SetMenu(false),new Vector2(.73f,.02f),new Vector2(.96f,.085f));
-            ShopPanel=Box("KioskPanel",root,new Vector2(.15f,.12f),new Vector2(.85f,.88f),new Color(.06f,.09f,.055f,.98f)).gameObject;
-            Label("KioskTitle",ShopPanel.transform,"КИОСК • ЕДА И БАТАРЕЙКИ",30,new Vector2(.06f,.83f),new Vector2(.94f,.96f));
-            shopStats=Label("KioskStats",ShopPanel.transform,"",23,new Vector2(.06f,.65f),new Vector2(.94f,.82f));
-            food=Button("BuyFood",ShopPanel.transform,"Еда · "+session.Demo.Config.FoodPrice+" руб. · +3 HP сразу",()=>{session.BuyFood();Refresh();},new Vector2(.06f,.48f),new Vector2(.94f,.62f));
-            battery=Button("BuyBattery",ShopPanel.transform,"Батарейка · "+session.Demo.Config.ShopBatteryPrice+" руб. · в карман",()=>{session.BuyBattery();Refresh();},new Vector2(.06f,.30f),new Vector2(.94f,.44f));
-            shopFeedback=Label("KioskFeedback",ShopPanel.transform,"",21,new Vector2(.06f,.15f),new Vector2(.94f,.28f));
-            Button("KioskInventory",ShopPanel.transform,"Карманы",()=>Show(true),new Vector2(.06f,.03f),new Vector2(.47f,.13f));
-            Button("CloseKiosk",ShopPanel.transform,"Закрыть",()=>session.SetMenu(false),new Vector2(.53f,.03f),new Vector2(.94f,.13f));
-            ShopPanel.SetActive(false);
-            endingPanel=Box("PoliceGameOverPanel",root,new Vector2(.14f,.2f),new Vector2(.86f,.8f),new Color(.06f,.025f,.025f,.97f)).gameObject;
-            Label("GameOverTitle",endingPanel.transform,"ИГРА ОКОНЧЕНА",32,new Vector2(.06f,.7f),new Vector2(.94f,.91f));
-            endingMessage=Label("GameOverReason",endingPanel.transform,"",27,new Vector2(.06f,.35f),new Vector2(.94f,.68f));
-            Button("RestartGame",endingPanel.transform,"Начать заново",session.RestartGame,new Vector2(.07f,.09f),new Vector2(.49f,.28f));
-            Button("MainMenu",endingPanel.transform,"Главное меню",session.GoToMainMenu,new Vector2(.53f,.09f),new Vector2(.93f,.28f));
-            endingPanel.SetActive(false);
-            root.gameObject.SetActive(false);
+            endingPanel.SetActive(false); root.gameObject.SetActive(false);
         }
+
         public void Show(bool open)
         {
-            IsShop=false;
-            IsOpen=open;root.gameObject.SetActive(open);
-            if(open&&session.Demo.VRMode)
+            IsOpen = open; IsTrading = open && !session.Rules.State.IsFinished && session.CanTrade;
+            root.gameObject.SetActive(open);
+            if (open && session.Demo.VRMode)
             {
-                var forward=Vector3.ProjectOnPlane(session.View.transform.forward,Vector3.up).normalized;
-                if(forward.sqrMagnitude<.1f)forward=session.PlayerRoot.forward;
-                root.position=session.View.transform.position+forward*1.45f-Vector3.up*.08f;
-                root.rotation=Quaternion.LookRotation(forward,Vector3.up);
+                root.localScale = Vector3.one * .00055f;
+                if (IsTrading && session.TradePanelAnchor)
+                    root.SetPositionAndRotation(session.TradePanelAnchor.position, session.TradePanelAnchor.rotation);
+                else
+                    PlaceInFront();
             }
-            if(open)Refresh();
+            if (open) Refresh();
         }
-        public void ShowShop() { IsShop=true; Refresh(); }
+        void PlaceInFront()
+        {
+            var gaze = session.View.transform.forward;
+            var horizontal = Vector3.ProjectOnPlane(gaze, Vector3.up);
+            var level = horizontal.sqrMagnitude < .1f ? session.PlayerRoot.forward : horizontal.normalized;
+            var forward = (level + Vector3.up * Mathf.Clamp(gaze.y / Mathf.Max(.25f, horizontal.magnitude), -.65f, .35f)).normalized;
+            float distance = .57f;
+            // Do not put a readable panel behind a nearby wall. It stays at this pose until reopened.
+            // Reserve space for the whole panel, including door frames beside its centre.
+            if (Physics.SphereCast(session.View.transform.position, .31f, forward, out var hit, distance + .08f, 1, QueryTriggerInteraction.Ignore))
+                distance = Mathf.Max(.32f, hit.distance - .08f);
+            float scale = Mathf.Min(1, distance / .50f);
+            root.localScale = Vector3.one * (.00055f * scale);
+            var position = session.View.transform.position + forward * distance - Vector3.up * (.08f * scale);
+            position.y = Mathf.Max(session.PlayerRoot.position.y + .12f + .24f * scale, position.y);
+            root.SetPositionAndRotation(position, Quaternion.LookRotation(position - session.View.transform.position, Vector3.up));
+        }
         public void Select(int index)
         {
-            var inventory=session.Rules.State.Inventory;
-            SelectedId=index>=0&&index<inventory.Count?inventory[index].Id:null;Refresh();
+            var inventory = session.Rules.State.Inventory;
+            SelectedId = index >= 0 && index < inventory.Count ? inventory[index].Id : null; Refresh();
         }
-        void Update(){if(IsOpen)Refresh();}
+        void Update() { if (IsOpen) Refresh(); }
         void Refresh()
         {
-            var s=session.Rules.State;
-            Panel.SetActive(!s.IsFinished&&!IsShop); ShopPanel.SetActive(!s.IsFinished&&IsShop); endingPanel.SetActive(s.IsFinished);
-            if(s.IsFinished)
+            var state = session.Rules.State;
+            Panel.SetActive(!state.IsFinished); endingPanel.SetActive(state.IsFinished);
+            if (state.IsFinished)
             {
-                endingMessage.text=session.PoliceMessage+(session.Demo.VRMode?"\nЛуч контроллера + trigger — начать заново.":"\nR или кнопка — начать заново.");
+                bool won = state.Ending == Ending.Ticket;
+                endingTitle.text = won ? "БИЛЕТ ДОМОЙ КУПЛЕН" : "ИГРА ОКОНЧЕНА";
+                endingMessage.text = session.PoliceMessage;
+                var endingSkin = endingPanel.GetComponent<TactilePanel>();
+                if (endingSkin && endingSkin.Style != (won ? TactilePanelStyle.MainMenu : TactilePanelStyle.Detention))
+                    endingSkin.SetStyle(won ? TactilePanelStyle.MainMenu : TactilePanelStyle.Detention);
                 return;
             }
-            var config=session.Demo.Config;
-            openShop.interactable=session.CanShop;
-            shopStats.text=$"Деньги: {s.Cash} руб.    Здоровье: {s.Health}/{config.MaxHealth}\nЗаряд: {Mathf.CeilToInt(s.BatterySeconds)} с    Место: {s.UsedSlots}/{s.Capacity}";
-            food.interactable=session.CanShop&&s.Health<config.MaxHealth&&s.Cash>=config.FoodPrice;
-            battery.interactable=session.CanShop&&s.Cash>=config.ShopBatteryPrice&&s.FreeSlots>=config.Find(ItemKind.Battery).Slots&&s.BatterySeconds<config.BatteryCapacitySeconds;
-            shopFeedback.text=session.CanShop?session.Demo.Message:"Для покупки вернись к киоску.";
-            stats.text=$"Место {s.UsedSlots}/{s.Capacity}    Деньги {s.Cash} руб.    Здоровье {s.Health}/{session.Demo.Config.MaxHealth}\nФонарик {(s.FlashlightOn?"ВКЛ":"ВЫКЛ")} · заряд {Mathf.CeilToInt(s.BatterySeconds)} с    "+(session.CanTrade?"Ты у точки приёма":"Для продажи подойди к точке приёма");
-            for(int i=0;i<slots.Length;i++)
+            title.text = IsTrading ? "ПРИЁМ НАХОДОК" : "КАРМАНЫ";
+            if(skin&&skin.Style!=(IsTrading?TactilePanelStyle.Recycling:TactilePanelStyle.Organizer))skin.SetStyle(IsTrading?TactilePanelStyle.Recycling:TactilePanelStyle.Organizer);
+            title.enableAutoSizing = true; title.fontSizeMin = 29; title.fontSizeMax = 36;
+            pocketsTab.gameObject.SetActive(session.CanTrade || IsTrading); tradeTab.gameObject.SetActive(session.CanTrade || IsTrading);
+            tradeTab.interactable = session.CanTrade;
+            stats.text = $"Место {state.UsedSlots}/{state.Capacity}    •    Билет: {state.Cash}/{session.Demo.Config.CashGoal} руб.    •    HP {state.Health}/{session.Demo.Config.MaxHealth}\nЗаряд фонарика: {Mathf.CeilToInt(state.BatterySeconds)} с";
+            ticket.gameObject.SetActive(!IsTrading);
+            ticket.interactable = state.Cash >= session.Demo.Config.CashGoal;
+            for (int i = 0; i < slots.Length; i++)
             {
-                var item=i<s.Inventory.Count?s.Inventory[i]:null;
-                slots[i].interactable=item!=null;
-                slots[i].GetComponentInChildren<TMP_Text>().text=item==null?"— пусто —":item.Name+" · "+item.Slots+" яч.";
-                slots[i].GetComponent<UnityEngine.UI.Image>().color=item!=null&&item.Id==SelectedId?new Color(.38f,.3f,.12f):new Color(.12f,.2f,.22f);
+                var item = i < state.Inventory.Count ? state.Inventory[i] : null;
+                slots[i].interactable = item != null;
+                slots[i].GetComponentInChildren<TMP_Text>().text = item == null ? "— пусто —" : item.Name + "\n" + item.Slots + " яч.";
+                slots[i].GetComponent<UnityEngine.UI.Image>().color = item != null && item.Id == SelectedId ? SpatialUI.Selection : SpatialUI.Control;
+                if(session.Demo.VRMode)
+                {
+                    var physical=item==null?null:session.FindObjects.FirstOrDefault(x=>x&&x.ItemId==item.Id);
+                    slots[i].GetComponent<TactileButton>()?.BindPreview(physical,item?.Id);
+                }
             }
-            var selected=s.Inventory.FirstOrDefault(x=>x.Id==SelectedId);
-            if(selected==null)SelectedId=null;
-            bool tradable=selected!=null&&selected.Price>0&&selected.Category!=ItemCategory.Special;
-            detail.text=selected==null?"Выбери находку слева.":selected.Name+"\n"+selected.Slots+" яч.\n"+(tradable?"Цена: "+selected.Price+" руб.":selected.Kind==ItemKind.Medkit?"Восстановит полное здоровье.":"Пополнит заряд фонарика.");
-            sell.GetComponentInChildren<TMP_Text>().text=tradable?"Продать за "+selected.Price+" руб.":"Не продаётся";
-            sell.interactable=tradable&&session.CanTrade;
-            use.interactable=selected!=null&&(selected.Kind==ItemKind.Medkit||selected.Kind==ItemKind.Battery);
-            drop.interactable=selected!=null;
-            result.text=session.Demo.Message+"\n"+session.PoliceMessage;
+            var selected = state.Inventory.FirstOrDefault(x => x.Id == SelectedId);
+            if (selected == null) SelectedId = null;
+            bool tradable = selected != null && selected.Price > 0 && selected.Category != ItemCategory.Special;
+            detail.text = selected == null ? IsTrading ? "Выбери находку для продажи." : "Выбери находку." : selected.Name + "\n" + selected.Slots + " яч.\n" +
+                (tradable ? "Цена: " + selected.Price + " руб." : selected.IsTrashFood ? "Можно съесть." : selected.Kind == ItemKind.Wallet ?
+                "Верни в ящик кв. " + selected.OwnerApartment + "." + (selected.WalletCashTaken ? "\nКошелёк пуст." : "\nКупюры вытягиваются рукой.") :
+                selected.Kind == ItemKind.Medkit ? "Полностью восстановит HP." : selected.Kind == ItemKind.Food ? "Восстановит до " + selected.Healing + " HP." : "Пополнит заряд фонарика.");
+            sell.gameObject.SetActive(IsTrading); use.gameObject.SetActive(!IsTrading); drop.gameObject.SetActive(!IsTrading);
+            sell.GetComponentInChildren<TMP_Text>().text = tradable ? "Продать · " + selected.Price + " руб." : "Не продаётся";
+            sell.interactable = tradable && session.CanTrade;
+            use.GetComponentInChildren<TMP_Text>().text = selected != null && (selected.IsTrashFood || selected.Kind == ItemKind.Food) ? "Съесть" : "Использовать";
+            use.interactable = selected != null && (selected.IsTrashFood || selected.Kind == ItemKind.Medkit || selected.Kind == ItemKind.Battery || selected.Kind == ItemKind.Food);
+            drop.interactable = selected != null;
+            result.text = IsTrading && !session.CanTrade ? "Вернись к стойке приёма." : session.Demo.Message;
         }
-        RectTransform Box(string name,Transform parent,Vector2 min,Vector2 max,Color color)
-        {
-            var go=new GameObject(name,typeof(RectTransform),typeof(UnityEngine.UI.Image));go.transform.SetParent(parent,false);
-            var rect=go.GetComponent<RectTransform>();rect.anchorMin=min;rect.anchorMax=max;rect.offsetMin=rect.offsetMax=Vector2.zero;
-            var image=go.GetComponent<UnityEngine.UI.Image>();image.color=color;image.raycastTarget=false;if(overlay)image.material=overlay;return rect;
-        }
-        TMP_Text Label(string name,Transform parent,string text,float size,Vector2 min,Vector2 max)
-        {
-            var go=new GameObject(name,typeof(RectTransform),typeof(TextMeshProUGUI));go.transform.SetParent(parent,false);
-            var rect=go.GetComponent<RectTransform>();rect.anchorMin=min;rect.anchorMax=max;rect.offsetMin=rect.offsetMax=Vector2.zero;
-            var tmp=go.GetComponent<TextMeshProUGUI>();tmp.font=font;tmp.text=text;tmp.fontSize=size;tmp.color=Color.white;
-            tmp.raycastTarget=false;tmp.textWrappingMode=TextWrappingModes.Normal;tmp.overflowMode=TextOverflowModes.Ellipsis;return tmp;
-        }
-        UnityEngine.UI.Button Button(string name,Transform parent,string text,Action action,Vector2 min,Vector2 max)
-        {
-            var rect=Box(name,parent,min,max,new Color(.12f,.2f,.22f));
-            rect.GetComponent<UnityEngine.UI.Image>().raycastTarget=true;
-            var button=rect.gameObject.AddComponent<UnityEngine.UI.Button>();button.targetGraphic=rect.GetComponent<UnityEngine.UI.Image>();button.onClick.AddListener(()=>action());
-            var label=Label("Label",rect,text,22,new Vector2(.035f,.08f),new Vector2(.965f,.92f));label.alignment=TextAlignmentOptions.MidlineLeft;
-            return button;
-        }
-        void OnDestroy(){if(root)Destroy(root.gameObject);if(font)Destroy(font);if(overlay)Destroy(overlay);}
+        TMP_Text Label(string name, Transform parent, string text, float size, Vector2 min, Vector2 max) => SpatialUI.Label(name, parent, font, text, size, min, max);
+        UnityEngine.UI.Button Button(string name, Transform parent, string text, Action action, Vector2 min, Vector2 max) => SpatialUI.Button(name, parent, font, text, action, min, max);
+        void OnDestroy() { if (root) Destroy(root.gameObject); if (font) Destroy(font); }
     }
 }

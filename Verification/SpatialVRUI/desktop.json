@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "mode": "ScreenSpaceOverlay",
+  "slots": 6,
+  "eventSystems": 1,
+  "flashlightUI": false
+}

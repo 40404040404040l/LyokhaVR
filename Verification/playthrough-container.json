@@ -1,0 +1,23 @@
+{
+  "Mode": "container",
+  "Status": "passed",
+  "Step": "container-ending",
+  "TravelDistance": 13.5489244,
+  "elapsed": 21.9157867,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "container-ending",
+      "seconds": 21.91513,
+      "TravelDistance": 13.5489244,
+      "WorldInteractions": 1,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 1170,
+      "ArrestCount": 0,
+      "ending": "Container",
+      "inventory": []
+    }
+  ]
+}

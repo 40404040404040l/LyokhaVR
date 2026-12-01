@@ -1,0 +1,7459 @@
+{
+  "materials": [
+    {
+      "name": "Steel",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Image_4_a2a2a3c9.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Wall",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Image_0_297551ae.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Concrete",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Image_8_2c3be704.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Dumpster PBR atlas",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Image_0.001_d532886b.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Cracked asphalt road",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/cracked-asphalt-road_diffuse.jpg.001_2aedc395.png",
+      "metallic": 0.0,
+      "roughness": 0.8999999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Material.001",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/______________________________.png_93aef889.png",
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "transparent": false
+    },
+    {
+      "name": "Material.004",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/__________________________________0f670250.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "worn_plaster_wall",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/worn_plaster_wall_diff.png_90375f18.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.006",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/__________________________________23bd82f9.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.005",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.008",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/__________________________________73595ef5.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.007",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/__________________________________be46128a.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.003",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "transparent": true
+    },
+    {
+      "name": "Material.002",
+      "color": [
+        0.02344343811273575,
+        0.050760433077812195,
+        0.017926467582583427,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.8909090757369995,
+      "transparent": false
+    },
+    {
+      "name": "covered_car",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/covered_car_diff.png_3a7d5084.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Debris of bricks and a wall",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Lowpoly_substance_texture_Cracked_wall_BaseColor.jpg_613a99f4.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "PX_Trash_Heap_02_LOD0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/PX_Trash_Heap_02_albedo.jpg_2cafbd22.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Long Trash Bag Pile",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Long_Trash_Bag_Pile_Diffuse_c57610fc.png",
+      "metallic": 0.0,
+      "roughness": 0.34545454382896423,
+      "transparent": false
+    },
+    {
+      "name": "Big Trashbins 1",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Big_Trashbins_1_Diffuse_b101d162.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "tire_r13_01",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/old_tyre_diff.png_6dbe76ce.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Trashbag",
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.36399999260902405,
+      "transparent": false
+    },
+    {
+      "name": "Old green rusty metal",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/green_rusty_metal_diffuse.jpg_91a55015.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Material.009",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Color.jpg.001_4ee64bd3.png",
+      "metallic": 0.3954545557498932,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "bed",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/bed_albedo.jpg_d2f375b3.png",
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "transparent": false
+    },
+    {
+      "name": "Material.010",
+      "color": [
+        0.39520543813705444,
+        0.2641507089138031,
+        0.8000000715255737,
+        1.0
+      ],
+      "texture": "Textures/Material.001_Base_color.jpg.001_89af0d60.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Fence",
+      "color": [
+        0.8000074625015259,
+        0.15985725820064545,
+        0.0008845655247569084,
+        1.0
+      ],
+      "texture": "Textures/Fence_Mixed_AO.jpg.001_044e9349.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Gate",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/Checker_Mixed_AO.jpg_7d1530e0.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "scan texture",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/bucket01_basecolor.jpg_04aec3c7.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Kitchen Garbage Container",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/3DModel.jpg_89834630.png",
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "transparent": false
+    },
+    {
+      "name": "Garbage_pile_in_the_corner.1001",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "Textures/Garbage_pile_in_the_corner_diffuse.1001.jpeg_9754e1c1.png",
+      "metallic": 0.0,
+      "roughness": 0.9292893409729004,
+      "transparent": false
+    },
+    {
+      "name": "3DModel_Custom.001",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/3DModel_Custom.jpg.001_57b80ff0.png",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Alu. Powder Coat",
+      "color": [
+        0.05728204548358917,
+        0.05728204548358917,
+        0.05728204548358917,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.800000011920929,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Stainless Steel",
+      "color": [
+        0.5271145105361938,
+        0.5271146893501282,
+        0.5271151661872864,
+        1.0
+      ],
+      "texture": "Textures/stainless_steel_02_color.jpg_be2c4a3c.png",
+      "metallic": 1.0,
+      "roughness": 0.1502590775489807,
+      "transparent": false
+    },
+    {
+      "name": "Keyhole",
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "transparent": false
+    },
+    {
+      "name": "Фактура • floor",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/floor.jpg_906b3925.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Эмаль • единый физический масштаб",
+      "color": [
+        0.07445599883794785,
+        0.22246000170707703,
+        0.20339199900627136,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.3100000023841858,
+      "roughness": 0.6000000238418579,
+      "transparent": false
+    },
+    {
+      "name": "Фактура • metal",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/metal.jpg_0530c5ee.png",
+      "metallic": 0.7799999713897705,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Material",
+      "color": [
+        0.8000156879425049,
+        0.0,
+        0.009665385819971561,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Стекло",
+      "color": [
+        0.7099999785423279,
+        0.8999999761581421,
+        0.8999999761581421,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.11999999731779099,
+      "transparent": true
+    },
+    {
+      "name": "Оцинковка • окисление",
+      "color": [
+        0.35412001609802246,
+        0.3813599944114685,
+        0.36319997906684875,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.3100000023841858,
+      "roughness": 0.6000000238418579,
+      "transparent": false
+    },
+    {
+      "name": "Кремовая эмаль • локальные сколы",
+      "color": [
+        0.6537599563598633,
+        0.5538800358772278,
+        0.3904399871826172,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.3100000023841858,
+      "roughness": 0.6000000238418579,
+      "transparent": false
+    },
+    {
+      "name": "Кармин",
+      "color": [
+        0.47999998927116394,
+        0.035999998450279236,
+        0.019999999552965164,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Фактура • wood",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/wood.jpg_35d3ae08.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Фактура • plastic",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/plastic.jpg_c7b4bb99.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Бумага",
+      "color": [
+        0.9399999976158142,
+        0.8999999761581421,
+        0.7400000095367432,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Фактура • rubber",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/rubber.jpg_3d18f469.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Бесцветная бутылка",
+      "color": [
+        0.6899999976158142,
+        0.7799999713897705,
+        0.7099999785423279,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.25,
+      "roughness": 0.1599999964237213,
+      "transparent": true
+    },
+    {
+      "name": "Печать • Водка",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p9.png_557bddd2.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Чай с жасмином",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p0.png_e6ccab69.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Чай с жасмином",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Чай с самоваром",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p1.png_9e0de7ad.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Чай с самоваром",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Печенье",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p2.png_2255d515.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Печенье",
+      "color": [
+        0.6200000047683716,
+        0.3700000047683716,
+        0.14000000059604645,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Шоколад",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p14.png_0e5af075.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Шоколад",
+      "color": [
+        0.3199999928474426,
+        0.1120000034570694,
+        0.04600000008940697,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Горошек",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Сок яблочный",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p6.png_48c249a0.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Сок яблочный",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Сок апельсиновый",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p7.png_8f4d40f4.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Сок апельсиновый",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Какао",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p3.png_2c44c20c.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Какао",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Соль",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p5.png_3477e25d.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Боковая печать Печать • Соль",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Охра",
+      "color": [
+        0.9399999976158142,
+        0.47999998927116394,
+        0.05999999865889549,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.1599999964237213,
+      "transparent": true
+    },
+    {
+      "name": "Печать • Лимонад",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p10.png_cba05a8d.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Печать • Минеральная вода",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p11.png_28619f57.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Янтарное стекло",
+      "color": [
+        0.25,
+        0.09000000357627869,
+        0.017999999225139618,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.25,
+      "roughness": 0.1599999964237213,
+      "transparent": true
+    },
+    {
+      "name": "Печать • Пиво",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p8.png_d17320a7.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Лампа",
+      "color": [
+        0.9800000190734863,
+        0.8399999737739563,
+        0.5400000214576721,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "transparent": false
+    },
+    {
+      "name": "Шуршащая плёнка • складки",
+      "color": [
+        0.8500000238418579,
+        0.8299999833106995,
+        0.7099999785423279,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0,
+      "roughness": 0.65,
+      "transparent": false
+    },
+    {
+      "name": "Бумажный скотч",
+      "color": [
+        0.6100000143051147,
+        0.4300000071525574,
+        0.25,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Драже 3",
+      "color": [
+        0.3199999928474426,
+        0.6499999761581421,
+        0.15000000596046448,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Драже 1",
+      "color": [
+        0.9399999976158142,
+        0.6499999761581421,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Драже 0",
+      "color": [
+        0.8199999928474426,
+        0.09000000357627869,
+        0.11999999731779099,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Драже 4",
+      "color": [
+        0.8299999833106995,
+        0.25999999046325684,
+        0.5099999904632568,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Драже 2",
+      "color": [
+        0.12999999523162842,
+        0.4699999988079071,
+        0.7599999904632568,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Сушки пшеничные",
+      "color": [
+        0.7400000095367432,
+        0.4300000071525574,
+        0.17000000178813934,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.001",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.002",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.003",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.004",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.005",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.006",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Этикетка • рыбные консервы.007",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Textures/p4.png_ed3c4931.png",
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815,
+      "transparent": false
+    },
+    {
+      "name": "Баночное стекло",
+      "color": [
+        0.7799999713897705,
+        0.9200000166893005,
+        0.7400000095367432,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.11999999731779099,
+      "transparent": true
+    },
+    {
+      "name": "Огурчики",
+      "color": [
+        0.2199999988079071,
+        0.28999999165534973,
+        0.03500000014901161,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Помидоры",
+      "color": [
+        0.6700000166893005,
+        0.0949999988079071,
+        0.03500000014901161,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 11",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag11.png_7e06f08c.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 8",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag8.png_bbdda891.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 9",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag9.png_56d810b7.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 5",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag5.png_2548cfbf.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 3",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag3.png_1a645392.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 1",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag1.png_49f7e46f.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 2",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag2.png_472204db.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 4",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag4.png_86ec10e4.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Ситец • полоска и цветы",
+      "color": [
+        0.6499999761581421,
+        0.4000000059604645,
+        0.28999999165534973,
+        1.0
+      ],
+      "texture": "Textures/curtain.png_5be2ee01.png",
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Картон крафт",
+      "color": [
+        0.46000000834465027,
+        0.2849999964237213,
+        0.14499999582767487,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 7",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag7.png_488068d8.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 6",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag6.png_fa7545ac.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 10",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag10.png_9c02b853.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Оранжевый ценник 0",
+      "color": [
+        0.8999999761581421,
+        0.17000000178813934,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "Textures/tag0.png_647769a3.png",
+      "metallic": 0.0,
+      "roughness": 0.550000011920929,
+      "transparent": false
+    },
+    {
+      "name": "Зернистый бетон • порог",
+      "color": [
+        0.2991071343421936,
+        0.2865000069141388,
+        0.25128573179244995,
+        1.0
+      ],
+      "texture": null,
+      "metallic": 0.0,
+      "roughness": 0.8600000143051147,
+      "transparent": false
+    }
+  ],
+  "objects": [
+    {
+      "name": "Petrograd Entry",
+      "sourcePosition": [
+        4.096087455749512,
+        -2.316074848175049,
+        0.0
+      ]
+    },
+    {
+      "name": "DoorHinge",
+      "sourcePosition": [
+        3.9770874977111816,
+        -1.868074893951416,
+        0.0
+      ]
+    },
+    {
+      "name": "Door_Steel",
+      "sourcePosition": [
+        3.9770874977111816,
+        -1.868074893951416,
+        0.0
+      ]
+    },
+    {
+      "name": "Static_Wall",
+      "sourcePosition": [
+        4.199999809265137,
+        -2.316074848175049,
+        0.0
+      ]
+    },
+    {
+      "name": "Static_Concrete",
+      "sourcePosition": [
+        4.199999809265137,
+        -2.316074848175049,
+        0.0
+      ]
+    },
+    {
+      "name": "Static_Steel",
+      "sourcePosition": [
+        4.199999809265137,
+        -2.316074848175049,
+        0.0
+      ]
+    },
+    {
+      "name": "Courtyard Dumpster",
+      "sourcePosition": [
+        -3.2195003032684326,
+        -2.0271384716033936,
+        0.0
+      ]
+    },
+    {
+      "name": "Rusty steel container",
+      "sourcePosition": [
+        -3.2195003032684326,
+        -2.0271384716033936,
+        0.0
+      ]
+    },
+    {
+      "name": "Batched decorative waste",
+      "sourcePosition": [
+        -3.2195003032684326,
+        -2.0271384716033936,
+        0.0
+      ]
+    },
+    {
+      "name": "iPhone Pro",
+      "sourcePosition": [
+        -3.309500217437744,
+        -1.997138500213623,
+        1.9315507411956787
+      ]
+    },
+    {
+      "name": "Старый iPhone",
+      "sourcePosition": [
+        -2.8995001316070557,
+        -2.437138557434082,
+        1.3011066913604736
+      ]
+    },
+    {
+      "name": "Зелёная стеклянная бутылка",
+      "sourcePosition": [
+        -2.82450008392334,
+        -2.1471383571624756,
+        1.4317723512649536
+      ]
+    },
+    {
+      "name": "Коричневая стеклянная бутылка",
+      "sourcePosition": [
+        -2.8395001888275146,
+        -1.717138409614563,
+        1.2840310335159302
+      ]
+    },
+    {
+      "name": "Прозрачная стеклянная бутылка",
+      "sourcePosition": [
+        -3.269500494003296,
+        -1.5071384906768799,
+        1.5190898180007935
+      ]
+    },
+    {
+      "name": "Коробка от телефона",
+      "sourcePosition": [
+        -2.9895002841949463,
+        -1.817138433456421,
+        1.6062768697738647
+      ]
+    },
+    {
+      "name": "Картонная коробка",
+      "sourcePosition": [
+        -3.119500160217285,
+        -2.5271384716033936,
+        1.5240715742111206
+      ]
+    },
+    {
+      "name": "Алюминиевая банка",
+      "sourcePosition": [
+        -2.9795002937316895,
+        -1.437138319015503,
+        1.1697180271148682
+      ]
+    },
+    {
+      "name": "Мятая бумага",
+      "sourcePosition": [
+        -3.5595004558563232,
+        -1.6171385049819946,
+        1.259826421737671
+      ]
+    },
+    {
+      "name": "Бумажный стакан",
+      "sourcePosition": [
+        -3.569500207901001,
+        -2.4071385860443115,
+        1.463364839553833
+      ]
+    },
+    {
+      "name": "Старый ботинок",
+      "sourcePosition": [
+        -3.00950026512146,
+        -2.187138557434082,
+        1.6681410074234009
+      ]
+    },
+    {
+      "name": "Батарейка",
+      "sourcePosition": [
+        -3.4895002841949463,
+        -1.7571384906768799,
+        1.6212444305419922
+      ]
+    },
+    {
+      "name": "Мешок с мусором",
+      "sourcePosition": [
+        -3.2845003604888916,
+        -1.807138442993164,
+        1.9418069124221802
+      ]
+    },
+    {
+      "name": "Door_Steel.001",
+      "sourcePosition": [
+        7.165283679962158,
+        -1.868074893951416,
+        0.0
+      ]
+    },
+    {
+      "name": "Plane",
+      "sourcePosition": [
+        0.0,
+        -0.9999997615814209,
+        0.0
+      ]
+    },
+    {
+      "name": "Plane.001",
+      "sourcePosition": [
+        0.07348392903804779,
+        0.14275367558002472,
+        0.1386844366788864
+      ]
+    },
+    {
+      "name": "Plane.002",
+      "sourcePosition": [
+        0.07348392903804779,
+        -5.857246398925781,
+        0.1386844366788864
+      ]
+    },
+    {
+      "name": "Plane.003",
+      "sourcePosition": [
+        -4.0,
+        -0.9999997615814209,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.004",
+      "sourcePosition": [
+        3.999999523162842,
+        -0.9999997615814209,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.005",
+      "sourcePosition": [
+        -11.351903915405273,
+        -0.10462753474712372,
+        0.1386844366788864
+      ]
+    },
+    {
+      "name": "Plane.006",
+      "sourcePosition": [
+        -17.282629013061523,
+        -2.320866584777832,
+        0.13868474960327148
+      ]
+    },
+    {
+      "name": "Plane.007",
+      "sourcePosition": [
+        -12.42538070678711,
+        -6.247382164001465,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.008",
+      "sourcePosition": [
+        -7.425384521484375,
+        -1.2473809719085693,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.009",
+      "sourcePosition": [
+        -11.42538833618164,
+        -3.2473819255828857,
+        0.0
+      ]
+    },
+    {
+      "name": "Plane.010",
+      "sourcePosition": [
+        -12.42538070678711,
+        -8.904888153076172,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.011",
+      "sourcePosition": [
+        -13.568134307861328,
+        -14.794662475585938,
+        0.13868451118469238
+      ]
+    },
+    {
+      "name": "Plane.012",
+      "sourcePosition": [
+        -9.28262710571289,
+        -15.015114784240723,
+        0.13868474960327148
+      ]
+    },
+    {
+      "name": "Plane.013",
+      "sourcePosition": [
+        -10.42537784576416,
+        -20.904888153076172,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.014",
+      "sourcePosition": [
+        -11.42538070678711,
+        -17.904888153076172,
+        0.0
+      ]
+    },
+    {
+      "name": "Plane.015",
+      "sourcePosition": [
+        -11.425382614135742,
+        -29.823514938354492,
+        0.0
+      ]
+    },
+    {
+      "name": "Plane.016",
+      "sourcePosition": [
+        -9.28262710571289,
+        -26.93374252319336,
+        0.13868474960327148
+      ]
+    },
+    {
+      "name": "Plane.017",
+      "sourcePosition": [
+        -12.42538070678711,
+        -32.823516845703125,
+        7.5
+      ]
+    },
+    {
+      "name": "Plane.018",
+      "sourcePosition": [
+        -13.50989055633545,
+        -26.93374252319336,
+        0.13868474960327148
+      ]
+    },
+    {
+      "name": "Plafon",
+      "sourcePosition": [
+        -1.3090792894363403,
+        1.9655160903930664,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.001",
+      "sourcePosition": [
+        1.3962794542312622,
+        1.9655160903930664,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.002",
+      "sourcePosition": [
+        1.3962793350219727,
+        -3.9618091583251953,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.003",
+      "sourcePosition": [
+        -1.3090792894363403,
+        -3.9618091583251953,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.004",
+      "sourcePosition": [
+        -3.965583324432373,
+        -3.731072425842285,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.005",
+      "sourcePosition": [
+        -3.965583324432373,
+        -1.9692816734313965,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.006",
+      "sourcePosition": [
+        -12.734466552734375,
+        1.718134880065918,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.007",
+      "sourcePosition": [
+        -10.029108047485352,
+        1.718134880065918,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.008",
+      "sourcePosition": [
+        -15.38719367980957,
+        -3.643662452697754,
+        1.9800400733947754
+      ]
+    },
+    {
+      "name": "Plafon.009",
+      "sourcePosition": [
+        -15.387195587158203,
+        -0.9383039474487305,
+        1.9800400733947754
+      ]
+    },
+    {
+      "name": "Plafon.010",
+      "sourcePosition": [
+        -15.38719367980957,
+        -18.048791885375977,
+        3.1930458545684814
+      ]
+    },
+    {
+      "name": "Plafon.011",
+      "sourcePosition": [
+        -15.387195587158203,
+        -10.6141939163208,
+        3.397468090057373
+      ]
+    },
+    {
+      "name": "Plafon.012",
+      "sourcePosition": [
+        -15.38719367980957,
+        -15.919662475585938,
+        3.1930458545684814
+      ]
+    },
+    {
+      "name": "Plafon.013",
+      "sourcePosition": [
+        -7.46155309677124,
+        -2.9998855590820312,
+        1.980040192604065
+      ]
+    },
+    {
+      "name": "Plafon.014",
+      "sourcePosition": [
+        -15.341516494750977,
+        -26.958011627197266,
+        2.7127175331115723
+      ]
+    },
+    {
+      "name": "Plafon.015",
+      "sourcePosition": [
+        -15.341516494750977,
+        -24.252870559692383,
+        2.693176746368408
+      ]
+    },
+    {
+      "name": "Plafon.016",
+      "sourcePosition": [
+        3.9778084754943848,
+        0.5725370049476624,
+        1.7662500143051147
+      ]
+    },
+    {
+      "name": "Plafon.017",
+      "sourcePosition": [
+        3.9778084754943848,
+        -3.4894368648529053,
+        1.9153954982757568
+      ]
+    },
+    {
+      "name": "Plafon.018",
+      "sourcePosition": [
+        -12.934244155883789,
+        -6.207639694213867,
+        1.9800400733947754
+      ]
+    },
+    {
+      "name": "Plafon.019",
+      "sourcePosition": [
+        -7.47106409072876,
+        -11.672974586486816,
+        2.586422920227051
+      ]
+    },
+    {
+      "name": "Plafon.020",
+      "sourcePosition": [
+        -7.471062183380127,
+        -19.107572555541992,
+        2.7908451557159424
+      ]
+    },
+    {
+      "name": "Plafon.021",
+      "sourcePosition": [
+        -7.47106409072876,
+        -13.802103996276855,
+        2.586422920227051
+      ]
+    },
+    {
+      "name": "Plafon.022",
+      "sourcePosition": [
+        -7.471062183380127,
+        -17.673303604125977,
+        2.7908451557159424
+      ]
+    },
+    {
+      "name": "Plafon.023",
+      "sourcePosition": [
+        -7.480822563171387,
+        -24.252872467041016,
+        2.7127175331115723
+      ]
+    },
+    {
+      "name": "Plafon.024",
+      "sourcePosition": [
+        -7.480822563171387,
+        -26.9580135345459,
+        2.693176746368408
+      ]
+    },
+    {
+      "name": "Plafon.025",
+      "sourcePosition": [
+        -7.488770961761475,
+        -29.613887786865234,
+        2.7406437397003174
+      ]
+    },
+    {
+      "name": "Plafon.026",
+      "sourcePosition": [
+        -8.991976737976074,
+        -25.77811050415039,
+        2.53367280960083
+      ]
+    },
+    {
+      "name": "covered_car_wheel_03",
+      "sourcePosition": [
+        -11.320638656616211,
+        -18.85215187072754,
+        0.37762171030044556
+      ]
+    },
+    {
+      "name": "covered_car_wheel_03.001",
+      "sourcePosition": [
+        -13.754118919372559,
+        -18.85215187072754,
+        0.37762171030044556
+      ]
+    },
+    {
+      "name": "Debris of bricks and a wall",
+      "sourcePosition": [
+        -9.047179222106934,
+        -5.847348213195801,
+        0.010225072503089905
+      ]
+    },
+    {
+      "name": "Trash Heap",
+      "sourcePosition": [
+        0.0,
+        1.460943579673767,
+        -0.02764732763171196
+      ]
+    },
+    {
+      "name": "Long Trash Bag Pile",
+      "sourcePosition": [
+        -15.410754203796387,
+        -0.27176421880722046,
+        0.0
+      ]
+    },
+    {
+      "name": "Long Trash Bag Pile.001",
+      "sourcePosition": [
+        -11.859811782836914,
+        -8.80104923248291,
+        0.0
+      ]
+    },
+    {
+      "name": "Big Trashbins (Photoscan)",
+      "sourcePosition": [
+        -9.270994186401367,
+        -10.211288452148438,
+        0.0
+      ]
+    },
+    {
+      "name": "old_tyre",
+      "sourcePosition": [
+        0.0,
+        -3.435056209564209,
+        0.0
+      ]
+    },
+    {
+      "name": "old_tyre.001",
+      "sourcePosition": [
+        0.0,
+        0.678530216217041,
+        0.0
+      ]
+    },
+    {
+      "name": "old_tyre.002",
+      "sourcePosition": [
+        0.3908185362815857,
+        0.5264444947242737,
+        0.08222450315952301
+      ]
+    },
+    {
+      "name": "old_tyre.003",
+      "sourcePosition": [
+        -9.60792350769043,
+        1.5213754177093506,
+        0.0
+      ]
+    },
+    {
+      "name": "old_tyre.004",
+      "sourcePosition": [
+        -9.2171049118042,
+        1.369289755821228,
+        0.08222450315952301
+      ]
+    },
+    {
+      "name": "old_tyre.005",
+      "sourcePosition": [
+        -11.306524276733398,
+        -5.7527875900268555,
+        0.0
+      ]
+    },
+    {
+      "name": "old_tyre.006",
+      "sourcePosition": [
+        -10.915704727172852,
+        -5.904872894287109,
+        0.08222450315952301
+      ]
+    },
+    {
+      "name": "old_tyre.007",
+      "sourcePosition": [
+        -8.161001205444336,
+        -20.275997161865234,
+        -0.004371587187051773
+      ]
+    },
+    {
+      "name": "old_tyre.008",
+      "sourcePosition": [
+        -7.770181179046631,
+        -20.428083419799805,
+        0.07785291969776154
+      ]
+    },
+    {
+      "name": "Trashbag - Full",
+      "sourcePosition": [
+        3.485095977783203,
+        1.1088473796844482,
+        0.0
+      ]
+    },
+    {
+      "name": "Trashbag - Full.001",
+      "sourcePosition": [
+        3.371683120727539,
+        1.7004117965698242,
+        0.0
+      ]
+    },
+    {
+      "name": "Trashbag - Full.002",
+      "sourcePosition": [
+        -3.610381603240967,
+        -0.06680256128311157,
+        0.0
+      ]
+    },
+    {
+      "name": "Trashbag - Full.003",
+      "sourcePosition": [
+        -3.723794460296631,
+        0.5247618556022644,
+        0.0
+      ]
+    },
+    {
+      "name": "Trashbag - Full.004",
+      "sourcePosition": [
+        -7.813591957092285,
+        -0.25530099868774414,
+        0.0
+      ]
+    },
+    {
+      "name": "Trashbag - Full.005",
+      "sourcePosition": [
+        -7.700179100036621,
+        -0.8468656539916992,
+        0.0
+      ]
+    },
+    {
+      "name": "Rubbish Skip",
+      "sourcePosition": [
+        -8.464576721191406,
+        -4.802060127258301,
+        0.0
+      ]
+    },
+    {
+      "name": "Rubbish Skip.001",
+      "sourcePosition": [
+        -11.310773849487305,
+        -14.192743301391602,
+        0.0
+      ]
+    },
+    {
+      "name": "Barrel",
+      "sourcePosition": [
+        -0.9258910417556763,
+        -3.6768717765808105,
+        0.20635099709033966
+      ]
+    },
+    {
+      "name": "Barrel.001",
+      "sourcePosition": [
+        -7.747692108154297,
+        -2.3230037689208984,
+        0.20635099709033966
+      ]
+    },
+    {
+      "name": "Old abandoned bed.001",
+      "sourcePosition": [
+        5.777746200561523,
+        -1.2272332906723022,
+        -0.47152790427207947
+      ]
+    },
+    {
+      "name": "Cube.012",
+      "sourcePosition": [
+        -4.627133846282959,
+        -20.949926376342773,
+        1.5468409061431885
+      ]
+    },
+    {
+      "name": "Bucket_01",
+      "sourcePosition": [
+        3.737887144088745,
+        -0.007914513349533081,
+        0.0
+      ]
+    },
+    {
+      "name": "Container",
+      "sourcePosition": [
+        3.799640655517578,
+        -1.5501885414123535,
+        -1.1641532182693481e-10
+      ]
+    },
+    {
+      "name": "Container.001",
+      "sourcePosition": [
+        -7.653253555297852,
+        -16.54583168029785,
+        -1.1641532182693481e-10
+      ]
+    },
+    {
+      "name": "Container.002",
+      "sourcePosition": [
+        -15.244751930236816,
+        -11.486141204833984,
+        -1.1641532182693481e-10
+      ]
+    },
+    {
+      "name": "Garbage_pile_in_the_corner",
+      "sourcePosition": [
+        -2.4389185905456543,
+        -3.3448352813720703,
+        -0.08470427989959717
+      ]
+    },
+    {
+      "name": "Retopo_3DModel",
+      "sourcePosition": [
+        -13.065685272216797,
+        0.6675507426261902,
+        0.0
+      ]
+    },
+    {
+      "name": "Retopo_3DModel.001",
+      "sourcePosition": [
+        -8.103209495544434,
+        -12.846435546875,
+        0.12354383617639542
+      ]
+    },
+    {
+      "name": "Numbers.166",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.3717904090881348,
+        1.594972014427185
+      ]
+    },
+    {
+      "name": "Numbers.167",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.289631843566895,
+        1.9465138912200928
+      ]
+    },
+    {
+      "name": "Numbers.168",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.3717904090881348,
+        1.594972014427185
+      ]
+    },
+    {
+      "name": "Numbers.169",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.3717904090881348,
+        1.594972014427185
+      ]
+    },
+    {
+      "name": "Numbers.176",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.3717904090881348,
+        1.3949719667434692
+      ]
+    },
+    {
+      "name": "Numbers.177",
+      "sourcePosition": [
+        5.303199768066406,
+        -3.3717904090881348,
+        1.3949719667434692
+      ]
+    },
+    {
+      "name": "Numbers.178",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.3717904090881348,
+        1.3949719667434692
+      ]
+    },
+    {
+      "name": "Numbers.179",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.3717904090881348,
+        1.3949719667434692
+      ]
+    },
+    {
+      "name": "Numbers.184",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.289631843566895,
+        1.5465137958526611
+      ]
+    },
+    {
+      "name": "Numbers.199",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.289631843566895,
+        1.3465139865875244
+      ]
+    },
+    {
+      "name": "Numbers.203",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.289631843566895,
+        1.1465139389038086
+      ]
+    },
+    {
+      "name": "Numbers.206",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.289631843566895,
+        1.1465139389038086
+      ]
+    },
+    {
+      "name": "Numbers.210",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.289631843566895,
+        0.9465140104293823
+      ]
+    },
+    {
+      "name": "Numbers.218",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.289631843566895,
+        0.9465140104293823
+      ]
+    },
+    {
+      "name": "Numbers.220",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.289631843566895,
+        0.7465142011642456
+      ]
+    },
+    {
+      "name": "Numbers.235",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.289631843566895,
+        0.5465141534805298
+      ]
+    },
+    {
+      "name": "Mailbox.166",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.5920042991638184,
+        1.4984580278396606
+      ]
+    },
+    {
+      "name": "Mailbox.167",
+      "sourcePosition": [
+        5.303199768066406,
+        -3.5920042991638184,
+        1.4984580278396606
+      ]
+    },
+    {
+      "name": "Mailbox.168",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.5920042991638184,
+        1.4984580278396606
+      ]
+    },
+    {
+      "name": "Mailbox.169",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.5920042991638184,
+        1.4984580278396606
+      ]
+    },
+    {
+      "name": "Mailbox.176",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.5920042991638184,
+        1.2984579801559448
+      ]
+    },
+    {
+      "name": "Mailbox.177",
+      "sourcePosition": [
+        5.303199768066406,
+        -3.5920042991638184,
+        1.2984579801559448
+      ]
+    },
+    {
+      "name": "Mailbox.178",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.5920042991638184,
+        1.2984579801559448
+      ]
+    },
+    {
+      "name": "Mailbox.179",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.5920042991638184,
+        1.2984579801559448
+      ]
+    },
+    {
+      "name": "Mailbox Lid.166",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.3818507194519043,
+        1.6472758054733276
+      ]
+    },
+    {
+      "name": "Mailbox Lid.167",
+      "sourcePosition": [
+        5.297613143920898,
+        -3.3717901706695557,
+        1.501236081123352
+      ]
+    },
+    {
+      "name": "Mailbox Lid.168",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.3818507194519043,
+        1.6472758054733276
+      ]
+    },
+    {
+      "name": "Mailbox Lid.169",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.3818507194519043,
+        1.6472758054733276
+      ]
+    },
+    {
+      "name": "Mailbox Lid.176",
+      "sourcePosition": [
+        5.003201484680176,
+        -3.3818507194519043,
+        1.447275996208191
+      ]
+    },
+    {
+      "name": "Mailbox Lid.177",
+      "sourcePosition": [
+        5.303199768066406,
+        -3.3818507194519043,
+        1.447275996208191
+      ]
+    },
+    {
+      "name": "Mailbox Lid.178",
+      "sourcePosition": [
+        5.603200912475586,
+        -3.3818507194519043,
+        1.447275996208191
+      ]
+    },
+    {
+      "name": "Mailbox Lid.179",
+      "sourcePosition": [
+        5.903200149536133,
+        -3.3818507194519043,
+        1.447275996208191
+      ]
+    },
+    {
+      "name": "Keyhole.160",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.163",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.164",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.165",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.166",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.167",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.168",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.169",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        1.8832480907440186
+      ]
+    },
+    {
+      "name": "Keyhole.170",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.171",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.172",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.174",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.175",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.176",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.177",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.178",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.179",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        1.6832482814788818
+      ]
+    },
+    {
+      "name": "Keyhole.180",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.181",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.183",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.184",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.186",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.187",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.188",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.189",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        1.483248233795166
+      ]
+    },
+    {
+      "name": "Keyhole.190",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.191",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.192",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.193",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.194",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.195",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.199",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        1.2832481861114502
+      ]
+    },
+    {
+      "name": "Keyhole.200",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.201",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.202",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.203",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.204",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.205",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.206",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.290131568908691,
+        1.083248257637024
+      ]
+    },
+    {
+      "name": "Keyhole.210",
+      "sourcePosition": [
+        -1.3705072402954102,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.211",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.212",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.213",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.214",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.215",
+      "sourcePosition": [
+        -2.87050724029541,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.216",
+      "sourcePosition": [
+        -3.1705071926116943,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.217",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.218",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        0.8832483291625977
+      ]
+    },
+    {
+      "name": "Keyhole.221",
+      "sourcePosition": [
+        -1.6705074310302734,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.222",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.223",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.224",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.227",
+      "sourcePosition": [
+        -3.4705071449279785,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.228",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.229",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        0.6832485198974609
+      ]
+    },
+    {
+      "name": "Keyhole.232",
+      "sourcePosition": [
+        -1.9705076217651367,
+        -8.290131568908691,
+        0.4832484722137451
+      ]
+    },
+    {
+      "name": "Keyhole.233",
+      "sourcePosition": [
+        -2.270507335662842,
+        -8.290131568908691,
+        0.4832484722137451
+      ]
+    },
+    {
+      "name": "Keyhole.234",
+      "sourcePosition": [
+        -2.570507287979126,
+        -8.290131568908691,
+        0.4832484722137451
+      ]
+    },
+    {
+      "name": "Keyhole.238",
+      "sourcePosition": [
+        -3.7705070972442627,
+        -8.290131568908691,
+        0.4832484722137451
+      ]
+    },
+    {
+      "name": "Keyhole.239",
+      "sourcePosition": [
+        -4.070507049560547,
+        -8.290131568908691,
+        0.4832484722137451
+      ]
+    },
+    {
+      "name": "Пол",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        0.08000016212463379
+      ]
+    },
+    {
+      "name": "Задняя панель",
+      "sourcePosition": [
+        -10.250377655029297,
+        -25.69629669189453,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель",
+      "sourcePosition": [
+        -7.610378742218018,
+        -25.69629669189453,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.001",
+      "sourcePosition": [
+        -10.250377655029297,
+        -25.236297607421875,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.001",
+      "sourcePosition": [
+        -7.610378742218018,
+        -25.236295700073242,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.002",
+      "sourcePosition": [
+        -10.250377655029297,
+        -24.776296615600586,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.002",
+      "sourcePosition": [
+        -7.610378742218018,
+        -24.776296615600586,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.003",
+      "sourcePosition": [
+        -10.250377655029297,
+        -24.31629753112793,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.003",
+      "sourcePosition": [
+        -7.610378742218018,
+        -24.316295623779297,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.004",
+      "sourcePosition": [
+        -10.250377655029297,
+        -23.85629653930664,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.004",
+      "sourcePosition": [
+        -7.610378742218018,
+        -23.85629653930664,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.005",
+      "sourcePosition": [
+        -10.250377655029297,
+        -23.396297454833984,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.005",
+      "sourcePosition": [
+        -7.610378742218018,
+        -23.39629554748535,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.006",
+      "sourcePosition": [
+        -10.250377655029297,
+        -22.936296463012695,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.006",
+      "sourcePosition": [
+        -7.610378742218018,
+        -22.936296463012695,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.007",
+      "sourcePosition": [
+        -10.250377655029297,
+        -22.47629737854004,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.007",
+      "sourcePosition": [
+        -7.610378742218018,
+        -22.47629737854004,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.008",
+      "sourcePosition": [
+        -10.250377655029297,
+        -22.01629638671875,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.008",
+      "sourcePosition": [
+        -7.610378742218018,
+        -22.01629638671875,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Задняя панель.009",
+      "sourcePosition": [
+        -10.250377655029297,
+        -21.556297302246094,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Подоконная панель.009",
+      "sourcePosition": [
+        -7.610378742218018,
+        -21.556297302246094,
+        0.6000000834465027
+      ]
+    },
+    {
+      "name": "Боковая стена",
+      "sourcePosition": [
+        -9.410377502441406,
+        -25.886295318603516,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Боковая секция / дверь",
+      "sourcePosition": [
+        -8.080375671386719,
+        -25.886295318603516,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Боковая стена.001",
+      "sourcePosition": [
+        -8.070377349853516,
+        -21.366296768188477,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Боковая секция / дверь.001",
+      "sourcePosition": [
+        -8.508583068847656,
+        -21.375091552734375,
+        1.614992380142212
+      ]
+    },
+    {
+      "name": "Стойка рамы",
+      "sourcePosition": [
+        -7.600376605987549,
+        -25.876296997070312,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Стойка рамы.001",
+      "sourcePosition": [
+        -7.600376605987549,
+        -24.156295776367188,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Стойка рамы.002",
+      "sourcePosition": [
+        -7.600376605987549,
+        -23.096296310424805,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Стойка рамы.003",
+      "sourcePosition": [
+        -7.600376605987549,
+        -21.376296997070312,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Ригель",
+      "sourcePosition": [
+        -7.600376605987549,
+        -23.626296997070312,
+        1.0800000429153442
+      ]
+    },
+    {
+      "name": "Ригель.001",
+      "sourcePosition": [
+        -7.600376605987549,
+        -23.626296997070312,
+        2.5899996757507324
+      ]
+    },
+    {
+      "name": "Стекло витрины",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        1.1920928955078125e-07
+      ]
+    },
+    {
+      "name": "Решётка",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.681297302246094,
+        1.4226922988891602
+      ]
+    },
+    {
+      "name": "Решётка.001",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.521297454833984,
+        1.7303845882415771
+      ]
+    },
+    {
+      "name": "Решётка.002",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.258296966552734,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.003",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.938297271728516,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.004",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.618295669555664,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.005",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.43329620361328,
+        2.0996153354644775
+      ]
+    },
+    {
+      "name": "Решётка.006",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.273296356201172,
+        2.4073076248168945
+      ]
+    },
+    {
+      "name": "Решётка.007",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.784297943115234,
+        2.4553847312927246
+      ]
+    },
+    {
+      "name": "Решётка.008",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.62429428100586,
+        2.1476922035217285
+      ]
+    },
+    {
+      "name": "Решётка.009",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.46429443359375,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.010",
+      "sourcePosition": [
+        -7.560377597808838,
+        -25.144296646118164,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.011",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.824296951293945,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.012",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.536296844482422,
+        1.7784615755081177
+      ]
+    },
+    {
+      "name": "Решётка.013",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.376296997070312,
+        1.4707691669464111
+      ]
+    },
+    {
+      "name": "Решётка.014",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.216297149658203,
+        1.1630768775939941
+      ]
+    },
+    {
+      "name": "Стекло витрины.001",
+      "sourcePosition": [
+        -7.605377674102783,
+        -22.236295700073242,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.015",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.901296615600586,
+        1.4226922988891602
+      ]
+    },
+    {
+      "name": "Решётка.016",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.741296768188477,
+        1.7303845882415771
+      ]
+    },
+    {
+      "name": "Решётка.017",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.478296279907227,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.018",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.158296585083008,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.019",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.83829689025879,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.020",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.653295516967773,
+        2.0996153354644775
+      ]
+    },
+    {
+      "name": "Решётка.021",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.493297576904297,
+        2.4073076248168945
+      ]
+    },
+    {
+      "name": "Решётка.022",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.004297256469727,
+        2.4553847312927246
+      ]
+    },
+    {
+      "name": "Решётка.023",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.844295501708984,
+        2.1476922035217285
+      ]
+    },
+    {
+      "name": "Решётка.024",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.684295654296875,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.025",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.364295959472656,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.026",
+      "sourcePosition": [
+        -7.560377597808838,
+        -22.044296264648438,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.027",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.756296157836914,
+        1.7784615755081177
+      ]
+    },
+    {
+      "name": "Решётка.028",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.596296310424805,
+        1.4707691669464111
+      ]
+    },
+    {
+      "name": "Решётка.029",
+      "sourcePosition": [
+        -7.560377597808838,
+        -21.436296463012695,
+        1.1630768775939941
+      ]
+    },
+    {
+      "name": "Ставня открытая",
+      "sourcePosition": [
+        -7.520378589630127,
+        -24.416296005249023,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Ставня открытая.001",
+      "sourcePosition": [
+        -7.520378589630127,
+        -22.83629608154297,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Боковая стена.002",
+      "sourcePosition": [
+        -9.847877502441406,
+        -21.366296768188477,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Решётка.030",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.068984985351562,
+        1.4226922988891602
+      ]
+    },
+    {
+      "name": "Решётка.031",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.908985137939453,
+        1.7303845882415771
+      ]
+    },
+    {
+      "name": "Решётка.032",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.645984649658203,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.033",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.325984954833984,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.034",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.005985260009766,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.035",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.17198371887207,
+        2.4553847312927246
+      ]
+    },
+    {
+      "name": "Решётка.036",
+      "sourcePosition": [
+        -7.560377597808838,
+        -24.01198387145996,
+        2.1476922035217285
+      ]
+    },
+    {
+      "name": "Решётка.037",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.85198402404785,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.038",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.531984329223633,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.039",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.211984634399414,
+        1.840000033378601
+      ]
+    },
+    {
+      "name": "Решётка.040",
+      "sourcePosition": [
+        -7.560377597808838,
+        -23.10223960876465,
+        1.4226922988891602
+      ]
+    },
+    {
+      "name": "Кровельный лист",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        2.9699997901916504
+      ]
+    },
+    {
+      "name": "Фриз",
+      "sourcePosition": [
+        -7.540377140045166,
+        -23.626296997070312,
+        2.7799997329711914
+      ]
+    },
+    {
+      "name": "Фриз.001",
+      "sourcePosition": [
+        -10.320377349853516,
+        -23.626296997070312,
+        2.7799997329711914
+      ]
+    },
+    {
+      "name": "Боковой фриз",
+      "sourcePosition": [
+        -8.930377960205078,
+        -25.92629623413086,
+        2.7799997329711914
+      ]
+    },
+    {
+      "name": "Боковой фриз.001",
+      "sourcePosition": [
+        -8.930377960205078,
+        -21.326297760009766,
+        2.7799997329711914
+      ]
+    },
+    {
+      "name": "Продукты",
+      "sourcePosition": [
+        -7.482376575469971,
+        -23.626296997070312,
+        2.7799997329711914
+      ]
+    },
+    {
+      "name": "Фальц кровли",
+      "sourcePosition": [
+        -8.930377960205078,
+        -25.966297149658203,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.001",
+      "sourcePosition": [
+        -8.930377960205078,
+        -25.576297760009766,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.002",
+      "sourcePosition": [
+        -8.930377960205078,
+        -25.186296463012695,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.003",
+      "sourcePosition": [
+        -8.930377960205078,
+        -24.796297073364258,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.004",
+      "sourcePosition": [
+        -8.930377960205078,
+        -24.406295776367188,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.005",
+      "sourcePosition": [
+        -8.930377960205078,
+        -24.01629638671875,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.006",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.007",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.236297607421875,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.008",
+      "sourcePosition": [
+        -8.930377960205078,
+        -22.846296310424805,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.009",
+      "sourcePosition": [
+        -8.930377960205078,
+        -22.456296920776367,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.010",
+      "sourcePosition": [
+        -8.930377960205078,
+        -22.066295623779297,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.011",
+      "sourcePosition": [
+        -8.930377960205078,
+        -21.67629623413086,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Фальц кровли.012",
+      "sourcePosition": [
+        -8.930377960205078,
+        -21.286296844482422,
+        3.0219998359680176
+      ]
+    },
+    {
+      "name": "Боковина стеллажа",
+      "sourcePosition": [
+        -9.890377044677734,
+        -24.69629669189453,
+        1.2799999713897705
+      ]
+    },
+    {
+      "name": "Боковина стеллажа.001",
+      "sourcePosition": [
+        -9.890377044677734,
+        -22.65629768371582,
+        1.2799999713897705
+      ]
+    },
+    {
+      "name": "Полка витрины",
+      "sourcePosition": [
+        -7.840378284454346,
+        -25.01629638671875,
+        1.100000023841858
+      ]
+    },
+    {
+      "name": "Полка витрины.001",
+      "sourcePosition": [
+        -7.840378284454346,
+        -25.01629638671875,
+        1.559999942779541
+      ]
+    },
+    {
+      "name": "Полка витрины.002",
+      "sourcePosition": [
+        -7.840378284454346,
+        -25.01629638671875,
+        2.0199999809265137
+      ]
+    },
+    {
+      "name": "Полка витрины.003",
+      "sourcePosition": [
+        -7.840378284454346,
+        -22.236297607421875,
+        1.100000023841858
+      ]
+    },
+    {
+      "name": "Полка витрины.004",
+      "sourcePosition": [
+        -7.840378284454346,
+        -22.236297607421875,
+        1.559999942779541
+      ]
+    },
+    {
+      "name": "Полка витрины.005",
+      "sourcePosition": [
+        -7.840378284454346,
+        -22.236297607421875,
+        2.0199999809265137
+      ]
+    },
+    {
+      "name": "Корпус холодильника",
+      "sourcePosition": [
+        -9.85037612915039,
+        -22.42629623413086,
+        1.2799999713897705
+      ]
+    },
+    {
+      "name": "Корпус холодильника.001",
+      "sourcePosition": [
+        -9.85037612915039,
+        -21.58629608154297,
+        1.2799999713897705
+      ]
+    },
+    {
+      "name": "Задник",
+      "sourcePosition": [
+        -10.17037582397461,
+        -22.006296157836914,
+        1.2799999713897705
+      ]
+    },
+    {
+      "name": "Панель",
+      "sourcePosition": [
+        -9.85037612915039,
+        -22.006296157836914,
+        0.2900000810623169
+      ]
+    },
+    {
+      "name": "Панель.001",
+      "sourcePosition": [
+        -9.85037612915039,
+        -22.006296157836914,
+        2.319999933242798
+      ]
+    },
+    {
+      "name": "Полка холодильника",
+      "sourcePosition": [
+        -9.830377578735352,
+        -22.006296157836914,
+        0.47000014781951904
+      ]
+    },
+    {
+      "name": "Полка холодильника.001",
+      "sourcePosition": [
+        -9.830377578735352,
+        -22.006296157836914,
+        0.9100000858306885
+      ]
+    },
+    {
+      "name": "Полка холодильника.002",
+      "sourcePosition": [
+        -9.830377578735352,
+        -22.006296157836914,
+        1.350000023841858
+      ]
+    },
+    {
+      "name": "Полка холодильника.003",
+      "sourcePosition": [
+        -9.830377578735352,
+        -22.006296157836914,
+        1.7899999618530273
+      ]
+    },
+    {
+      "name": "Дверца стеклянная",
+      "sourcePosition": [
+        -9.491376876831055,
+        -22.006296157836914,
+        1.340000033378601
+      ]
+    },
+    {
+      "name": "Уплотнитель",
+      "sourcePosition": [
+        -9.480377197265625,
+        -22.411296844482422,
+        1.3300000429153442
+      ]
+    },
+    {
+      "name": "Уплотнитель.001",
+      "sourcePosition": [
+        -9.480377197265625,
+        -21.601295471191406,
+        1.3300000429153442
+      ]
+    },
+    {
+      "name": "Ручка",
+      "sourcePosition": [
+        -9.450376510620117,
+        -21.626296997070312,
+        1.2899999618530273
+      ]
+    },
+    {
+      "name": "Водка",
+      "sourcePosition": [
+        -9.710376739501953,
+        -23.116296768188477,
+        1.097000002861023
+      ]
+    },
+    {
+      "name": "Пробка",
+      "sourcePosition": [
+        -9.710376739501953,
+        -23.249296188354492,
+        1.5520000457763672
+      ]
+    },
+    {
+      "name": "Этикетка",
+      "sourcePosition": [
+        -9.710376739501953,
+        -23.249296188354492,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Водка.002",
+      "sourcePosition": [
+        -9.710376739501953,
+        -22.964296340942383,
+        1.097000002861023
+      ]
+    },
+    {
+      "name": "Пробка.001",
+      "sourcePosition": [
+        -9.710376739501953,
+        -23.04229736328125,
+        1.5520000457763672
+      ]
+    },
+    {
+      "name": "Этикетка.001",
+      "sourcePosition": [
+        -9.710376739501953,
+        -23.04229736328125,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Водка.004",
+      "sourcePosition": [
+        -9.710376739501953,
+        -22.812297821044922,
+        1.097000002861023
+      ]
+    },
+    {
+      "name": "Пробка.002",
+      "sourcePosition": [
+        -9.710376739501953,
+        -22.835296630859375,
+        1.5520000457763672
+      ]
+    },
+    {
+      "name": "Этикетка.002",
+      "sourcePosition": [
+        -9.710376739501953,
+        -22.835296630859375,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Чай с жасмином • упаковка.004",
+      "sourcePosition": [
+        -7.795553684234619,
+        -25.69629669189453,
+        1.2177207469940186
+      ]
+    },
+    {
+      "name": "Чай с самоваром • упаковка.005",
+      "sourcePosition": [
+        -7.777426242828369,
+        -25.502296447753906,
+        1.213544487953186
+      ]
+    },
+    {
+      "name": "Печенье • упаковка.003",
+      "sourcePosition": [
+        -7.836567401885986,
+        -25.30829620361328,
+        1.2144566774368286
+      ]
+    },
+    {
+      "name": "Шоколад • упаковка.008",
+      "sourcePosition": [
+        -7.809422016143799,
+        -25.114295959472656,
+        1.2115024328231812
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.011",
+      "sourcePosition": [
+        -7.843893527984619,
+        -24.92029571533203,
+        1.2067673206329346
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.012",
+      "sourcePosition": [
+        -7.835653781890869,
+        -24.72629737854004,
+        1.2167645692825317
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.009",
+      "sourcePosition": [
+        -7.857052326202393,
+        -24.532297134399414,
+        1.2120566368103027
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.010",
+      "sourcePosition": [
+        -7.85154390335083,
+        -24.33829689025879,
+        1.199155330657959
+      ]
+    },
+    {
+      "name": "Шоколад • упаковка.009",
+      "sourcePosition": [
+        -7.842724323272705,
+        -25.69629669189453,
+        1.6758450269699097
+      ]
+    },
+    {
+      "name": "Печенье • упаковка.004",
+      "sourcePosition": [
+        -7.798161029815674,
+        -25.502296447753906,
+        1.6719306707382202
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.013",
+      "sourcePosition": [
+        -7.8514180183410645,
+        -25.30829620361328,
+        1.662561058998108
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.014",
+      "sourcePosition": [
+        -7.805897235870361,
+        -25.114295959472656,
+        1.667953610420227
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.011",
+      "sourcePosition": [
+        -7.845432758331299,
+        -24.92029571533203,
+        1.6697982549667358
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.003",
+      "sourcePosition": [
+        -7.795740604400635,
+        -24.72629737854004,
+        1.6796208620071411
+      ]
+    },
+    {
+      "name": "Какао • упаковка.014",
+      "sourcePosition": [
+        -7.811336994171143,
+        -24.532297134399414,
+        1.6731199026107788
+      ]
+    },
+    {
+      "name": "Какао • упаковка.015",
+      "sourcePosition": [
+        -7.855041980743408,
+        -24.33829689025879,
+        1.6721805334091187
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.015",
+      "sourcePosition": [
+        -7.829514026641846,
+        -25.69629669189453,
+        2.1299102306365967
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.016",
+      "sourcePosition": [
+        -7.836609363555908,
+        -25.502296447753906,
+        2.1252341270446777
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.004",
+      "sourcePosition": [
+        -7.7885823249816895,
+        -25.30829620361328,
+        2.1301393508911133
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.005",
+      "sourcePosition": [
+        -7.797253131866455,
+        -25.114295959472656,
+        2.12959885597229
+      ]
+    },
+    {
+      "name": "Какао • упаковка.016",
+      "sourcePosition": [
+        -7.814713001251221,
+        -24.92029571533203,
+        2.1301374435424805
+      ]
+    },
+    {
+      "name": "Какао • упаковка.017",
+      "sourcePosition": [
+        -7.8231072425842285,
+        -24.72629737854004,
+        2.1273441314697266
+      ]
+    },
+    {
+      "name": "Соль • упаковка.010",
+      "sourcePosition": [
+        -7.777744770050049,
+        -24.532297134399414,
+        2.127136468887329
+      ]
+    },
+    {
+      "name": "Соль • упаковка.011",
+      "sourcePosition": [
+        -7.811008930206299,
+        -24.33829689025879,
+        2.131082057952881
+      ]
+    },
+    {
+      "name": "Чай с жасмином • упаковка.005",
+      "sourcePosition": [
+        -7.848270893096924,
+        -22.916296005249023,
+        1.2108341455459595
+      ]
+    },
+    {
+      "name": "Чай с самоваром • упаковка.006",
+      "sourcePosition": [
+        -7.779354572296143,
+        -22.7222957611084,
+        1.203447937965393
+      ]
+    },
+    {
+      "name": "Шоколад • упаковка.010",
+      "sourcePosition": [
+        -7.841118335723877,
+        -22.528295516967773,
+        1.2114639282226562
+      ]
+    },
+    {
+      "name": "Шоколад • упаковка.011",
+      "sourcePosition": [
+        -7.807684421539307,
+        -22.33429718017578,
+        1.2142750024795532
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.017",
+      "sourcePosition": [
+        -7.781311511993408,
+        -22.140296936035156,
+        1.21381676197052
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.018",
+      "sourcePosition": [
+        -7.857700824737549,
+        -21.94629669189453,
+        1.216589093208313
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.006",
+      "sourcePosition": [
+        -7.796192646026611,
+        -21.752296447753906,
+        1.2163124084472656
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.007",
+      "sourcePosition": [
+        -7.84891939163208,
+        -21.55829620361328,
+        1.2135698795318604
+      ]
+    },
+    {
+      "name": "Печенье • упаковка.005",
+      "sourcePosition": [
+        -7.8083062171936035,
+        -22.916296005249023,
+        1.6757398843765259
+      ]
+    },
+    {
+      "name": "Шоколад • упаковка.012",
+      "sourcePosition": [
+        -7.779524326324463,
+        -22.7222957611084,
+        1.6664352416992188
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.019",
+      "sourcePosition": [
+        -7.850452899932861,
+        -22.528295516967773,
+        1.6666474342346191
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.020",
+      "sourcePosition": [
+        -7.77543306350708,
+        -22.33429718017578,
+        1.6742584705352783
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.012",
+      "sourcePosition": [
+        -7.849695682525635,
+        -22.140296936035156,
+        1.6635643243789673
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.013",
+      "sourcePosition": [
+        -7.778110980987549,
+        -21.94629669189453,
+        1.6715651750564575
+      ]
+    },
+    {
+      "name": "Какао • упаковка.018",
+      "sourcePosition": [
+        -7.792160511016846,
+        -21.752296447753906,
+        1.662510633468628
+      ]
+    },
+    {
+      "name": "Какао • упаковка.019",
+      "sourcePosition": [
+        -7.781347751617432,
+        -21.55829620361328,
+        1.6728564500808716
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.021",
+      "sourcePosition": [
+        -7.829784870147705,
+        -22.916296005249023,
+        2.126187324523926
+      ]
+    },
+    {
+      "name": "Горошек • упаковка.022",
+      "sourcePosition": [
+        -7.842857837677002,
+        -22.7222957611084,
+        2.1333694458007812
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.008",
+      "sourcePosition": [
+        -7.832603931427002,
+        -22.528295516967773,
+        2.1307315826416016
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.014",
+      "sourcePosition": [
+        -7.78904390335083,
+        -22.33429718017578,
+        2.1288931369781494
+      ]
+    },
+    {
+      "name": "Какао • упаковка.020",
+      "sourcePosition": [
+        -7.776272296905518,
+        -22.140296936035156,
+        2.124763250350952
+      ]
+    },
+    {
+      "name": "Какао • упаковка.021",
+      "sourcePosition": [
+        -7.793694019317627,
+        -21.94629669189453,
+        2.137035846710205
+      ]
+    },
+    {
+      "name": "Соль • упаковка.012",
+      "sourcePosition": [
+        -7.792158603668213,
+        -21.752296447753906,
+        2.134718179702759
+      ]
+    },
+    {
+      "name": "Соль • упаковка.013",
+      "sourcePosition": [
+        -7.817959308624268,
+        -21.55829620361328,
+        2.135974407196045
+      ]
+    },
+    {
+      "name": "Лимонад",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        0.48200005292892456
+      ]
+    },
+    {
+      "name": "Пробка.003",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        0.7760000824928284
+      ]
+    },
+    {
+      "name": "Этикетка.003",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        0.6040000319480896
+      ]
+    },
+    {
+      "name": "Лимонад.002",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        0.48200005292892456
+      ]
+    },
+    {
+      "name": "Пробка.004",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        0.7760000824928284
+      ]
+    },
+    {
+      "name": "Этикетка.004",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        0.6040000319480896
+      ]
+    },
+    {
+      "name": "Лимонад.004",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        0.48200005292892456
+      ]
+    },
+    {
+      "name": "Пробка.005",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        0.7760000824928284
+      ]
+    },
+    {
+      "name": "Этикетка.005",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        0.6040000319480896
+      ]
+    },
+    {
+      "name": "Лимонад.006",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        0.48200005292892456
+      ]
+    },
+    {
+      "name": "Пробка.006",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        0.7760000824928284
+      ]
+    },
+    {
+      "name": "Этикетка.006",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        0.6040000319480896
+      ]
+    },
+    {
+      "name": "Лимонад.008",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        0.48200005292892456
+      ]
+    },
+    {
+      "name": "Пробка.007",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        0.7760000824928284
+      ]
+    },
+    {
+      "name": "Этикетка.007",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        0.6040000319480896
+      ]
+    },
+    {
+      "name": "Вода",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        0.9220000505447388
+      ]
+    },
+    {
+      "name": "Пробка.008",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        1.215999960899353
+      ]
+    },
+    {
+      "name": "Этикетка.008",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        1.0440000295639038
+      ]
+    },
+    {
+      "name": "Вода.002",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        0.9220000505447388
+      ]
+    },
+    {
+      "name": "Пробка.009",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        1.215999960899353
+      ]
+    },
+    {
+      "name": "Этикетка.009",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        1.0440000295639038
+      ]
+    },
+    {
+      "name": "Вода.004",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        0.9220000505447388
+      ]
+    },
+    {
+      "name": "Пробка.010",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        1.215999960899353
+      ]
+    },
+    {
+      "name": "Этикетка.010",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        1.0440000295639038
+      ]
+    },
+    {
+      "name": "Вода.006",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        0.9220000505447388
+      ]
+    },
+    {
+      "name": "Пробка.011",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        1.215999960899353
+      ]
+    },
+    {
+      "name": "Этикетка.011",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        1.0440000295639038
+      ]
+    },
+    {
+      "name": "Вода.008",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        0.9220000505447388
+      ]
+    },
+    {
+      "name": "Пробка.012",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        1.215999960899353
+      ]
+    },
+    {
+      "name": "Этикетка.012",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        1.0440000295639038
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.015",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        1.4769999980926514
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.016",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        1.4769999980926514
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.017",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        1.4769999980926514
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.009",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        1.4769999980926514
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.018",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        1.4769999980926514
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.010",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.306297302246094,
+        1.9170000553131104
+      ]
+    },
+    {
+      "name": "Сок апельсиновый • упаковка.011",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.156295776367188,
+        1.9170000553131104
+      ]
+    },
+    {
+      "name": "Сок яблочный • упаковка.019",
+      "sourcePosition": [
+        -9.690376281738281,
+        -22.006296157836914,
+        1.9170000553131104
+      ]
+    },
+    {
+      "name": "Пиво",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        1.8020000457763672
+      ]
+    },
+    {
+      "name": "Пробка.013",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        2.0959999561309814
+      ]
+    },
+    {
+      "name": "Этикетка.013",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.85629653930664,
+        1.9240000247955322
+      ]
+    },
+    {
+      "name": "Пиво.002",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        1.8020000457763672
+      ]
+    },
+    {
+      "name": "Пробка.014",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        2.0959999561309814
+      ]
+    },
+    {
+      "name": "Этикетка.014",
+      "sourcePosition": [
+        -9.690376281738281,
+        -21.706296920776367,
+        1.9240000247955322
+      ]
+    },
+    {
+      "name": "Корпус светильника",
+      "sourcePosition": [
+        -10.15037727355957,
+        -23.626296997070312,
+        2.5199999809265137
+      ]
+    },
+    {
+      "name": "Люминесцентная трубка",
+      "sourcePosition": [
+        -10.070377349853516,
+        -23.626296997070312,
+        2.5
+      ]
+    },
+    {
+      "name": "Сок яблочный",
+      "sourcePosition": [
+        -9.777765274047852,
+        -24.562297821044922,
+        0.8200000524520874
+      ]
+    },
+    {
+      "name": "Сок апельсиновый",
+      "sourcePosition": [
+        -9.7615966796875,
+        -24.402297973632812,
+        0.8200000524520874
+      ]
+    },
+    {
+      "name": "Сок яблочный.001",
+      "sourcePosition": [
+        -9.78921127319336,
+        -24.24229621887207,
+        0.8200000524520874
+      ]
+    },
+    {
+      "name": "Сок апельсиновый.001",
+      "sourcePosition": [
+        -9.79092025756836,
+        -24.08229637145996,
+        0.8200000524520874
+      ]
+    },
+    {
+      "name": "Сок яблочный.002",
+      "sourcePosition": [
+        -9.71152114868164,
+        -23.92229652404785,
+        0.8200000524520874
+      ]
+    },
+    {
+      "name": "Горошек",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.7500000596046448
+      ]
+    },
+    {
+      "name": "Закаточный ободок",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.6850000619888306
+      ]
+    },
+    {
+      "name": "Закаточный ободок.001",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.8080000877380371
+      ]
+    },
+    {
+      "name": "Горошек.001",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.8800000548362732
+      ]
+    },
+    {
+      "name": "Закаточный ободок.002",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.815000057220459
+      ]
+    },
+    {
+      "name": "Закаточный ободок.003",
+      "sourcePosition": [
+        -9.750377655029297,
+        -23.611297607421875,
+        0.9380000829696655
+      ]
+    },
+    {
+      "name": "Горошек.002",
+      "sourcePosition": [
+        -9.784034729003906,
+        -23.418296813964844,
+        0.7500000596046448
+      ]
+    },
+    {
+      "name": "Закаточный ободок.004",
+      "sourcePosition": [
+        -9.784034729003906,
+        -23.418296813964844,
+        0.6850000619888306
+      ]
+    },
+    {
+      "name": "Закаточный ободок.005",
+      "sourcePosition": [
+        -9.784034729003906,
+        -23.418296813964844,
+        0.8080000877380371
+      ]
+    },
+    {
+      "name": "Горошек.003",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.7500000596046448
+      ]
+    },
+    {
+      "name": "Закаточный ободок.006",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.6850000619888306
+      ]
+    },
+    {
+      "name": "Закаточный ободок.007",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.8080000877380371
+      ]
+    },
+    {
+      "name": "Горошек.004",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.8800000548362732
+      ]
+    },
+    {
+      "name": "Закаточный ободок.008",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.815000057220459
+      ]
+    },
+    {
+      "name": "Закаточный ободок.009",
+      "sourcePosition": [
+        -9.786748886108398,
+        -23.225297927856445,
+        0.9380000829696655
+      ]
+    },
+    {
+      "name": "Горошек.005",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.7500000596046448
+      ]
+    },
+    {
+      "name": "Закаточный ободок.010",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.6850000619888306
+      ]
+    },
+    {
+      "name": "Закаточный ободок.011",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.8080000877380371
+      ]
+    },
+    {
+      "name": "Горошек.006",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.8800000548362732
+      ]
+    },
+    {
+      "name": "Закаточный ободок.012",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.815000057220459
+      ]
+    },
+    {
+      "name": "Закаточный ободок.013",
+      "sourcePosition": [
+        -9.756021499633789,
+        -23.032297134399414,
+        0.9380000829696655
+      ]
+    },
+    {
+      "name": "Горошек.007",
+      "sourcePosition": [
+        -9.720104217529297,
+        -22.839296340942383,
+        0.7500000596046448
+      ]
+    },
+    {
+      "name": "Закаточный ободок.014",
+      "sourcePosition": [
+        -9.720104217529297,
+        -22.839296340942383,
+        0.6850000619888306
+      ]
+    },
+    {
+      "name": "Закаточный ободок.015",
+      "sourcePosition": [
+        -9.720104217529297,
+        -22.839296340942383,
+        0.8080000877380371
+      ]
+    },
+    {
+      "name": "Чай с жасмином",
+      "sourcePosition": [
+        -9.7603759765625,
+        -24.552295684814453,
+        1.1579999923706055
+      ]
+    },
+    {
+      "name": "Чай с жасмином.001",
+      "sourcePosition": [
+        -9.7603759765625,
+        -24.552295684814453,
+        1.284999966621399
+      ]
+    },
+    {
+      "name": "Чай с самоваром",
+      "sourcePosition": [
+        -9.7603759765625,
+        -24.35829734802246,
+        1.1579999923706055
+      ]
+    },
+    {
+      "name": "Какао",
+      "sourcePosition": [
+        -9.7603759765625,
+        -24.164297103881836,
+        1.1579999923706055
+      ]
+    },
+    {
+      "name": "Какао.001",
+      "sourcePosition": [
+        -9.7603759765625,
+        -24.164297103881836,
+        1.284999966621399
+      ]
+    },
+    {
+      "name": "Печенье",
+      "sourcePosition": [
+        -9.7603759765625,
+        -23.99629783630371,
+        1.1269999742507935
+      ]
+    },
+    {
+      "name": "Печенье.001",
+      "sourcePosition": [
+        -9.7603759765625,
+        -23.99629783630371,
+        1.1920000314712524
+      ]
+    },
+    {
+      "name": "Шоколад",
+      "sourcePosition": [
+        -9.785377502441406,
+        -23.69629669189453,
+        1.1269999742507935
+      ]
+    },
+    {
+      "name": "Шоколад.001",
+      "sourcePosition": [
+        -9.785377502441406,
+        -23.69629669189453,
+        1.1920000314712524
+      ]
+    },
+    {
+      "name": "Шоколад.002",
+      "sourcePosition": [
+        -9.785377502441406,
+        -23.69629669189453,
+        1.2569999694824219
+      ]
+    },
+    {
+      "name": "Печенье.002",
+      "sourcePosition": [
+        -9.81037712097168,
+        -23.396297454833984,
+        1.1269999742507935
+      ]
+    },
+    {
+      "name": "Печенье.003",
+      "sourcePosition": [
+        -9.81037712097168,
+        -23.396297454833984,
+        1.1920000314712524
+      ]
+    },
+    {
+      "name": "Какао.002",
+      "sourcePosition": [
+        -9.785629272460938,
+        -24.566295623779297,
+        1.6449999809265137
+      ]
+    },
+    {
+      "name": "Чай с жасмином.002",
+      "sourcePosition": [
+        -9.737533569335938,
+        -24.388296127319336,
+        1.6449999809265137
+      ]
+    },
+    {
+      "name": "Чай с самоваром.001",
+      "sourcePosition": [
+        -9.741939544677734,
+        -24.210296630859375,
+        1.6449999809265137
+      ]
+    },
+    {
+      "name": "Пакет • Драже",
+      "sourcePosition": [
+        -9.79537582397461,
+        -24.001296997070312,
+        1.5049999952316284
+      ]
+    },
+    {
+      "name": "Перевязка",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.98529624938965,
+        1.753000020980835
+      ]
+    },
+    {
+      "name": "Драже",
+      "sourcePosition": [
+        -9.797317504882812,
+        -23.932723999023438,
+        1.5159835815429688
+      ]
+    },
+    {
+      "name": "Драже.001",
+      "sourcePosition": [
+        -9.831842422485352,
+        -23.955001831054688,
+        1.5208686590194702
+      ]
+    },
+    {
+      "name": "Драже.002",
+      "sourcePosition": [
+        -9.861698150634766,
+        -24.016557693481445,
+        1.5222890377044678
+      ]
+    },
+    {
+      "name": "Драже.003",
+      "sourcePosition": [
+        -9.812644958496094,
+        -24.064132690429688,
+        1.517346978187561
+      ]
+    },
+    {
+      "name": "Драже.004",
+      "sourcePosition": [
+        -9.76578140258789,
+        -24.059490203857422,
+        1.521349310874939
+      ]
+    },
+    {
+      "name": "Драже.005",
+      "sourcePosition": [
+        -9.731464385986328,
+        -24.02396583557129,
+        1.5097764730453491
+      ]
+    },
+    {
+      "name": "Драже.006",
+      "sourcePosition": [
+        -9.741727828979492,
+        -23.967273712158203,
+        1.521006464958191
+      ]
+    },
+    {
+      "name": "Драже.007",
+      "sourcePosition": [
+        -9.824771881103516,
+        -23.940217971801758,
+        1.5642870664596558
+      ]
+    },
+    {
+      "name": "Драже.008",
+      "sourcePosition": [
+        -9.842321395874023,
+        -23.995546340942383,
+        1.5610895156860352
+      ]
+    },
+    {
+      "name": "Драже.009",
+      "sourcePosition": [
+        -9.831735610961914,
+        -24.044979095458984,
+        1.5673284530639648
+      ]
+    },
+    {
+      "name": "Драже.010",
+      "sourcePosition": [
+        -9.786035537719727,
+        -24.07410430908203,
+        1.5695879459381104
+      ]
+    },
+    {
+      "name": "Драже.011",
+      "sourcePosition": [
+        -9.757226943969727,
+        -24.043622970581055,
+        1.5659055709838867
+      ]
+    },
+    {
+      "name": "Драже.012",
+      "sourcePosition": [
+        -9.738924026489258,
+        -23.971946716308594,
+        1.5638436079025269
+      ]
+    },
+    {
+      "name": "Драже.013",
+      "sourcePosition": [
+        -9.775197982788086,
+        -23.94565773010254,
+        1.5623589754104614
+      ]
+    },
+    {
+      "name": "Драже.014",
+      "sourcePosition": [
+        -9.822578430175781,
+        -23.975799560546875,
+        1.6138930320739746
+      ]
+    },
+    {
+      "name": "Драже.015",
+      "sourcePosition": [
+        -9.834430694580078,
+        -24.02650260925293,
+        1.6016380786895752
+      ]
+    },
+    {
+      "name": "Драже.016",
+      "sourcePosition": [
+        -9.806350708007812,
+        -24.054271697998047,
+        1.6078237295150757
+      ]
+    },
+    {
+      "name": "Драже.017",
+      "sourcePosition": [
+        -9.785552978515625,
+        -24.03374481201172,
+        1.6060044765472412
+      ]
+    },
+    {
+      "name": "Драже.018",
+      "sourcePosition": [
+        -9.761333465576172,
+        -24.01323699951172,
+        1.6044949293136597
+      ]
+    },
+    {
+      "name": "Драже.019",
+      "sourcePosition": [
+        -9.773311614990234,
+        -23.97282600402832,
+        1.6058546304702759
+      ]
+    },
+    {
+      "name": "Драже.020",
+      "sourcePosition": [
+        -9.794759750366211,
+        -23.95447540283203,
+        1.6062854528427124
+      ]
+    },
+    {
+      "name": "Пакет • Драже.001",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.708297729492188,
+        1.5049999952316284
+      ]
+    },
+    {
+      "name": "Перевязка.001",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.692296981811523,
+        1.753000020980835
+      ]
+    },
+    {
+      "name": "Драже.021",
+      "sourcePosition": [
+        -9.792533874511719,
+        -23.63270378112793,
+        1.5211758613586426
+      ]
+    },
+    {
+      "name": "Драже.022",
+      "sourcePosition": [
+        -9.825735092163086,
+        -23.674564361572266,
+        1.5208719968795776
+      ]
+    },
+    {
+      "name": "Драже.023",
+      "sourcePosition": [
+        -9.849529266357422,
+        -23.724224090576172,
+        1.508436679840088
+      ]
+    },
+    {
+      "name": "Драже.024",
+      "sourcePosition": [
+        -9.829301834106445,
+        -23.7735652923584,
+        1.5160592794418335
+      ]
+    },
+    {
+      "name": "Драже.025",
+      "sourcePosition": [
+        -9.767894744873047,
+        -23.767671585083008,
+        1.5158439874649048
+      ]
+    },
+    {
+      "name": "Драже.026",
+      "sourcePosition": [
+        -9.755765914916992,
+        -23.717613220214844,
+        1.5070897340774536
+      ]
+    },
+    {
+      "name": "Драже.027",
+      "sourcePosition": [
+        -9.753019332885742,
+        -23.66229248046875,
+        1.5145150423049927
+      ]
+    },
+    {
+      "name": "Драже.028",
+      "sourcePosition": [
+        -9.834552764892578,
+        -23.643983840942383,
+        1.5551546812057495
+      ]
+    },
+    {
+      "name": "Драже.029",
+      "sourcePosition": [
+        -9.840885162353516,
+        -23.692384719848633,
+        1.5707275867462158
+      ]
+    },
+    {
+      "name": "Драже.030",
+      "sourcePosition": [
+        -9.838661193847656,
+        -23.744152069091797,
+        1.5585476160049438
+      ]
+    },
+    {
+      "name": "Драже.031",
+      "sourcePosition": [
+        -9.785329818725586,
+        -23.779451370239258,
+        1.5682181119918823
+      ]
+    },
+    {
+      "name": "Драже.032",
+      "sourcePosition": [
+        -9.754096984863281,
+        -23.739246368408203,
+        1.5612125396728516
+      ]
+    },
+    {
+      "name": "Драже.033",
+      "sourcePosition": [
+        -9.757137298583984,
+        -23.687284469604492,
+        1.5543793439865112
+      ]
+    },
+    {
+      "name": "Драже.034",
+      "sourcePosition": [
+        -9.779302597045898,
+        -23.64219093322754,
+        1.56374192237854
+      ]
+    },
+    {
+      "name": "Драже.035",
+      "sourcePosition": [
+        -9.827306747436523,
+        -23.690675735473633,
+        1.6157301664352417
+      ]
+    },
+    {
+      "name": "Драже.036",
+      "sourcePosition": [
+        -9.823135375976562,
+        -23.72100257873535,
+        1.6131401062011719
+      ]
+    },
+    {
+      "name": "Драже.037",
+      "sourcePosition": [
+        -9.820505142211914,
+        -23.7560977935791,
+        1.6101948022842407
+      ]
+    },
+    {
+      "name": "Драже.038",
+      "sourcePosition": [
+        -9.757965087890625,
+        -23.750152587890625,
+        1.603960633277893
+      ]
+    },
+    {
+      "name": "Драже.039",
+      "sourcePosition": [
+        -9.762788772583008,
+        -23.70577049255371,
+        1.6062101125717163
+      ]
+    },
+    {
+      "name": "Драже.040",
+      "sourcePosition": [
+        -9.763370513916016,
+        -23.6613826751709,
+        1.6083678007125854
+      ]
+    },
+    {
+      "name": "Драже.041",
+      "sourcePosition": [
+        -9.815166473388672,
+        -23.666711807250977,
+        1.604175329208374
+      ]
+    },
+    {
+      "name": "Пакет • Пряник",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.41529655456543,
+        1.5049999952316284
+      ]
+    },
+    {
+      "name": "Перевязка.002",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.3992977142334,
+        1.753000020980835
+      ]
+    },
+    {
+      "name": "Сушка",
+      "sourcePosition": [
+        -9.804813385009766,
+        -23.34929656982422,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.001",
+      "sourcePosition": [
+        -9.83407974243164,
+        -23.374147415161133,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.002",
+      "sourcePosition": [
+        -9.85877799987793,
+        -23.429983139038086,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.003",
+      "sourcePosition": [
+        -9.82110595703125,
+        -23.474761962890625,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.004",
+      "sourcePosition": [
+        -9.767786026000977,
+        -23.474761962890625,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.005",
+      "sourcePosition": [
+        -9.750030517578125,
+        -23.429983139038086,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.006",
+      "sourcePosition": [
+        -9.754085540771484,
+        -23.374147415161133,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.007",
+      "sourcePosition": [
+        -9.810575485229492,
+        -23.358688354492188,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.008",
+      "sourcePosition": [
+        -9.836536407470703,
+        -23.406532287597656,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.009",
+      "sourcePosition": [
+        -9.820980072021484,
+        -23.460975646972656,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.010",
+      "sourcePosition": [
+        -9.789350509643555,
+        -23.481021881103516,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.011",
+      "sourcePosition": [
+        -9.758506774902344,
+        -23.451576232910156,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.012",
+      "sourcePosition": [
+        -9.751121520996094,
+        -23.394811630249023,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.013",
+      "sourcePosition": [
+        -9.790300369262695,
+        -23.353471755981445,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.014",
+      "sourcePosition": [
+        -9.842002868652344,
+        -23.392202377319336,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.015",
+      "sourcePosition": [
+        -9.832084655761719,
+        -23.43468475341797,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.016",
+      "sourcePosition": [
+        -9.808103561401367,
+        -23.462568283081055,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.017",
+      "sourcePosition": [
+        -9.774324417114258,
+        -23.45485496520996,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.018",
+      "sourcePosition": [
+        -9.746513366699219,
+        -23.417354583740234,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.019",
+      "sourcePosition": [
+        -9.784004211425781,
+        -23.37830352783203,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.020",
+      "sourcePosition": [
+        -9.81279182434082,
+        -23.367109298706055,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Пакет • Пряник.001",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.122297286987305,
+        1.5049999952316284
+      ]
+    },
+    {
+      "name": "Перевязка.003",
+      "sourcePosition": [
+        -9.79537582397461,
+        -23.10629653930664,
+        1.753000020980835
+      ]
+    },
+    {
+      "name": "Сушка.021",
+      "sourcePosition": [
+        -9.785835266113281,
+        -23.056297302246094,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.022",
+      "sourcePosition": [
+        -9.822914123535156,
+        -23.081146240234375,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.023",
+      "sourcePosition": [
+        -9.833221435546875,
+        -23.13698387145996,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.024",
+      "sourcePosition": [
+        -9.804447174072266,
+        -23.181760787963867,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.025",
+      "sourcePosition": [
+        -9.76998519897461,
+        -23.181760787963867,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.026",
+      "sourcePosition": [
+        -9.734102249145508,
+        -23.13698387145996,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.027",
+      "sourcePosition": [
+        -9.751531600952148,
+        -23.081146240234375,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.028",
+      "sourcePosition": [
+        -9.836030960083008,
+        -23.065689086914062,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.029",
+      "sourcePosition": [
+        -9.851264953613281,
+        -23.1135311126709,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.030",
+      "sourcePosition": [
+        -9.83515739440918,
+        -23.16797637939453,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.031",
+      "sourcePosition": [
+        -9.787893295288086,
+        -23.18802261352539,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.032",
+      "sourcePosition": [
+        -9.757152557373047,
+        -23.15857696533203,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.033",
+      "sourcePosition": [
+        -9.73685073852539,
+        -23.1018123626709,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.034",
+      "sourcePosition": [
+        -9.775346755981445,
+        -23.06047248840332,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.035",
+      "sourcePosition": [
+        -9.826919555664062,
+        -23.099201202392578,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.036",
+      "sourcePosition": [
+        -9.82264518737793,
+        -23.141685485839844,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.037",
+      "sourcePosition": [
+        -9.816940307617188,
+        -23.16956901550293,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.038",
+      "sourcePosition": [
+        -9.777416229248047,
+        -23.161855697631836,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.039",
+      "sourcePosition": [
+        -9.76866340637207,
+        -23.124353408813477,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.040",
+      "sourcePosition": [
+        -9.766685485839844,
+        -23.085304260253906,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.041",
+      "sourcePosition": [
+        -9.805007934570312,
+        -23.07411003112793,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Пакет • Пряник.002",
+      "sourcePosition": [
+        -9.79537582397461,
+        -22.829296112060547,
+        1.5049999952316284
+      ]
+    },
+    {
+      "name": "Перевязка.004",
+      "sourcePosition": [
+        -9.79537582397461,
+        -22.813297271728516,
+        1.753000020980835
+      ]
+    },
+    {
+      "name": "Сушка.042",
+      "sourcePosition": [
+        -9.79806900024414,
+        -22.76329803466797,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.043",
+      "sourcePosition": [
+        -9.847066879272461,
+        -22.78814697265625,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.044",
+      "sourcePosition": [
+        -9.845340728759766,
+        -22.843982696533203,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.045",
+      "sourcePosition": [
+        -9.80813980102539,
+        -22.88875961303711,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.046",
+      "sourcePosition": [
+        -9.77054214477539,
+        -22.88875961303711,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.047",
+      "sourcePosition": [
+        -9.727958679199219,
+        -22.843982696533203,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.048",
+      "sourcePosition": [
+        -9.749198913574219,
+        -22.78814697265625,
+        1.5160000324249268
+      ]
+    },
+    {
+      "name": "Сушка.049",
+      "sourcePosition": [
+        -9.832954406738281,
+        -22.772687911987305,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.050",
+      "sourcePosition": [
+        -9.834978103637695,
+        -22.820531845092773,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.051",
+      "sourcePosition": [
+        -9.845199584960938,
+        -22.874975204467773,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.052",
+      "sourcePosition": [
+        -9.797830581665039,
+        -22.895023345947266,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.053",
+      "sourcePosition": [
+        -9.749322891235352,
+        -22.865577697753906,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.054",
+      "sourcePosition": [
+        -9.731887817382812,
+        -22.80881118774414,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.055",
+      "sourcePosition": [
+        -9.76561164855957,
+        -22.767471313476562,
+        1.562999963760376
+      ]
+    },
+    {
+      "name": "Сушка.056",
+      "sourcePosition": [
+        -9.825119018554688,
+        -22.806201934814453,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.057",
+      "sourcePosition": [
+        -9.827823638916016,
+        -22.848684310913086,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.058",
+      "sourcePosition": [
+        -9.810684204101562,
+        -22.876567840576172,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.059",
+      "sourcePosition": [
+        -9.777458190917969,
+        -22.868854522705078,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.060",
+      "sourcePosition": [
+        -9.76487922668457,
+        -22.83135414123535,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.061",
+      "sourcePosition": [
+        -9.782991409301758,
+        -22.79230308532715,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Сушка.062",
+      "sourcePosition": [
+        -9.812934875488281,
+        -22.781108856201172,
+        1.6100000143051147
+      ]
+    },
+    {
+      "name": "Горошек.008",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        1.9744999408721924
+      ]
+    },
+    {
+      "name": "Закаточный ободок.016",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Закаточный ободок.017",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        2.0269999504089355
+      ]
+    },
+    {
+      "name": "Горошек.009",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        2.0934998989105225
+      ]
+    },
+    {
+      "name": "Закаточный ободок.018",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Закаточный ободок.019",
+      "sourcePosition": [
+        -9.75137710571289,
+        -24.563297271728516,
+        2.1459999084472656
+      ]
+    },
+    {
+      "name": "Горошек.010",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        1.9744999408721924
+      ]
+    },
+    {
+      "name": "Закаточный ободок.020",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Закаточный ободок.021",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.0269999504089355
+      ]
+    },
+    {
+      "name": "Горошек.011",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.0934998989105225
+      ]
+    },
+    {
+      "name": "Закаточный ободок.022",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Закаточный ободок.023",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.1459999084472656
+      ]
+    },
+    {
+      "name": "Горошек.012",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.2125000953674316
+      ]
+    },
+    {
+      "name": "Закаточный ободок.024",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.1530001163482666
+      ]
+    },
+    {
+      "name": "Закаточный ободок.025",
+      "sourcePosition": [
+        -9.771377563476562,
+        -24.38029670715332,
+        2.265000104904175
+      ]
+    },
+    {
+      "name": "Горошек.013",
+      "sourcePosition": [
+        -9.791378021240234,
+        -24.197296142578125,
+        1.9744999408721924
+      ]
+    },
+    {
+      "name": "Закаточный ободок.026",
+      "sourcePosition": [
+        -9.791378021240234,
+        -24.197296142578125,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Закаточный ободок.027",
+      "sourcePosition": [
+        -9.791378021240234,
+        -24.197296142578125,
+        2.0269999504089355
+      ]
+    },
+    {
+      "name": "Горошек.014",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        1.9744999408721924
+      ]
+    },
+    {
+      "name": "Закаточный ободок.028",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Закаточный ободок.029",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        2.0269999504089355
+      ]
+    },
+    {
+      "name": "Горошек.015",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        2.0934998989105225
+      ]
+    },
+    {
+      "name": "Закаточный ободок.030",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Закаточный ободок.031",
+      "sourcePosition": [
+        -9.811376571655273,
+        -24.014297485351562,
+        2.1459999084472656
+      ]
+    },
+    {
+      "name": "Стеклянная банка • Огурчики",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.716297149658203,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Крышка",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.716297149658203,
+        2.234999895095825
+      ]
+    },
+    {
+      "name": "Огурчики",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.664846420288086,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.001",
+      "sourcePosition": [
+        -9.83493423461914,
+        -23.742021560668945,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.002",
+      "sourcePosition": [
+        -9.745819091796875,
+        -23.742021560668945,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.003",
+      "sourcePosition": [
+        -9.812755584716797,
+        -23.66996955871582,
+        2.0034000873565674
+      ]
+    },
+    {
+      "name": "Огурчики.004",
+      "sourcePosition": [
+        -9.81930923461914,
+        -23.75884246826172,
+        2.0034000873565674
+      ]
+    },
+    {
+      "name": "Огурчики.005",
+      "sourcePosition": [
+        -9.739067077636719,
+        -23.72007942199707,
+        2.0034000873565674
+      ]
+    },
+    {
+      "name": "Огурчики.006",
+      "sourcePosition": [
+        -9.830678939819336,
+        -23.684314727783203,
+        2.0738000869750977
+      ]
+    },
+    {
+      "name": "Огурчики.007",
+      "sourcePosition": [
+        -9.797924041748047,
+        -23.76719093322754,
+        2.0738000869750977
+      ]
+    },
+    {
+      "name": "Огурчики.008",
+      "sourcePosition": [
+        -9.742528915405273,
+        -23.697385787963867,
+        2.0738000869750977
+      ]
+    },
+    {
+      "name": "Стеклянная банка • Огурчики.001",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.43329620361328,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Крышка.001",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.43329620361328,
+        2.174999952316284
+      ]
+    },
+    {
+      "name": "Огурчики.009",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.381847381591797,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.010",
+      "sourcePosition": [
+        -9.83493423461914,
+        -23.459022521972656,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.011",
+      "sourcePosition": [
+        -9.745819091796875,
+        -23.459022521972656,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Огурчики.012",
+      "sourcePosition": [
+        -9.812755584716797,
+        -23.3869686126709,
+        1.9902000427246094
+      ]
+    },
+    {
+      "name": "Огурчики.013",
+      "sourcePosition": [
+        -9.81930923461914,
+        -23.475841522216797,
+        1.9902000427246094
+      ]
+    },
+    {
+      "name": "Огурчики.014",
+      "sourcePosition": [
+        -9.739067077636719,
+        -23.43708038330078,
+        1.9902000427246094
+      ]
+    },
+    {
+      "name": "Огурчики.015",
+      "sourcePosition": [
+        -9.830678939819336,
+        -23.401315689086914,
+        2.0473999977111816
+      ]
+    },
+    {
+      "name": "Огурчики.016",
+      "sourcePosition": [
+        -9.797924041748047,
+        -23.484189987182617,
+        2.0473999977111816
+      ]
+    },
+    {
+      "name": "Огурчики.017",
+      "sourcePosition": [
+        -9.742528915405273,
+        -23.414384841918945,
+        2.0473999977111816
+      ]
+    },
+    {
+      "name": "Стеклянная банка • Помидоры",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.150297164916992,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Крышка.002",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.150297164916992,
+        2.2249999046325684
+      ]
+    },
+    {
+      "name": "Помидоры",
+      "sourcePosition": [
+        -9.790376663208008,
+        -23.098846435546875,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.001",
+      "sourcePosition": [
+        -9.83493423461914,
+        -23.176021575927734,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.002",
+      "sourcePosition": [
+        -9.745819091796875,
+        -23.176021575927734,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.003",
+      "sourcePosition": [
+        -9.812755584716797,
+        -23.10396957397461,
+        2.001199960708618
+      ]
+    },
+    {
+      "name": "Помидоры.004",
+      "sourcePosition": [
+        -9.81930923461914,
+        -23.192842483520508,
+        2.001199960708618
+      ]
+    },
+    {
+      "name": "Помидоры.005",
+      "sourcePosition": [
+        -9.739067077636719,
+        -23.15407943725586,
+        2.001199960708618
+      ]
+    },
+    {
+      "name": "Помидоры.006",
+      "sourcePosition": [
+        -9.830678939819336,
+        -23.118314743041992,
+        2.0694000720977783
+      ]
+    },
+    {
+      "name": "Помидоры.007",
+      "sourcePosition": [
+        -9.797924041748047,
+        -23.201190948486328,
+        2.0694000720977783
+      ]
+    },
+    {
+      "name": "Помидоры.008",
+      "sourcePosition": [
+        -9.742528915405273,
+        -23.131385803222656,
+        2.0694000720977783
+      ]
+    },
+    {
+      "name": "Стеклянная банка • Помидоры.001",
+      "sourcePosition": [
+        -9.790376663208008,
+        -22.86729621887207,
+        1.9149999618530273
+      ]
+    },
+    {
+      "name": "Крышка.003",
+      "sourcePosition": [
+        -9.790376663208008,
+        -22.86729621887207,
+        2.184999942779541
+      ]
+    },
+    {
+      "name": "Помидоры.009",
+      "sourcePosition": [
+        -9.790376663208008,
+        -22.815845489501953,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.010",
+      "sourcePosition": [
+        -9.83493423461914,
+        -22.893020629882812,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.011",
+      "sourcePosition": [
+        -9.745819091796875,
+        -22.893020629882812,
+        1.9329999685287476
+      ]
+    },
+    {
+      "name": "Помидоры.012",
+      "sourcePosition": [
+        -9.812755584716797,
+        -22.820968627929688,
+        1.9923999309539795
+      ]
+    },
+    {
+      "name": "Помидоры.013",
+      "sourcePosition": [
+        -9.81930923461914,
+        -22.909841537475586,
+        1.9923999309539795
+      ]
+    },
+    {
+      "name": "Помидоры.014",
+      "sourcePosition": [
+        -9.739067077636719,
+        -22.87108039855957,
+        1.9923999309539795
+      ]
+    },
+    {
+      "name": "Помидоры.015",
+      "sourcePosition": [
+        -9.830678939819336,
+        -22.835315704345703,
+        2.051800012588501
+      ]
+    },
+    {
+      "name": "Помидоры.016",
+      "sourcePosition": [
+        -9.797924041748047,
+        -22.918190002441406,
+        2.051800012588501
+      ]
+    },
+    {
+      "name": "Помидоры.017",
+      "sourcePosition": [
+        -9.742528915405273,
+        -22.848384857177734,
+        2.051800012588501
+      ]
+    },
+    {
+      "name": "Ценник",
+      "sourcePosition": [
+        -9.609376907348633,
+        -24.406295776367188,
+        0.6540000438690186
+      ]
+    },
+    {
+      "name": "Ценник.001",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.736297607421875,
+        0.6540000438690186
+      ]
+    },
+    {
+      "name": "Ценник.002",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.076297760009766,
+        0.6540000438690186
+      ]
+    },
+    {
+      "name": "Ценник.003",
+      "sourcePosition": [
+        -9.609376907348633,
+        -24.406295776367188,
+        1.0640000104904175
+      ]
+    },
+    {
+      "name": "Ценник.004",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.736297607421875,
+        1.0640000104904175
+      ]
+    },
+    {
+      "name": "Ценник.005",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.076297760009766,
+        1.0640000104904175
+      ]
+    },
+    {
+      "name": "Ценник.006",
+      "sourcePosition": [
+        -9.609376907348633,
+        -24.406295776367188,
+        1.4739999771118164
+      ]
+    },
+    {
+      "name": "Ценник.007",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.736297607421875,
+        1.4739999771118164
+      ]
+    },
+    {
+      "name": "Ценник.008",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.076297760009766,
+        1.4739999771118164
+      ]
+    },
+    {
+      "name": "Ценник.009",
+      "sourcePosition": [
+        -9.609376907348633,
+        -24.406295776367188,
+        1.8839999437332153
+      ]
+    },
+    {
+      "name": "Ценник.010",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.736297607421875,
+        1.8839999437332153
+      ]
+    },
+    {
+      "name": "Ценник.011",
+      "sourcePosition": [
+        -9.609376907348633,
+        -23.076297760009766,
+        1.8839999437332153
+      ]
+    },
+    {
+      "name": "Полка заднего стеллажа",
+      "sourcePosition": [
+        -9.890377044677734,
+        -23.67629623413086,
+        0.6650000810623169
+      ]
+    },
+    {
+      "name": "Полка заднего стеллажа.001",
+      "sourcePosition": [
+        -9.890377044677734,
+        -23.67629623413086,
+        1.0750000476837158
+      ]
+    },
+    {
+      "name": "Полка заднего стеллажа.002",
+      "sourcePosition": [
+        -9.890377044677734,
+        -23.67629623413086,
+        1.4850000143051147
+      ]
+    },
+    {
+      "name": "Полка заднего стеллажа.003",
+      "sourcePosition": [
+        -9.890377044677734,
+        -23.67629623413086,
+        1.8949999809265137
+      ]
+    },
+    {
+      "name": "Полка заднего стеллажа.004",
+      "sourcePosition": [
+        -9.890377044677734,
+        -23.67629623413086,
+        2.380000114440918
+      ]
+    },
+    {
+      "name": "Дверца нижней тумбы",
+      "sourcePosition": [
+        -9.630376815795898,
+        -24.186296463012695,
+        0.408000111579895
+      ]
+    },
+    {
+      "name": "Ручка тумбы",
+      "sourcePosition": [
+        -9.59737777709961,
+        -23.806297302246094,
+        0.44000017642974854
+      ]
+    },
+    {
+      "name": "Дверца нижней тумбы.001",
+      "sourcePosition": [
+        -9.630376815795898,
+        -23.166297912597656,
+        0.408000111579895
+      ]
+    },
+    {
+      "name": "Ручка тумбы.001",
+      "sourcePosition": [
+        -9.59737777709961,
+        -23.546297073364258,
+        0.44000017642974854
+      ]
+    },
+    {
+      "name": "Стойка кладовой",
+      "sourcePosition": [
+        -9.910377502441406,
+        -25.746295928955078,
+        1.2000000476837158
+      ]
+    },
+    {
+      "name": "Стойка кладовой.001",
+      "sourcePosition": [
+        -9.910377502441406,
+        -24.756296157836914,
+        1.2000000476837158
+      ]
+    },
+    {
+      "name": "Антресоль",
+      "sourcePosition": [
+        -9.90037727355957,
+        -25.251296997070312,
+        2.2200000286102295
+      ]
+    },
+    {
+      "name": "Карниз",
+      "sourcePosition": [
+        -9.601377487182617,
+        -25.736297607421875,
+        2.1700000762939453
+      ]
+    },
+    {
+      "name": "Ситцевая занавеска",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        1.1920928955078125e-07
+      ]
+    },
+    {
+      "name": "Ситцевая занавеска.001",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        1.1920928955078125e-07
+      ]
+    },
+    {
+      "name": "Ящик из гофрокартона",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.326297760009766,
+        2.250999927520752
+      ]
+    },
+    {
+      "name": "Стенка коробки",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.596797943115234,
+        2.4040000438690186
+      ]
+    },
+    {
+      "name": "Стенка коробки.001",
+      "sourcePosition": [
+        -9.669876098632812,
+        -25.326297760009766,
+        2.4040000438690186
+      ]
+    },
+    {
+      "name": "Клапан",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.46434783935547,
+        2.566999912261963
+      ]
+    },
+    {
+      "name": "Стенка коробки.002",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.055797576904297,
+        2.4040000438690186
+      ]
+    },
+    {
+      "name": "Стенка коробки.003",
+      "sourcePosition": [
+        -10.070877075195312,
+        -25.326297760009766,
+        2.4040000438690186
+      ]
+    },
+    {
+      "name": "Клапан.001",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.188247680664062,
+        2.566999912261963
+      ]
+    },
+    {
+      "name": "Лента вдоль шва",
+      "sourcePosition": [
+        -9.870376586914062,
+        -25.326297760009766,
+        2.5739998817443848
+      ]
+    },
+    {
+      "name": "Ящик из гофрокартона.001",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.44629669189453,
+        0.1670001745223999
+      ]
+    },
+    {
+      "name": "Стенка коробки.004",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.716796875,
+        0.30000007152557373
+      ]
+    },
+    {
+      "name": "Стенка коробки.005",
+      "sourcePosition": [
+        -8.83987808227539,
+        -25.44629669189453,
+        0.30000007152557373
+      ]
+    },
+    {
+      "name": "Клапан.002",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.584346771240234,
+        0.44300007820129395
+      ]
+    },
+    {
+      "name": "Стенка коробки.006",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.175796508789062,
+        0.30000007152557373
+      ]
+    },
+    {
+      "name": "Стенка коробки.007",
+      "sourcePosition": [
+        -9.260875701904297,
+        -25.44629669189453,
+        0.30000007152557373
+      ]
+    },
+    {
+      "name": "Клапан.003",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.308246612548828,
+        0.44300007820129395
+      ]
+    },
+    {
+      "name": "Лента вдоль шва.001",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.44629669189453,
+        0.45000016689300537
+      ]
+    },
+    {
+      "name": "Ящик из гофрокартона.002",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.416297912597656,
+        0.46200013160705566
+      ]
+    },
+    {
+      "name": "Стенка коробки.008",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.641796112060547,
+        0.5750000476837158
+      ]
+    },
+    {
+      "name": "Стенка коробки.009",
+      "sourcePosition": [
+        -8.864875793457031,
+        -25.416297912597656,
+        0.5750000476837158
+      ]
+    },
+    {
+      "name": "Клапан.004",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.67389678955078,
+        0.7340000867843628
+      ]
+    },
+    {
+      "name": "Стенка коробки.010",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.1907958984375,
+        0.5750000476837158
+      ]
+    },
+    {
+      "name": "Стенка коробки.011",
+      "sourcePosition": [
+        -9.235877990722656,
+        -25.416297912597656,
+        0.5750000476837158
+      ]
+    },
+    {
+      "name": "Клапан.005",
+      "sourcePosition": [
+        -9.050376892089844,
+        -25.1586971282959,
+        0.7340000867843628
+      ]
+    },
+    {
+      "name": "Ящик из гофрокартона.003",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.61629867553711,
+        0.1670001745223999
+      ]
+    },
+    {
+      "name": "Стенка коробки.012",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.796794891357422,
+        0.2700001001358032
+      ]
+    },
+    {
+      "name": "Стенка коробки.013",
+      "sourcePosition": [
+        -8.194877624511719,
+        -25.61629867553711,
+        0.2700001001358032
+      ]
+    },
+    {
+      "name": "Клапан.006",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.70916748046875,
+        0.38300013542175293
+      ]
+    },
+    {
+      "name": "Стенка коробки.014",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.435794830322266,
+        0.2700001001358032
+      ]
+    },
+    {
+      "name": "Стенка коробки.015",
+      "sourcePosition": [
+        -8.525876998901367,
+        -25.61629867553711,
+        0.2700001001358032
+      ]
+    },
+    {
+      "name": "Клапан.007",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.523426055908203,
+        0.38300013542175293
+      ]
+    },
+    {
+      "name": "Лента вдоль шва.002",
+      "sourcePosition": [
+        -8.36037826538086,
+        -25.61629867553711,
+        0.3900001049041748
+      ]
+    },
+    {
+      "name": "Внутренняя облицовка",
+      "sourcePosition": [
+        -7.970377445220947,
+        -25.833297729492188,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Внутренняя облицовка.001",
+      "sourcePosition": [
+        -8.61037826538086,
+        -25.833297729492188,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Внутренняя облицовка.002",
+      "sourcePosition": [
+        -9.250377655029297,
+        -25.833297729492188,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Внутренняя облицовка.003",
+      "sourcePosition": [
+        -9.890377044677734,
+        -25.833297729492188,
+        1.3799999952316284
+      ]
+    },
+    {
+      "name": "Объявление на стене",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.819297790527344,
+        1.5700000524520874
+      ]
+    },
+    {
+      "name": "Строка объявления",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.815296173095703,
+        1.6619999408721924
+      ]
+    },
+    {
+      "name": "Строка объявления.001",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.815296173095703,
+        1.6269999742507935
+      ]
+    },
+    {
+      "name": "Строка объявления.002",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.815296173095703,
+        1.5920000076293945
+      ]
+    },
+    {
+      "name": "Строка объявления.003",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.815296173095703,
+        1.5570000410079956
+      ]
+    },
+    {
+      "name": "Строка объявления.004",
+      "sourcePosition": [
+        -8.81037712097168,
+        -25.815296173095703,
+        1.5219999551773071
+      ]
+    },
+    {
+      "name": "Объявление на стене.001",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.819297790527344,
+        1.2999999523162842
+      ]
+    },
+    {
+      "name": "Строка объявления.005",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.815296173095703,
+        1.3621000051498413
+      ]
+    },
+    {
+      "name": "Строка объявления.006",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.815296173095703,
+        1.3271000385284424
+      ]
+    },
+    {
+      "name": "Строка объявления.007",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.815296173095703,
+        1.292099952697754
+      ]
+    },
+    {
+      "name": "Строка объявления.008",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.815296173095703,
+        1.257099986076355
+      ]
+    },
+    {
+      "name": "Строка объявления.009",
+      "sourcePosition": [
+        -9.220376968383789,
+        -25.815296173095703,
+        1.222100019454956
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.23000013828277588
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.001",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2360001802444458
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.002",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.24200010299682617
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.003",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2480001449584961
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.004",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.25400006771087646
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.005",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2600001096725464
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.006",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2660001516342163
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.007",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.27200019359588623
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.008",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2780001163482666
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.009",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2840001583099365
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.010",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2900000810623169
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.011",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.2960001230239868
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.012",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.30200016498565674
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.013",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.3080000877380371
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.014",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.31400012969970703
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.015",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.3200000524520874
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.016",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.3260000944137573
+      ]
+    },
+    {
+      "name": "Жалюзи конденсатора.017",
+      "sourcePosition": [
+        -9.481376647949219,
+        -22.006296157836914,
+        0.33200013637542725
+      ]
+    },
+    {
+      "name": "Бумажный ценник",
+      "sourcePosition": [
+        -7.632378101348877,
+        -25.556297302246094,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.001",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.97629737854004,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.002",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.47629737854004,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.003",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.796297073364258,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.004",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.26629638671875,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.005",
+      "sourcePosition": [
+        -7.632378101348877,
+        -21.69629669189453,
+        1.1139999628067017
+      ]
+    },
+    {
+      "name": "Бумажный ценник.006",
+      "sourcePosition": [
+        -7.632378101348877,
+        -25.556297302246094,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.007",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.97629737854004,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.008",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.47629737854004,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.009",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.796297073364258,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.010",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.26629638671875,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.011",
+      "sourcePosition": [
+        -7.632378101348877,
+        -21.69629669189453,
+        1.5740000009536743
+      ]
+    },
+    {
+      "name": "Бумажный ценник.012",
+      "sourcePosition": [
+        -7.632378101348877,
+        -25.556297302246094,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Бумажный ценник.013",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.97629737854004,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Бумажный ценник.014",
+      "sourcePosition": [
+        -7.632378101348877,
+        -24.47629737854004,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Бумажный ценник.015",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.796297073364258,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Бумажный ценник.016",
+      "sourcePosition": [
+        -7.632378101348877,
+        -22.26629638671875,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Бумажный ценник.017",
+      "sourcePosition": [
+        -7.632378101348877,
+        -21.69629669189453,
+        2.0339999198913574
+      ]
+    },
+    {
+      "name": "Координаты материалов • 1 м",
+      "sourcePosition": [
+        -8.930377960205078,
+        -23.626296997070312,
+        1.1920928955078125e-07
+      ]
+    },
+    {
+      "name": "Ступенька у боковой двери • бетон",
+      "sourcePosition": [
+        -8.970376968383789,
+        -21.10629653930664,
+        0.06600010395050049
+      ]
+    },
+    {
+      "name": "Косяк двери",
+      "sourcePosition": [
+        -8.519376754760742,
+        -21.316295623779297,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Косяк двери.001",
+      "sourcePosition": [
+        -9.425376892089844,
+        -21.316295623779297,
+        1.399999976158142
+      ]
+    },
+    {
+      "name": "Притолока двери",
+      "sourcePosition": [
+        -8.97237777709961,
+        -21.315296173095703,
+        2.4635398387908936
+      ]
+    },
+    {
+      "name": "Петля боковой двери",
+      "sourcePosition": [
+        -8.541378021240234,
+        -21.29529571533203,
+        0.44000017642974854
+      ]
+    },
+    {
+      "name": "Петля боковой двери.001",
+      "sourcePosition": [
+        -8.541378021240234,
+        -21.29529571533203,
+        2.0999999046325684
+      ]
+    },
+    {
+      "name": "Боковая стена.003",
+      "sourcePosition": [
+        -10.228609085083008,
+        -21.33866310119629,
+        1.399999976158142
+      ]
+    }
+  ]
+}

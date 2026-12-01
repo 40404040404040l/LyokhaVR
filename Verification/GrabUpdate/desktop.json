@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "frames": 942,
+  "evidence": [
+    {
+      "test": "heaps",
+      "bins": [
+        {
+          "name": "Loot_Rubbish Skip.001",
+          "junk": 157,
+          "useful": 5,
+          "kinds": [
+            "Bottle",
+            "Battery",
+            "LargeScrap",
+            "Bottle",
+            "Can"
+          ]
+        },
+        {
+          "name": "Loot_Rusty steel container",
+          "junk": 87,
+          "useful": 3,
+          "kinds": [
+            "Bottle",
+            "Bottle",
+            "Can",
+            "Bottle",
+            "Bottle",
+            "Bottle"
+          ]
+        },
+        {
+          "name": "Loot_Rubbish Skip",
+          "junk": 169,
+          "useful": 4,
+          "kinds": [
+            "Scrap",
+            "Scrap",
+            "Bottle",
+            "Can"
+          ]
+        }
+      ]
+    },
+    {
+      "test": "body-push",
+      "angle": 100.000008,
+      "player": "(-2.671, 0.015, 2.282)"
+    },
+    {
+      "test": "desktop-grip",
+      "before": 99.9999847,
+      "after": 76.95377
+    },
+    {
+      "test": "food",
+      "gripDoesNotBuy": true,
+      "label": "Шоколад",
+      "price": 20,
+      "healing": 2,
+      "insufficientCashRejected": true,
+      "purchaseStores": true,
+      "useHeals": true
+    },
+    {
+      "test": "day-night",
+      "lamps": 27,
+      "dayOff": true,
+      "nightOn": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "rewardVariants": 68,
+  "foodVariants": 2,
+  "junkVariants": 56,
+  "separateDebris": 21,
+  "prices": [
+    {
+      "kind": "Medkit",
+      "Name": "Аптечка",
+      "Price": 0
+    },
+    {
+      "kind": "Battery",
+      "Name": "Батарейка",
+      "Price": 0
+    },
+    {
+      "kind": "Bottle",
+      "Name": "Бутылка",
+      "Price": 5
+    },
+    {
+      "kind": "Can",
+      "Name": "Жестяная банка",
+      "Price": 8
+    },
+    {
+      "kind": "Scrap",
+      "Name": "Металлолом",
+      "Price": 20
+    },
+    {
+      "kind": "LargeScrap",
+      "Name": "Радиоприёмник",
+      "Price": 150
+    },
+    {
+      "kind": "Phone",
+      "Name": "Телефон",
+      "Price": 500
+    },
+    {
+      "kind": "PhoneBox",
+      "Name": "Коробка от iPhone",
+      "Price": 500
+    },
+    {
+      "kind": "Wallet",
+      "Name": "Кошелёк с деньгами",
+      "Price": 0
+    },
+    {
+      "kind": "TrashApple",
+      "Name": "Яблоко из мусорки",
+      "Price": 0
+    },
+    {
+      "kind": "TrashBread",
+      "Name": "Хлеб из мусорки",
+      "Price": 0
+    }
+  ]
+}

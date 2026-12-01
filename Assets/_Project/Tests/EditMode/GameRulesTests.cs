@@ -14,6 +14,13 @@ namespace LyokhaVR.Tests
         public void SetUp()
         {
             config = GameConfig.CreateDefault();
+            // These tests cover the original action-based prototype, with its own fixed economy.
+            config.CashGoal = 250; config.WalletCash = config.WalletCashMaximum = 100;
+            config.FoodPrice = 30; config.ShopBatteryPrice = 20;
+            config.Find(ItemKind.Bottle).Price = 15; config.Find(ItemKind.Can).Price = 20;
+            config.Find(ItemKind.Scrap).Price = 40; config.Find(ItemKind.LargeScrap).Price = 85;
+            config.Find(ItemKind.LargeScrap).Category = ItemCategory.Metal;
+            config.Find(ItemKind.Phone).Price = 160;
             config.SearchHazardChance = 0;
             rules = new GameRules(config, 1234);
         }

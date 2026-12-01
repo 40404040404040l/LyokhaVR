@@ -1,0 +1,35 @@
+{
+  "previousSeed": 1774121354,
+  "newSeed": 523387300,
+  "fresh": true,
+  "batches": [
+    {
+      "name": "PhysicalContainer_-43",
+      "kinds": [
+        "Bottle",
+        "Can"
+      ]
+    },
+    {
+      "name": "PhysicalContainer_-18",
+      "kinds": [
+        "Scrap"
+      ]
+    },
+    {
+      "name": "PhysicalContainer_10",
+      "kinds": [
+        "Bottle"
+      ]
+    },
+    {
+      "name": "One_Open_Container",
+      "kinds": [
+        "Can",
+        "Can",
+        "Can",
+        "Bottle"
+      ]
+    }
+  ]
+}

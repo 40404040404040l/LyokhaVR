@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "actualMouseGrab": true,
+  "cashPulledOnce": true,
+  "ticketDisabledUntilAffordable": true,
+  "buttonBuysTicket": true,
+  "ticketPrice": 1500,
+  "ending": "Ticket",
+  "cashAfter": 218
+}

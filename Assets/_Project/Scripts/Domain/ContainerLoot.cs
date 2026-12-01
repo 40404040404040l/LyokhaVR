@@ -7,15 +7,18 @@ namespace LyokhaVR
     {
         public static ItemKind RollKind(Random random)
         {
-            int roll = random.Next(100);
-            return roll < 42 ? ItemKind.Bottle : roll < 72 ? ItemKind.Can :
-                roll < 94 ? ItemKind.Scrap : ItemKind.LargeScrap;
+            int roll = random.Next(1000);
+            return roll < 400 ? ItemKind.Bottle : roll < 500 ? ItemKind.PlasticBottle :
+                roll < 700 ? ItemKind.Can : roll < 800 ? ItemKind.AluminumCan :
+                roll < 840 ? ItemKind.EnergyCan : roll < 890 ? ItemKind.Scrap :
+                roll < 940 ? ItemKind.Battery : roll < 970 ? ItemKind.LargeScrap : roll < 990 ? ItemKind.Wallet :
+                roll < 995 ? ItemKind.Phone : ItemKind.PhoneBox;
         }
 
         public static ItemKind[] RollBatch(Random random)
         {
-            var batch = new ItemKind[random.Next(1, 5)];
-            for (int i = 0; i < batch.Length; i++) batch[i] = random.Next(100) < 10 ? ItemKind.Battery : RollKind(random);
+            var batch = new ItemKind[random.Next(5, 8)];
+            for (int i = 0; i < batch.Length; i++) batch[i] = RollKind(random);
             return batch;
         }
     }

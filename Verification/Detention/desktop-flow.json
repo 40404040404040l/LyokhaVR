@@ -1,0 +1,39 @@
+{
+  "Status": "passed",
+  "Step": "main menu and new game via actual UI",
+  "frames": 6854,
+  "Evidence": [
+    {
+      "step": "unhidden player moves to van",
+      "frame": 5957,
+      "scene": "DetentionDesktop"
+    },
+    {
+      "step": "free walking and closed front/rear collision",
+      "frame": 9439,
+      "scene": "DetentionDesktop"
+    },
+    {
+      "step": "restart from van through UI",
+      "frame": 10504,
+      "scene": "CourtyardDesktop"
+    },
+    {
+      "step": "selected random hiding place also moves to van",
+      "frame": 11031,
+      "scene": "DetentionDesktop"
+    },
+    {
+      "step": "main menu and new game via actual UI",
+      "frame": 11705,
+      "scene": "MainMenuDesktop"
+    },
+    {
+      "step": "main menu and new game via actual UI",
+      "frame": 12304,
+      "scene": "CourtyardDesktop"
+    }
+  ],
+  "Errors": [],
+  "headsetTested": false
+}

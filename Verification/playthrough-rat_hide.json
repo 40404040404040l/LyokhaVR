@@ -1,0 +1,54 @@
+{
+  "Mode": "rat_hide",
+  "Status": "passed",
+  "Step": "rat-and-hide-fixture",
+  "TravelDistance": 167.0346,
+  "elapsed": 60.8889771,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "rat-proximity-contact",
+      "seconds": 26.89003,
+      "TravelDistance": 88.26346,
+      "WorldInteractions": 0,
+      "Cash": 0,
+      "Health": 4,
+      "UsedSlots": 0,
+      "TotalMinutes": 960,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": []
+    },
+    {
+      "step": "risky-hide-miss",
+      "fixture": "AI placed six metres away facing player with clear LOS; immunity reset only in fixture",
+      "missSeed": 0,
+      "visibleDistance": 6.000001,
+      "Suspicion": 0.0
+    },
+    {
+      "step": "risky-hide-discovered",
+      "hitSeed": 4,
+      "IsChasing": true,
+      "Suspicion": 1.30025327
+    },
+    {
+      "step": "safe-hide-survives-and-loses-chase",
+      "seconds": 8.015953,
+      "ArrestCount": 0
+    },
+    {
+      "step": "rat-and-hide-fixture",
+      "seconds": 60.88462,
+      "TravelDistance": 167.0346,
+      "WorldInteractions": 2,
+      "Cash": 0,
+      "Health": 4,
+      "UsedSlots": 0,
+      "TotalMinutes": 990,
+      "ArrestCount": 0,
+      "ending": "None",
+      "inventory": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "buildId": "build_c07b61aee163",
+  "result": "Succeeded",
+  "platform": "StandaloneOSX",
+  "outputPath": "/Users/l40404040404040/Project_inProcess/PlayUnity/LyokhaVR/Build/LyokhaVR-Preparation.app",
+  "totalSizeBytes": 187191477,
+  "buildTimeMs": 245758,
+  "totalWarnings": 1,
+  "totalErrors": 0,
+  "errors": [],
+  "warnings": [
+    {
+      "message": "Pre-baked collision is disabled on 45 mesh(es) referenced by Mesh Collider components in this build. In future versions of Unity, the build process will no longer automatically pre-bake collision for these meshes; enable pre-baked collision in the Mesh import settings. Use Project Auditor (Window > Analysis > Project Auditor > Game Objects) to find and fix similar issues across the project. Affected meshes:\n - 'Trashbin' (triangle collision is disabled)\n - 'Trash Heap.002' (triangle collision is disabled)\n - 'Trash Heap.004' (triangle collision is disabled)\n - 'Dirty Rags.006' (triangle collision is disabled)\n - 'Plafon.001' (triangle collision is disabled)\n - '对象005.001' (triangle collision is disabled)\n - 'Dirty Rags.005' (triangle collision is disabled)\n - 'Seat_low' (triangle collision is disabled)\n - 'Dirty Rags.001' (triangle collision is disabled)\n - 'Trashbin.002' (triangle collision is disabled)\n - 'Trash Heap.005' (triangle collision is disabled)\n - 'Rubbish Skip.002' (triangle collision is disabled)\n - 'Long Trash Bag Pile' (triangle collision is disabled)\n - 'Trash Heap.001' (triangle collision is disabled)\n - 'Long Trash Bag Pile.002' (triangle collision is disabled)\n - 'old_tyre.001' (triangle collision is disabled)\n - 'old_tyre' (triangle collision is disabled)\n - 'Dirty Rags.004' (triangle collision is disabled)\n - 'Dirty Rags.003' (triangle collision is disabled)\n - 'Long Trash Bag Pile.001' (triangle collision is disabled)\n - 'Old Concrete Road Block.002' (triangle collision is disabled)\n - 'Pile of Junk (rubbish, debris) Photoscan.001' (triangle collision is disabled)\n - 'Old Concrete Road Block.001' (triangle collision is disabled)\n - 'Dirty Rags' (triangle collision is disabled)\n - 'Scan Garbage pile in the corner2' (triangle collision is disabled)\n - 'Dirty Rags.002' (triangle collision is disabled)\n - 'Trash Heap.003' (triangle collision is disabled)\n - 'Low poly man walking' (triangle collision is disabled)\n - 'Seat_low.001' (triangle collision is disabled)\n - 'large_iron_gate_left_door' (triangle collision is disabled)\n - 'Plafon' (triangle collision is disabled)\n - 'Plane' (triangle collision is disabled)\n - 'Dirty Rags.007' (triangle collision is disabled)\n - 'Old Concrete Road Block' (triangle collision is disabled)\n - 'Rubbish Skip.001' (triangle collision is disabled)\n - 'Trashbin.001' (triangle collision is disabled)\n - 'Car Lada' (triangle collision is disabled)\n - 'Car Lada.001' (triangle collision is disabled)\n - 'Car Lada.002' (triangle collision is disabled)\n - 'Car Lada.003' (triangle collision is disabled)\n - 'Cube' (triangle collision is disabled)\n - 'Pile of Junk (rubbish, debris) Photoscan' (triangle collision is disabled)\n - 'Plafon.002' (triangle collision is disabled)\n - 'Rubbish Skip' (triangle collision is disabled)\n - 'Trash Heap' (triangle collision is disabled)"
+    }
+  ]
+}

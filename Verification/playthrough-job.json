@@ -1,0 +1,23 @@
+{
+  "Mode": "job",
+  "Status": "passed",
+  "Step": "job",
+  "TravelDistance": 115.886528,
+  "elapsed": 33.3061371,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "job",
+      "seconds": 33.30551,
+      "TravelDistance": 115.886528,
+      "WorldInteractions": 2,
+      "Cash": 0,
+      "Health": 4,
+      "UsedSlots": 0,
+      "TotalMinutes": 980,
+      "ArrestCount": 0,
+      "ending": "Job",
+      "inventory": []
+    }
+  ]
+}

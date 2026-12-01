@@ -1,0 +1,1645 @@
+{
+  "count": 126,
+  "missingMaterials": 0,
+  "darkenedUnderAddedFlashlight": 0,
+  "items": [
+    {
+      "name": "CompleteTrash_000",
+      "size": [
+        0.596982956,
+        0.631531239,
+        0.412790745
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16566101110960282,
+      "flashlight": 0.17019205470162582,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_001",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19174574675254261,
+      "flashlight": 0.20407215757525379,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_002",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1905133957542727,
+      "flashlight": 0.2012957128289104,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_003",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18930245113424254,
+      "flashlight": 0.19968651353030045,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_004",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18553633631149163,
+      "flashlight": 0.19545601279589636,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_005",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20033744753563376,
+      "flashlight": 0.21261561645068808,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_006",
+      "size": [
+        0.135000229,
+        0.05090814,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20579805143027138,
+      "flashlight": 0.21899139420672248,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_007",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20264752170583186,
+      "flashlight": 0.212771474070375,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_008",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20391936094705723,
+      "flashlight": 0.21437124055475207,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_009",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20635350116703388,
+      "flashlight": 0.21707414412300807,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_010",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21164142432762809,
+      "flashlight": 0.22296735878118609,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_011",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21392107986533884,
+      "flashlight": 0.22549268552692128,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_012",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21940730134116931,
+      "flashlight": 0.23166669816758273,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_013",
+      "size": [
+        0.135000229,
+        0.05090817,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19752175238246833,
+      "flashlight": 0.21070048447555581,
+      "materials": 4
+    },
+    {
+      "name": "CompleteTrash_014",
+      "size": [
+        0.135000229,
+        0.1189878,
+        0.134999976
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19900966616107366,
+      "flashlight": 0.20874659380823044,
+      "materials": 5
+    },
+    {
+      "name": "CompleteTrash_015",
+      "size": [
+        0.06793022,
+        0.08100001,
+        0.06790839
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17629368629504308,
+      "flashlight": 0.2078436390724637,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_016",
+      "size": [
+        0.2350006,
+        0.210656732,
+        0.105044112
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.24480609068299777,
+      "flashlight": 0.25098784091400805,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_017",
+      "size": [
+        0.0867538452,
+        0.292999983,
+        0.0883171856
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16151713678672489,
+      "flashlight": 0.16335634540607738,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_018",
+      "size": [
+        0.107627861,
+        0.185,
+        0.0382889658
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16862175084638015,
+      "flashlight": 0.17074664396101916,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_019",
+      "size": [
+        0.10100098,
+        0.16,
+        0.10378018
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19190295689150544,
+      "flashlight": 0.19752592595414073,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_020",
+      "size": [
+        0.0706825256,
+        0.259999961,
+        0.07177117
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15567441936798404,
+      "flashlight": 0.15712479936501439,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_021",
+      "size": [
+        0.08457947,
+        0.19,
+        0.05020334
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17907274192456255,
+      "flashlight": 0.18061133612826805,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_022",
+      "size": [
+        0.09785408,
+        0.16,
+        0.0978540853
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18195564700119679,
+      "flashlight": 0.18769327410642933,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_023",
+      "size": [
+        0.08917236,
+        0.234999985,
+        0.08917143
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1648122288725824,
+      "flashlight": 0.16696952199701331,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_024",
+      "size": [
+        0.0228803419,
+        0.144999981,
+        0.0132071134
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15530573377790549,
+      "flashlight": 0.15929383704249869,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_025",
+      "size": [
+        0.0867538452,
+        0.292999983,
+        0.08809188
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15698988420227267,
+      "flashlight": 0.15893842698502927,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_026",
+      "size": [
+        0.107629769,
+        0.184999987,
+        0.0377016254
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16112040323353169,
+      "flashlight": 0.16333406090535307,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_027",
+      "size": [
+        0.101007067,
+        0.16,
+        0.102563478
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17686577332119777,
+      "flashlight": 0.183768303455733,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_028",
+      "size": [
+        0.08457947,
+        0.19,
+        0.050490398
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16736537894886222,
+      "flashlight": 0.16917888048416904,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_029",
+      "size": [
+        0.181274414,
+        0.295,
+        0.184070364
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17061719445337389,
+      "flashlight": 0.17388871772901607,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_030",
+      "size": [
+        0.08966445,
+        0.254999965,
+        0.09102514
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15901270396496756,
+      "flashlight": 0.16172356750145311,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_031",
+      "size": [
+        0.0706825256,
+        0.259999961,
+        0.0717716441
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15557897813935892,
+      "flashlight": 0.15703493857363424,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_032",
+      "size": [
+        0.130358219,
+        0.0783818,
+        0.235000044
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20971959123518077,
+      "flashlight": 0.26815857312837743,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_033",
+      "size": [
+        0.09785408,
+        0.16,
+        0.0978546143
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18195537894233271,
+      "flashlight": 0.18770988095830041,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_034",
+      "size": [
+        0.08917236,
+        0.234999985,
+        0.0891709551
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16481138645878876,
+      "flashlight": 0.16697448920495928,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_035",
+      "size": [
+        0.0659637451,
+        0.282199979,
+        0.0669818148
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16713523341013695,
+      "flashlight": 0.18133282213862303,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_036",
+      "size": [
+        0.181274414,
+        0.295,
+        0.1840706
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17077016419968313,
+      "flashlight": 0.17430095138324733,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_037",
+      "size": [
+        0.107627861,
+        0.185,
+        0.03770115
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16103774868853721,
+      "flashlight": 0.16319252525435265,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_038",
+      "size": [
+        0.10100098,
+        0.16,
+        0.102560431
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17661972511651033,
+      "flashlight": 0.18327535163271289,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_039",
+      "size": [
+        0.08457947,
+        0.19,
+        0.0496401973
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16898799177349866,
+      "flashlight": 0.17078685373148766,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_040",
+      "size": [
+        0.181274414,
+        0.295000017,
+        0.184233427
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18408039154612507,
+      "flashlight": 0.18689030046320634,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_041",
+      "size": [
+        0.0896682739,
+        0.254999965,
+        0.09108783
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16948490733668117,
+      "flashlight": 0.17199654126621236,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_042",
+      "size": [
+        0.0706825256,
+        0.259999961,
+        0.0719266161
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16153491671115927,
+      "flashlight": 0.16282966123821752,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_043",
+      "size": [
+        0.09785408,
+        0.16,
+        0.09819715
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19228576106460293,
+      "flashlight": 0.19740141114385693,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_044",
+      "size": [
+        0.08917236,
+        0.234999985,
+        0.08919002
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17186532879098365,
+      "flashlight": 0.1739356227259358,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_045",
+      "size": [
+        0.0867538452,
+        0.292999983,
+        0.0883174241
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16151387288075164,
+      "flashlight": 0.16334211020729678,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_046",
+      "size": [
+        0.107627861,
+        0.185,
+        0.0382886045
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1686163953003193,
+      "flashlight": 0.17074312204737602,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_047",
+      "size": [
+        0.08966445,
+        0.255,
+        0.09102585
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15914859999178313,
+      "flashlight": 0.1619569778330556,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_048",
+      "size": [
+        0.460000038,
+        0.05939308,
+        0.389891118
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15139484977267464,
+      "flashlight": 0.15161317299921634,
+      "materials": 3
+    },
+    {
+      "name": "CompleteTrash_049",
+      "size": [
+        0.10100098,
+        0.16,
+        0.103780366
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19256943352402858,
+      "flashlight": 0.19757160618875394,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_050",
+      "size": [
+        0.08457947,
+        0.19,
+        0.05020334
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17906526725975605,
+      "flashlight": 0.18060424438384826,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_051",
+      "size": [
+        0.181274414,
+        0.295000017,
+        0.184233084
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18408275041667016,
+      "flashlight": 0.18686361433625018,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_052",
+      "size": [
+        0.08966445,
+        0.254999965,
+        0.09108712
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16940318348552705,
+      "flashlight": 0.17182978701473739,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_053",
+      "size": [
+        0.0706825256,
+        0.259999961,
+        0.07192685
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16158487024809268,
+      "flashlight": 0.16285523547289213,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_054",
+      "size": [
+        0.09785408,
+        0.16,
+        0.0981974
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19055967054473896,
+      "flashlight": 0.19576588898069069,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_055",
+      "size": [
+        0.08917236,
+        0.234999985,
+        0.08918978
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17186342672297913,
+      "flashlight": 0.17393679107367141,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_056",
+      "size": [
+        0.24000001,
+        0.127487838,
+        0.1556092
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1860709721578272,
+      "flashlight": 0.2171203601290016,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_057",
+      "size": [
+        0.339999974,
+        0.24361822,
+        0.206684113
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19975132124177672,
+      "flashlight": 0.22059882557000116,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_058",
+      "size": [
+        0.362493515,
+        0.392286,
+        0.364578277
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.22973034770257766,
+      "flashlight": 0.32791161436927335,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_059",
+      "size": [
+        0.146312714,
+        0.08503583,
+        0.129356384
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15436860085553405,
+      "flashlight": 0.15500023204609442,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_060",
+      "size": [
+        0.0661659241,
+        0.224016368,
+        0.06618192
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17776549368645414,
+      "flashlight": 0.19777083119939343,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_061",
+      "size": [
+        0.06532633,
+        0.205718979,
+        0.162703052
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17808431453553797,
+      "flashlight": 0.19657289320312821,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_062",
+      "size": [
+        0.06633949,
+        0.206874117,
+        0.0662417561
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17928585294127611,
+      "flashlight": 0.19919266128770008,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_063",
+      "size": [
+        0.117254257,
+        0.0659302,
+        0.14522244
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21909473980081043,
+      "flashlight": 0.23998286176684619,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_064",
+      "size": [
+        0.0660018846,
+        0.115799986,
+        0.06599999
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.25428225509007074,
+      "flashlight": 0.27067737215653281,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_065",
+      "size": [
+        0.126277924,
+        0.044220008,
+        0.09027147
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21612355275288955,
+      "flashlight": 0.22114677602291941,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_066",
+      "size": [
+        0.121498108,
+        0.0658319,
+        0.0702939
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.25427243799374538,
+      "flashlight": 0.25899807784134432,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_067",
+      "size": [
+        1.04377365,
+        0.08040816,
+        0.8538881
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16991788819635695,
+      "flashlight": 0.18344794214335824,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_068",
+      "size": [
+        0.708953857,
+        0.0269131251,
+        0.601969063
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18162681319656249,
+      "flashlight": 0.19847240428072563,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_069",
+      "size": [
+        0.25,
+        0.08040954,
+        0.175800011
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19666240363317872,
+      "flashlight": 0.2338447846646951,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_070",
+      "size": [
+        0.4792137,
+        0.442914039,
+        0.480751753
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20135843053823196,
+      "flashlight": 0.27544329834830766,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_071",
+      "size": [
+        0.350852966,
+        0.354424983,
+        0.35
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.24516685718992418,
+      "flashlight": 0.34723141816009057,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_072",
+      "size": [
+        0.47164917,
+        0.211284772,
+        0.467042536
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18362758325365922,
+      "flashlight": 0.22153330886125608,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_073",
+      "size": [
+        0.351387,
+        0.354392529,
+        0.350785077
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.22682232379244222,
+      "flashlight": 0.31451995911093245,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_074",
+      "size": [
+        0.600852966,
+        0.407425016,
+        0.400000036
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21132536268449298,
+      "flashlight": 0.26979616994496053,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_075",
+      "size": [
+        0.9010353,
+        0.155764148,
+        0.200721338
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16171729796923462,
+      "flashlight": 0.17259007081270192,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_076",
+      "size": [
+        0.400848359,
+        0.304425,
+        0.3003
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.2200272373915565,
+      "flashlight": 0.28932629531522958,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_077",
+      "size": [
+        0.465007782,
+        0.187639371,
+        0.387272656
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18560585012363515,
+      "flashlight": 0.22082413430271308,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_078",
+      "size": [
+        0.401489258,
+        0.304941535,
+        0.301000059
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20669841614285051,
+      "flashlight": 0.26659201180922759,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_079",
+      "size": [
+        0.3008499,
+        0.154625013,
+        0.200300008
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19948421863512461,
+      "flashlight": 0.24584805527962264,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_080",
+      "size": [
+        0.3519592,
+        0.09039572,
+        0.248311147
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17438786727320629,
+      "flashlight": 0.19576963428855967,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_081",
+      "size": [
+        0.3009987,
+        0.1545934,
+        0.201198116
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18695813546854456,
+      "flashlight": 0.22495572479359083,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_082",
+      "size": [
+        0.3341999,
+        0.12160001,
+        0.2042
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1984059865739011,
+      "flashlight": 0.23977245691282997,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_083",
+      "size": [
+        0.401258469,
+        0.304732949,
+        0.367221832
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20785074145351157,
+      "flashlight": 0.2691442644752815,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_084",
+      "size": [
+        0.453042984,
+        0.289265484,
+        0.337653458
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19151542747854647,
+      "flashlight": 0.23571378164232115,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_087",
+      "size": [
+        0.071455,
+        0.06617243,
+        0.06311512
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.23126918597103624,
+      "flashlight": 0.30798100681573692,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_088",
+      "size": [
+        0.281349182,
+        0.039478872,
+        0.215833157
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.19512645229699452,
+      "flashlight": 0.21379455008406978,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_089",
+      "size": [
+        0.142549515,
+        0.08827159,
+        0.141729832
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.2441026553709737,
+      "flashlight": 0.3261519348078859,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_090",
+      "size": [
+        0.0943985,
+        0.119711719,
+        0.09439994
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.23511169074787222,
+      "flashlight": 0.32179833530991825,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_091",
+      "size": [
+        0.132881165,
+        0.0344181061,
+        0.13514553
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.2024033391474826,
+      "flashlight": 0.2328290086605222,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_092",
+      "size": [
+        0.115890495,
+        0.09380009,
+        0.136011839
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20638672982038628,
+      "flashlight": 0.254810442783595,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_093",
+      "size": [
+        0.135631561,
+        0.0174892,
+        0.1544045
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.18679987916622562,
+      "flashlight": 0.20614565379220534,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_094",
+      "size": [
+        0.3399124,
+        0.30171898,
+        0.3395462
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.161531107161721,
+      "flashlight": 0.17663096918033336,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_095",
+      "size": [
+        0.1412754,
+        0.09468893,
+        0.229520068
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.163144164981145,
+      "flashlight": 0.18828510028739007,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_096",
+      "size": [
+        0.0620708466,
+        0.184997544,
+        0.06207098
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1678104098700921,
+      "flashlight": 0.18099060244424123,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_097",
+      "size": [
+        0.0620708466,
+        0.184997544,
+        0.06207095
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16749085746497572,
+      "flashlight": 0.18303337084765492,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_098",
+      "size": [
+        0.0620708466,
+        0.184997544,
+        0.06207098
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1678104098700921,
+      "flashlight": 0.18099060244424123,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_099",
+      "size": [
+        0.0138773788,
+        0.049999997,
+        0.0138810556
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16080570195349592,
+      "flashlight": 0.18129008392071913,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_100",
+      "size": [
+        0.0620708466,
+        0.184999973,
+        0.06207086
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16683468459059395,
+      "flashlight": 0.18166095282234909,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_101",
+      "size": [
+        0.167999268,
+        0.0487093963,
+        0.0997926
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15912673550433851,
+      "flashlight": 0.16205797864447691,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_102",
+      "size": [
+        0.08214955,
+        0.0104627172,
+        0.151
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15281387217729475,
+      "flashlight": 0.15313455192125738,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_103",
+      "size": [
+        0.08214955,
+        0.0104627032,
+        0.151
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15342260782676911,
+      "flashlight": 0.15363058235829372,
+      "materials": 2
+    },
+    {
+      "name": "CompleteTrash_104",
+      "size": [
+        0.6252966,
+        0.68,
+        0.547661543
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15940234672490614,
+      "flashlight": 0.16993320436501785,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_105",
+      "size": [
+        0.496559024,
+        0.54,
+        0.434907556
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15940253759783934,
+      "flashlight": 0.16993363256837438,
+      "materials": 1
+    },
+    {
+      "name": "CompleteTrash_106",
+      "size": [
+        0.0289999917,
+        0.1275,
+        0.124999993
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.15003760541021069,
+      "flashlight": 0.18770937554171668,
+      "materials": 2
+    },
+    {
+      "name": "BottleCap_00",
+      "size": [
+        0.033638,
+        0.00613133563,
+        0.0336799622
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21001097066780033,
+      "flashlight": 0.23555633225797612,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_01",
+      "size": [
+        0.0336437263,
+        0.00613179058,
+        0.0336761475
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20651834388334422,
+      "flashlight": 0.22978533738102885,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_02",
+      "size": [
+        0.03432274,
+        0.0136807859,
+        0.0317077562
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.22581690976509025,
+      "flashlight": 0.25610406566072585,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_03",
+      "size": [
+        0.0336837769,
+        0.00613241643,
+        0.033615116
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21018111423860261,
+      "flashlight": 0.23551913908644817,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_04",
+      "size": [
+        0.03362274,
+        0.00613271259,
+        0.0336837769
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20538071694011159,
+      "flashlight": 0.22936746907571393,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_05",
+      "size": [
+        0.0326366425,
+        0.0136925094,
+        0.0346221849
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.22487565905972667,
+      "flashlight": 0.2566864006772609,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_06",
+      "size": [
+        0.03365326,
+        0.0061317943,
+        0.0336685069
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.21022334566864084,
+      "flashlight": 0.23568073543608162,
+      "materials": 1
+    },
+    {
+      "name": "BottleCap_07",
+      "size": [
+        0.0336837731,
+        0.00613241643,
+        0.03361511
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.20628915832954051,
+      "flashlight": 0.22852676073471223,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_00",
+      "size": [
+        0.0138664246,
+        0.007717194,
+        0.0302124
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16586634432296835,
+      "flashlight": 0.1816250583662477,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_01",
+      "size": [
+        0.02225113,
+        0.00777092576,
+        0.0327606164
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16432005879598927,
+      "flashlight": 0.18282652686517997,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_02",
+      "size": [
+        0.02063942,
+        0.00778388232,
+        0.0276069567
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16171147247992645,
+      "flashlight": 0.17993909648506626,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_03",
+      "size": [
+        0.0296363831,
+        0.007785719,
+        0.0285453759
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16284119605223815,
+      "flashlight": 0.17958544009448776,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_04",
+      "size": [
+        0.0298576355,
+        0.0130134039,
+        0.0225639343
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17682899343484335,
+      "flashlight": 0.20224139943174999,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_05",
+      "size": [
+        0.03334236,
+        0.007783983,
+        0.01802063
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16209498679009035,
+      "flashlight": 0.17678997410482825,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_06",
+      "size": [
+        0.0314312,
+        0.00779883564,
+        0.02364349
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16680669162516309,
+      "flashlight": 0.1767476626968898,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_07",
+      "size": [
+        0.0185184479,
+        0.00779970735,
+        0.0319404528
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16415802185055509,
+      "flashlight": 0.173803860826003,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_08",
+      "size": [
+        0.0105094835,
+        0.0103291348,
+        0.0279731713
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16491015039929402,
+      "flashlight": 0.18556355439824956,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_09",
+      "size": [
+        0.029972069,
+        0.00779731944,
+        0.0227546655
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.1634966006200114,
+      "flashlight": 0.19049415858228111,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_10",
+      "size": [
+        0.00778198428,
+        0.00778203551,
+        0.0313415527
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16295023706536613,
+      "flashlight": 0.18399670122359235,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_11",
+      "size": [
+        0.02784156,
+        0.00777634233,
+        0.0121345511
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.17961865634223056,
+      "flashlight": 0.19280983026374277,
+      "materials": 1
+    },
+    {
+      "name": "CigaretteButt_12",
+      "size": [
+        0.02637291,
+        0.00777146965,
+        0.0207252465
+      ],
+      "invalid": false,
+      "darkened": false,
+      "baseline": 0.16607787170724819,
+      "flashlight": 0.19727489909557985,
+      "materials": 1
+    }
+  ]
+}

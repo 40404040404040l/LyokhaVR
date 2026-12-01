@@ -1,0 +1,33 @@
+{
+  "scene": "Assets/_Project/Scenes/XRPreparation.unity",
+  "xrOrigin": "XRPlayer",
+  "cameraPosition": "(9.00, 1.31, 30.00)",
+  "grabTargets": 1,
+  "devices": [
+    {
+      "name": "Keyboard",
+      "layout": "Keyboard"
+    },
+    {
+      "name": "Mouse",
+      "layout": "Mouse"
+    },
+    {
+      "name": "Pen",
+      "layout": "Pen"
+    },
+    {
+      "name": "XRSimulatedHMD",
+      "layout": "XRSimulatedHMD"
+    },
+    {
+      "name": "XRSimulatedController",
+      "layout": "XRSimulatedController"
+    },
+    {
+      "name": "XRSimulatedController1",
+      "layout": "XRSimulatedController"
+    }
+  ],
+  "physicalHeadsetTested": false
+}

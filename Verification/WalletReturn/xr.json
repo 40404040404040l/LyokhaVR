@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "controllerFrames": 408,
+  "headsetTested": false,
+  "leftHoldsWallet": true,
+  "rightGrabsNotes": true,
+  "partialPullNoPayment": true,
+  "fullPullCreditsOnce": true,
+  "triggerPocketsEmpty": true
+}

@@ -1,0 +1,22 @@
+{
+  "ticket": 1500,
+  "food": 40,
+  "battery": 25,
+  "walletReward": 100,
+  "scenes": [
+    {
+      "mode": "Desktop",
+      "rewardVariants": 69,
+      "junkVariants": 55,
+      "foodVariants": 2,
+      "medicalKits": 1
+    },
+    {
+      "mode": "VR",
+      "rewardVariants": 69,
+      "junkVariants": 55,
+      "foodVariants": 2,
+      "medicalKits": 1
+    }
+  ]
+}

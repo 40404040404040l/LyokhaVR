@@ -1,0 +1,29 @@
+{
+  "Mode": "phone",
+  "Status": "passed",
+  "Step": "phone-theft-chase-confiscation",
+  "TravelDistance": 93.9147,
+  "elapsed": 30.9765167,
+  "testing": "Editor-only InputState.Change drives DesktopMotor keyboard/mouse reads; routes use collider-derived paths and CharacterController movement; restart is normal game restart; no route teleports or domain action calls",
+  "Evidence": [
+    {
+      "step": "phone-raised-real-alert",
+      "IsChasing": true,
+      "HasStolenPhone": true,
+      "fixture": "Patrol paused during approach only"
+    },
+    {
+      "step": "phone-theft-chase-confiscation",
+      "seconds": 30.974884,
+      "TravelDistance": 93.9147,
+      "WorldInteractions": 1,
+      "Cash": 0,
+      "Health": 5,
+      "UsedSlots": 0,
+      "TotalMinutes": 1680,
+      "ArrestCount": 1,
+      "ending": "None",
+      "inventory": []
+    }
+  ]
+}

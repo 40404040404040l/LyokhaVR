@@ -25,7 +25,7 @@ namespace LyokhaVR
             RenderSettings.ambientMode = AmbientMode.Trilight; RenderSettings.sun = Sun;
             Apply();
         }
-        void Update() { if (sky) Apply(); }
+        void Update() { if (Session && Session.Rules != null) Apply(); }
         void Apply()
         {
             float hour = Session.Rules.State.MinuteOfDay / 60f;
@@ -45,8 +45,12 @@ namespace LyokhaVR
                 sky.SetColor("_GroundColor",Color.Lerp(new Color(.008f,.01f,.018f),new Color(.37f,.37f,.37f),Daylight));
             }
             for (int i = 0; i < StreetLights.Length; i++)
-                if (StreetLights[i]) StreetLights[i].intensity = nightIntensities[i] * (1 - Daylight);
-            bulbProperties.SetColor("_EmissionColor", new Color(1,.78f,.48f) * Mathf.Lerp(4,.08f,Daylight));
+                if (StreetLights[i])
+                {
+                    StreetLights[i].enabled = true;
+                    StreetLights[i].intensity = nightIntensities[i];
+                }
+            bulbProperties.SetColor("_EmissionColor", new Color(1,.78f,.48f) * 2);
             if (StreetLampBulbs != null)
                 foreach (var bulb in StreetLampBulbs) if (bulb) bulb.SetPropertyBlock(bulbProperties);
         }

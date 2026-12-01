@@ -1,0 +1,834 @@
+{
+  "materials": [
+    {
+      "name": "RealTrash_00_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_00_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_01_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_01_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_02_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_02_Albedo.png",
+      "metallic": 0.65,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_03_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_03_Albedo.png",
+      "metallic": 0.65,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_04_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_04_Albedo.png",
+      "metallic": 0.65,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_05_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_05_Albedo.png",
+      "metallic": 0.65,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_06_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_06_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_07_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_07_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_08_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_08_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_09_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_09_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_10_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_10_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_11_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_11_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_12_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_12_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_13_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_13_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_14_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_14_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_15_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_15_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_16_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_16_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_17_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_17_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_18_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_18_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_19_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_19_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_22_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_22_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_23_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_23_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_20_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_20_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.16,
+      "transparent": true
+    },
+    {
+      "name": "RealTrash_21_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_21_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.16,
+      "transparent": true
+    },
+    {
+      "name": "RealTrash_24_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_24_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_25_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_25_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_26_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_26_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_27_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_27_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_28_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_28_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_29_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_29_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_30_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_30_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_31_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_31_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_32_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_32_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_33_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_33_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_34_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_34_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    },
+    {
+      "name": "RealTrash_35_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/RealTrash_35_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.7,
+      "transparent": false
+    }
+  ],
+  "products": [
+    {
+      "name": "RealTrash_00",
+      "source": "SM_PL_Bottles_Water500_dirty",
+      "kind": "Bottle",
+      "dimensions": [
+        0.06633949279785156,
+        0.06624174118041992,
+        0.20687413215637207
+      ]
+    },
+    {
+      "name": "RealTrash_01",
+      "source": "SM_PL_Bottles_Water500_crushed",
+      "kind": "Bottle",
+      "dimensions": [
+        0.205718994140625,
+        0.1627030372619629,
+        0.06532633304595947
+      ]
+    },
+    {
+      "name": "RealTrash_02",
+      "source": "SM_PL_Cans_Soda330_dirty",
+      "kind": "Can",
+      "dimensions": [
+        0.12149810791015625,
+        0.07029390335083008,
+        0.06583189964294434
+      ]
+    },
+    {
+      "name": "RealTrash_03",
+      "source": "SM_PL_Cans_Soda330_crushed",
+      "kind": "Can",
+      "dimensions": [
+        0.12627792358398438,
+        0.0902714729309082,
+        0.04422000050544739
+      ]
+    },
+    {
+      "name": "RealTrash_04",
+      "source": "SM_PL_Cans_Energy500_crushed",
+      "kind": "Can",
+      "dimensions": [
+        0.11725425720214844,
+        0.14522242546081543,
+        0.06593019515275955
+      ]
+    },
+    {
+      "name": "RealTrash_05",
+      "source": "Radio_Radio_texture_0",
+      "kind": "LargeScrap",
+      "dimensions": [
+        0.20668411254882812,
+        0.3400000035762787,
+        0.24361823499202728
+      ]
+    },
+    {
+      "name": "RealTrash_06",
+      "source": "SM_PL_Cardboard_ShipSmall_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.351959228515625,
+        0.24831116199493408,
+        0.09039569646120071
+      ]
+    },
+    {
+      "name": "RealTrash_07",
+      "source": "SM_PL_Cardboard_ShipSmall_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.3009986877441406,
+        0.20119811594486237,
+        0.15459337830543518
+      ]
+    },
+    {
+      "name": "RealTrash_08",
+      "source": "SM_PL_Cardboard_Mailer_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.25,
+        0.17580001056194305,
+        0.08040952682495117
+      ]
+    },
+    {
+      "name": "RealTrash_09",
+      "source": "SM_PL_Cardboard_FlatMedium_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.708953857421875,
+        0.6019691228866577,
+        0.026913054287433624
+      ]
+    },
+    {
+      "name": "RealTrash_10",
+      "source": "SM_PL_Cardboard_ShipMedium_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.4650077819824219,
+        0.3872726559638977,
+        0.18763933330774307
+      ]
+    },
+    {
+      "name": "RealTrash_11",
+      "source": "SM_PL_Paper_BallMedium_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.07145500183105469,
+        0.06311511993408203,
+        0.06617242842912674
+      ]
+    },
+    {
+      "name": "RealTrash_12",
+      "source": "SM_PL_Paper_NewspaperFolded_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.28134918212890625,
+        0.21583318710327148,
+        0.039478849619627
+      ]
+    },
+    {
+      "name": "RealTrash_13",
+      "source": "SM_PL_Takeout_BurgerBox_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.1425495147705078,
+        0.14172983169555664,
+        0.08827158063650131
+      ]
+    },
+    {
+      "name": "RealTrash_14",
+      "source": "SM_PL_Takeout_CoffeeCup_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.1158905029296875,
+        0.13601183891296387,
+        0.09380008280277252
+      ]
+    },
+    {
+      "name": "RealTrash_15",
+      "source": "SM_PL_Takeout_CoffeeCup_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.13288116455078125,
+        0.13514554500579834,
+        0.03441809490323067
+      ]
+    },
+    {
+      "name": "RealTrash_16",
+      "source": "SM_PL_Takeout_FriesCarton_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.13563156127929688,
+        0.15440452098846436,
+        0.017489182762801647
+      ]
+    },
+    {
+      "name": "RealTrash_17",
+      "source": "SM_PL_Takeout_SodaCup_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.14127540588378906,
+        0.22952008247375488,
+        0.09468890354037285
+      ]
+    },
+    {
+      "name": "RealTrash_18",
+      "source": "SM_PL_Bags_CarrierBagEmpty_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.14631271362304688,
+        0.12935638427734375,
+        0.08503582328557968
+      ]
+    },
+    {
+      "name": "RealTrash_19",
+      "source": "SM_PL_Bags_BinBag50L_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.36249351501464844,
+        0.3645782470703125,
+        0.3922859877347946
+      ]
+    },
+    {
+      "name": "RealTrash_22",
+      "source": "defaultMaterial.003",
+      "kind": "Battery",
+      "dimensions": [
+        0.014016151428222656,
+        0.05049999617040157,
+        0.014019862748682499
+      ]
+    },
+    {
+      "name": "RealTrash_23",
+      "source": "SM_PL_Cans_Energy500_crushed",
+      "kind": "Scrap",
+      "dimensions": [
+        0.11725425720214844,
+        0.14522242546081543,
+        0.06593019515275955
+      ]
+    },
+    {
+      "name": "RealTrash_20",
+      "source": "defaultMaterial",
+      "kind": "Bottle",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ]
+    },
+    {
+      "name": "RealTrash_21",
+      "source": "defaultMaterial.002",
+      "kind": "Bottle",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ]
+    },
+    {
+      "name": "RealTrash_24",
+      "source": "polySurface27",
+      "kind": "Phone",
+      "dimensions": [
+        0.08209514617919922,
+        0.1509000062942505,
+        0.010455772280693054
+      ]
+    },
+    {
+      "name": "RealTrash_25",
+      "source": "wallet_closed",
+      "kind": "Wallet",
+      "dimensions": [
+        0.028999991714954376,
+        0.125,
+        0.0949999988079071
+      ]
+    },
+    {
+      "name": "RealTrash_26",
+      "source": "SM_PL_Cardboard_ShipCube_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.35138702392578125,
+        0.3507850766181946,
+        0.35439252853393555
+      ]
+    },
+    {
+      "name": "RealTrash_27",
+      "source": "SM_PL_Cardboard_ShipMedium_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.4014892578125,
+        0.30100005865097046,
+        0.3049415349960327
+      ]
+    },
+    {
+      "name": "RealTrash_28",
+      "source": "SM_PL_Cardboard_ShoeBox_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.3341999053955078,
+        0.20419999957084656,
+        0.12160000205039978
+      ]
+    },
+    {
+      "name": "RealTrash_29",
+      "source": "SM_PL_Cardboard_ShipCube_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.471649169921875,
+        0.4670425355434418,
+        0.21128474920988083
+      ]
+    },
+    {
+      "name": "RealTrash_30",
+      "source": "SM_PL_Cardboard_TornMedium_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.4012584686279297,
+        0.3672218322753906,
+        0.30473296344280243
+      ]
+    },
+    {
+      "name": "RealTrash_31",
+      "source": "SM_PL_Cardboard_WetMedium_dirty",
+      "kind": "Junk",
+      "dimensions": [
+        0.45304298400878906,
+        0.3376534581184387,
+        0.2892654836177826
+      ]
+    },
+    {
+      "name": "RealTrash_32",
+      "source": "SM_PL_Takeout_PizzaBox_crushed",
+      "kind": "Junk",
+      "dimensions": [
+        0.33991241455078125,
+        0.33954620361328125,
+        0.30171898007392883
+      ]
+    },
+    {
+      "name": "RealTrash_33",
+      "source": "SM_PL_Cardboard_OpenMedium_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.4792137145996094,
+        0.48075175285339355,
+        0.44291405379772186
+      ]
+    },
+    {
+      "name": "RealTrash_34",
+      "source": "SM_PL_Cardboard_ShipSmall_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.30084991455078125,
+        0.20030000805854797,
+        0.15462500602006912
+      ]
+    },
+    {
+      "name": "RealTrash_35",
+      "source": "SM_PL_Takeout_CoffeeCup_clean",
+      "kind": "Junk",
+      "dimensions": [
+        0.09439849853515625,
+        0.09439992904663086,
+        0.1197117231786251
+      ]
+    }
+  ]
+}

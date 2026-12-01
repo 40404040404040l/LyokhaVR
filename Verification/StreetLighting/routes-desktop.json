@@ -1,0 +1,95 @@
+{
+  "WalkableCells": 2712,
+  "routes": [
+    {
+      "name": "Hide_Entrance",
+      "points": 21
+    },
+    {
+      "name": "Hide_Container",
+      "points": 7
+    },
+    {
+      "name": "Hide_Car",
+      "points": 101
+    }
+  ],
+  "shop": 6,
+  "lamps": [
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "StreetLight",
+      "intensity": 55.0,
+      "range": 16.0
+    },
+    {
+      "name": "KioskLight",
+      "intensity": 10.0,
+      "range": 9.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "frames": 913,
+  "poisonRed": 0.269012272,
+  "poisonBlur": 0.387468934,
+  "twoHpRed": 0.10183306,
+  "oneHpRed": 0.195281059,
+  "oneHpBlur": 0.319703877,
+  "healingClears": true,
+  "inventorySharp": true,
+  "trackingUntouched": true,
+  "originalAudio": true
+}

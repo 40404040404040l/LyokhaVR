@@ -24,11 +24,8 @@ namespace LyokhaVR
         {
             room = owner;
             font = TMP_FontAsset.CreateFontAsset(Resources.Load<Font>("LyokhaLiberationSans"), 64, 8, GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic, true);
-            // In a small cabin the menu may lie behind a grille. TMP's standard
-            // UI shader uses a canvas-global depth test; use its overlay variant.
-            if (room.VRMode) font.material.shader = room.OverlayTextShader;
             overlay = new Material(Shader.Find("UI/Default")); overlay.SetInt("unity_GUIZTestMode", (int)UnityEngine.Rendering.CompareFunction.Always);
-            var go = new GameObject("DetentionCanvas", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler), typeof(UnityEngine.UI.GraphicRaycaster));
+            var go = new GameObject("DetentionCanvas", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler));
             go.transform.SetParent(transform, false); root = go.GetComponent<RectTransform>();
             var canvas = go.GetComponent<Canvas>(); canvas.sortingOrder = 300; canvas.worldCamera = room.View;
             canvas.renderMode = room.VRMode ? RenderMode.WorldSpace : RenderMode.ScreenSpaceOverlay;
@@ -36,13 +33,17 @@ namespace LyokhaVR
             scaler.uiScaleMode = room.VRMode ? UnityEngine.UI.CanvasScaler.ScaleMode.ConstantPixelSize : UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
             if (room.VRMode)
             {
-                root.sizeDelta = new Vector2(1200, 800); root.localScale = Vector3.one * .0008f;
-                var raycaster = go.AddComponent<TrackedDeviceGraphicRaycaster>(); raycaster.checkFor3DOcclusion = false; raycaster.checkFor2DOcclusion = false;
+                root.sizeDelta = new Vector2(1200, 800); root.localScale = Vector3.one * .00065f;
+                // Placed once within arm reach; independent of tracked head movement.
+                root.SetPositionAndRotation(room.MenuAnchor ? room.MenuAnchor.position : new Vector3(0, 1.35f, -1.34f),
+                    room.MenuAnchor ? room.MenuAnchor.rotation : Quaternion.Euler(0, 180, 0));
+                var raycaster = go.AddComponent<TrackedDeviceGraphicRaycaster>(); raycaster.checkFor3DOcclusion = true; raycaster.blockingMask = ~(1 << 2); raycaster.ignoreReversedGraphics = false; raycaster.checkFor2DOcclusion = false;
             }
+            else go.AddComponent<UnityEngine.UI.GraphicRaycaster>();
             var events = FindAnyObjectByType<EventSystem>(); if (!events) events = new GameObject("RoomEventSystem").AddComponent<EventSystem>();
             if (room.VRMode)
             {
-                foreach (var module in events.GetComponents<BaseInputModule>()) if (!(module is XRUIInputModule)) Destroy(module);
+                foreach (var module in events.GetComponents<BaseInputModule>()) if (!(module is XRUIInputModule)) { module.enabled = false; Destroy(module); }
                 if (!events.GetComponent<XRUIInputModule>()) events.gameObject.AddComponent<XRUIInputModule>();
             }
             else if (!events.GetComponent<InputSystemUIInputModule>()) events.gameObject.AddComponent<InputSystemUIInputModule>();
@@ -50,9 +51,10 @@ namespace LyokhaVR
             bannerPanel = Box("GameOverBanner", root, new Vector2(.15f, .82f), new Vector2(.85f, .96f), new Color(.035f, .045f, .05f, .9f)).gameObject;
             Banner = Label("GameOverText", bannerPanel.transform, "GAME OVER — тебя задержали\n" + (room.VRMode ? "Левый стик — ходить • левая основная кнопка — меню" : "WASD — ходить • мышь — обзор • Esc — меню • R — заново"), 25, new Vector2(.03f, .06f), new Vector2(.97f, .94f));
             Banner.alignment = TextAlignmentOptions.Center;
-            MenuPanel = Box("DetentionMenu", root, new Vector2(.13f, .16f), new Vector2(.87f, .84f), new Color(.025f, .05f, .06f, .98f)).gameObject;
+            MenuPanel = Box("DetentionMenu", root, new Vector2(.13f, .16f), new Vector2(.87f, .84f), SpatialUI.Background).gameObject;
+            Box("Accent", MenuPanel.transform, new Vector2(.035f, .965f), new Vector2(.965f, .975f), SpatialUI.Accent);
             Label("Title", MenuPanel.transform, room.IsMainMenu ? "ЛЁХА: ДВОР" : "GAME OVER", 38, new Vector2(.07f, .78f), new Vector2(.93f, .94f));
-            Label("Description", MenuPanel.transform, room.IsMainMenu ? "Найди и продай мусор. Еда и батарейки — в киоске.\nУзнай сирены: опасна только полиция, на укрытие 15 с." : GameSceneFlow.ArrestReason, 23, new Vector2(.07f, .57f), new Vector2(.93f, .78f));
+            Label("Description", MenuPanel.transform, room.IsMainMenu ? "Тебя обокрали. Накопи 1 500 руб. на билет домой.\nПродавай находки, покупай еду. Опасна сирена полиции." : GameSceneFlow.ArrestReason, 23, new Vector2(.07f, .57f), new Vector2(.93f, .78f));
             Button("RestartGame", room.IsMainMenu ? "Новая игра" : "Начать заново", room.Restart, new Vector2(.07f, .41f), new Vector2(.93f, .54f));
             Button(room.IsMainMenu ? "QuitGame" : "MainMenu", room.IsMainMenu ? "Выход из игры" : "Главное меню", room.IsMainMenu ? room.Quit : room.GoToMainMenu, new Vector2(.07f, .24f), new Vector2(.93f, .37f));
             if (!room.IsMainMenu) Button("CloseRoomMenu", "Вернуться в автозак", () => room.SetMenu(false), new Vector2(.07f, .07f), new Vector2(.93f, .2f));
@@ -65,7 +67,18 @@ namespace LyokhaVR
                     Button("Preview"+kind,"Слушать: "+SirenLibrary.Title(kind),()=>{preview.Stop();preview.clip=SirenLibrary.Load().Get(kind);preview.Play();},new Vector2(x,y),new Vector2(x+.41f,y+.085f));
                 }
             }
-            if (room.VRMode) BuildBoundary();
+            if (room.VRMode)
+            {
+                Canvas.ForceUpdateCanvases();
+                TactilePanel.Attach(MenuPanel,room.IsMainMenu?TactilePanelStyle.MainMenu:TactilePanelStyle.Detention);
+                var bannerRect=(RectTransform)bannerPanel.transform;
+                bannerPanel.GetComponent<UnityEngine.UI.Image>().color=Color.clear;
+                TactileGeometry.Part("GameOverMetalPlaque",bannerRect,new Vector3(0,0,10),new Vector3(bannerRect.rect.width+18,bannerRect.rect.height+12,24),"TerminalMetal");
+                TactileGeometry.Part("GameOverWarningStrip",bannerRect,new Vector3(-bannerRect.rect.width*.49f,0,-4),new Vector3(7,bannerRect.rect.height*.85f,3),"WarmGlow");
+                var bannerPosition=Banner.rectTransform.localPosition;bannerPosition.z=-5;Banner.rectTransform.localPosition=bannerPosition;
+                VRPanelHands.Ensure(room.PlayerRoot);
+                BuildBoundary();
+            }
         }
         public void ShowMenu(bool open)
         {
@@ -74,7 +87,6 @@ namespace LyokhaVR
         void LateUpdate()
         {
             if (!room.VRMode || !room.View) return;
-            root.SetPositionAndRotation(room.View.transform.position + room.View.transform.forward * .95f, room.View.transform.rotation);
             var head = room.View.transform.position;
             BoundaryObscured = !room.IsMainMenu && (Mathf.Abs(head.x) > 1.015f || Mathf.Abs(head.z) > 1.49f || head.y > 2.095f || head.y < .05f);
             boundaryRoot.gameObject.SetActive(BoundaryObscured);
@@ -94,7 +106,7 @@ namespace LyokhaVR
             var go = new GameObject(name, typeof(RectTransform), typeof(UnityEngine.UI.Image)); go.transform.SetParent(parent, false);
             var rect = go.GetComponent<RectTransform>(); rect.anchorMin = min; rect.anchorMax = max; rect.offsetMin = rect.offsetMax = Vector2.zero;
             var graphic = go.GetComponent<UnityEngine.UI.Image>(); graphic.color = color; graphic.raycastTarget = false;
-            if (room.VRMode) graphic.material = overlay;
+            if (room.VRMode && boundaryRoot && (parent == boundaryRoot || parent.IsChildOf(boundaryRoot))) graphic.material = overlay;
             return rect;
         }
         TMP_Text Label(string name, Transform parent, string value, float size, Vector2 min, Vector2 max)
@@ -107,10 +119,7 @@ namespace LyokhaVR
         }
         void Button(string name, string title, Action action, Vector2 min, Vector2 max)
         {
-            var rect = Box(name, MenuPanel.transform, min, max, new Color(.12f, .24f, .25f));
-            var image = rect.GetComponent<UnityEngine.UI.Image>(); image.raycastTarget = true;
-            var button = rect.gameObject.AddComponent<UnityEngine.UI.Button>(); button.targetGraphic = image; button.onClick.AddListener(() => action());
-            var text = Label("Label", rect, title, 27, new Vector2(.035f, .07f), new Vector2(.965f, .93f)); text.alignment = TextAlignmentOptions.MidlineLeft;
+            SpatialUI.Button(name, MenuPanel.transform, font, title, action, min, max);
         }
         void OnDestroy() { if (root) Destroy(root.gameObject); if (boundaryRoot) Destroy(boundaryRoot.gameObject); if (font) Destroy(font); if (overlay) Destroy(overlay); }
     }

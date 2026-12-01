@@ -70,14 +70,16 @@ namespace LyokhaVR.Testing
             yield return Click("SellSelected");Check(session.Rules.State.Cash==item.Price&&session.Rules.State.Inventory.Count==0,"XR trigger must sell exactly selected item for displayed price.");
             Record();yield return Shot("xr-sale-complete");
             Step="XR medkit use button";
+            if(session.Menu.IsTrading)yield return Click("PocketsTab");
             // Setup damaged health and a medical inventory item; the heal itself is a real UI click.
             var kit=session.Rules.SpawnGroundItem(ItemKind.Medkit).Items.Single();session.Rules.PickUp(kit.Id);
             session.Rules.ApplyHazard(HazardKind.Needle);session.Rules.ApplyHazard(HazardKind.Needle);
             yield return new WaitForSeconds(.15f);yield return Click("ItemSlot0");yield return Click("UseSelected");
             Check(session.Rules.State.Health==session.Demo.Config.MaxHealth&&session.Rules.State.Inventory.Count==0,"Controller UI use must heal to full and consume the kit.");Record();
-            Step="XR flashlight buttons";yield return Click("ToggleLamp");yield return new WaitForSeconds(.25f);
-            Check(session.Flashlight.enabled,"UI trigger must enable real flashlight.");
-            yield return Click("CloseInventory");input.RightFlashlightButton=true;yield return new WaitForSeconds(.15f);input.RightFlashlightButton=false;
+            Step="XR flashlight buttons";yield return Click("CloseInventory");
+            input.RightFlashlightButton=true;yield return new WaitForSeconds(.15f);input.RightFlashlightButton=false;yield return new WaitForSeconds(.15f);
+            Check(session.Flashlight.enabled,"A must enable real flashlight.");
+            input.RightFlashlightButton=true;yield return new WaitForSeconds(.15f);input.RightFlashlightButton=false;
             Check(!session.Rules.State.FlashlightOn,"Right primary button must switch flashlight off.");
             yield return new WaitForSeconds(.15f);
             input.RightFlashlightButton=true;yield return new WaitForSeconds(.15f);input.RightFlashlightButton=false;

@@ -1,0 +1,3630 @@
+{
+  "materials": [
+    {
+      "name": "CompleteTrash_000_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_000_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_001_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_001_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_002_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_002_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_003_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_003_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_004_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_004_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_005_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_005_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_006_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_006_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_007_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_007_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_008_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_008_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_009_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_009_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_010_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_010_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_011_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_011_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_012_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_012_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_013_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_013_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_014_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_014_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_015_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_015_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_016_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_016_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_017_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_017_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_018_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_018_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_019_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_019_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_020_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_020_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_021_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_021_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_022_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_022_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_023_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_023_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_024_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_024_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_025_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_025_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_026_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_026_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_027_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_027_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_028_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_028_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_029_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_029_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_030_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_030_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_031_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_031_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_032_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_032_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_033_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_033_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_034_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_034_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_035_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_035_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_036_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_036_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_037_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_037_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_038_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_038_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_039_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_039_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_040_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_040_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_041_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_041_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_042_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_042_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_043_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_043_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_044_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_044_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_045_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_045_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_046_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_046_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_047_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_047_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_048_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_048_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_049_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_049_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_050_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_050_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_051_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_051_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_052_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_052_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_053_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_053_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_054_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_054_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_055_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_055_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_056_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_056_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_057_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_057_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_058_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_058_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_059_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_059_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_060_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_060_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_061_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_061_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_062_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_062_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_063_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_063_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_064_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_064_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_065_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_065_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_066_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_066_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_067_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_067_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_068_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_068_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_069_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_069_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_070_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_070_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_071_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_071_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_072_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_072_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_073_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_073_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_074_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_074_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_075_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_075_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_076_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_076_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_077_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_077_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_078_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_078_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_079_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_079_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_080_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_080_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_081_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_081_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_082_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_082_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_083_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_083_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_084_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_084_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_085_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_085_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_086_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_086_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_087_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_087_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_088_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_088_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_089_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_089_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_090_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_090_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_091_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_091_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_092_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_092_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_093_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_093_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_094_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_094_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_095_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_095_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_096_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_096_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_097_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_097_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_098_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_098_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_099_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_099_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_100_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_100_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_101_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_101_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_102_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_102_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_103_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_103_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_104_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_104_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_105_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_105_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    },
+    {
+      "name": "CompleteTrash_106_Material",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "texture": "Textures/CompleteTrash_106_Albedo.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "transparent": false
+    }
+  ],
+  "products": [
+    {
+      "name": "CompleteTrash_000",
+      "sources": [
+        "Cube.001",
+        "Cube"
+      ],
+      "source": "Cube.001 Cube",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.5969829559326172,
+        0.4127907156944275,
+        0.6315312385559082
+      ],
+      "originalDimensions": [
+        0.5969829559326172,
+        0.4127907156944275,
+        0.6315312087535858
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_001",
+      "sources": [
+        "FoodCan.001_Material.022_0",
+        "FoodCan.001_Material.021_0",
+        "CanCover.001_Material.023_0",
+        "CanCover.001_Material.020_0"
+      ],
+      "source": "FoodCan.001_Material.022_0 FoodCan.001_Material.021_0 CanCover.001_Material.023_0 CanCover.001_Material.020_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_002",
+      "sources": [
+        "FoodCan.002_Material.026_0",
+        "FoodCan.002_Material.025_0",
+        "CanCover.002_Material.027_0",
+        "CanCover.002_Material.024_0"
+      ],
+      "source": "FoodCan.002_Material.026_0 FoodCan.002_Material.025_0 CanCover.002_Material.027_0 CanCover.002_Material.024_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_003",
+      "sources": [
+        "FoodCan.003_Material.030_0",
+        "FoodCan.003_Material.029_0",
+        "CanCover.004_Material.031_0",
+        "CanCover.004_Material.028_0"
+      ],
+      "source": "FoodCan.003_Material.030_0 FoodCan.003_Material.029_0 CanCover.004_Material.031_0 CanCover.004_Material.028_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_004",
+      "sources": [
+        "FoodCan.004_Material.034_0",
+        "FoodCan.004_Material.033_0",
+        "CanCover.005_Material.035_0",
+        "CanCover.005_Material.032_0"
+      ],
+      "source": "FoodCan.004_Material.034_0 FoodCan.004_Material.033_0 CanCover.005_Material.035_0 CanCover.005_Material.032_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_005",
+      "sources": [
+        "FoodCan.005_Material.038_0",
+        "FoodCan.005_Material.037_0",
+        "CanCover.006_Material.039_0",
+        "CanCover.006_Material.036_0"
+      ],
+      "source": "FoodCan.005_Material.038_0 FoodCan.005_Material.037_0 CanCover.006_Material.039_0 CanCover.006_Material.036_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_006",
+      "sources": [
+        "FoodCan.006_Material.042_0",
+        "FoodCan.006_Material.041_0",
+        "CanCover.007_Material.043_0",
+        "CanCover.007_Material.040_0"
+      ],
+      "source": "FoodCan.006_Material.042_0 FoodCan.006_Material.041_0 CanCover.007_Material.043_0 CanCover.007_Material.040_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090813525021076
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090813525021076
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_007",
+      "sources": [
+        "FoodCan.008_Material.052_0",
+        "FoodCan.008_Material.051_0",
+        "CanCover.009_Material.053_0",
+        "CanCover.009_Material.049_0",
+        "Food.001_Material.050_0"
+      ],
+      "source": "FoodCan.008_Material.052_0 FoodCan.008_Material.051_0 CanCover.009_Material.053_0 CanCover.009_Material.049_0 Food.001_Material.050_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_008",
+      "sources": [
+        "FoodCan.009_Material.057_0",
+        "FoodCan.009_Material.056_0",
+        "CanCover.010_Material.058_0",
+        "CanCover.010_Material.054_0",
+        "Food.002_Material.055_0"
+      ],
+      "source": "FoodCan.009_Material.057_0 FoodCan.009_Material.056_0 CanCover.010_Material.058_0 CanCover.010_Material.054_0 Food.002_Material.055_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_009",
+      "sources": [
+        "FoodCan.010_Material.062_0",
+        "FoodCan.010_Material.061_0",
+        "CanCover.011_Material.063_0",
+        "CanCover.011_Material.059_0",
+        "Food.003_Material.060_0"
+      ],
+      "source": "FoodCan.010_Material.062_0 FoodCan.010_Material.061_0 CanCover.011_Material.063_0 CanCover.011_Material.059_0 Food.003_Material.060_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_010",
+      "sources": [
+        "FoodCan.011_Material.067_0",
+        "FoodCan.011_Material.066_0",
+        "CanCover.012_Material.068_0",
+        "CanCover.012_Material.064_0",
+        "Food.004_Material.065_0"
+      ],
+      "source": "FoodCan.011_Material.067_0 FoodCan.011_Material.066_0 CanCover.012_Material.068_0 CanCover.012_Material.064_0 Food.004_Material.065_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_011",
+      "sources": [
+        "FoodCan.012_Material.072_0",
+        "FoodCan.012_Material.071_0",
+        "CanCover.013_Material.073_0",
+        "CanCover.013_Material.069_0",
+        "Food.005_Material.070_0"
+      ],
+      "source": "FoodCan.012_Material.072_0 FoodCan.012_Material.071_0 CanCover.013_Material.073_0 CanCover.013_Material.069_0 Food.005_Material.070_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_012",
+      "sources": [
+        "FoodCan.013_Material.077_0",
+        "FoodCan.013_Material.076_0",
+        "CanCover.014_Material.078_0",
+        "CanCover.014_Material.074_0",
+        "Food.006_Material.075_0"
+      ],
+      "source": "FoodCan.013_Material.077_0 FoodCan.013_Material.076_0 CanCover.014_Material.078_0 CanCover.014_Material.074_0 Food.006_Material.075_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_013",
+      "sources": [
+        "FoodCan_Material.018_0",
+        "FoodCan_Material.017_0",
+        "CanCover.003_Material.019_0",
+        "CanCover.003_Material.016_0"
+      ],
+      "source": "FoodCan_Material.018_0 FoodCan_Material.017_0 CanCover.003_Material.019_0 CanCover.003_Material.016_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.05090816132724285
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_014",
+      "sources": [
+        "Food_Material.045_0",
+        "FoodCan.007_Material.047_0",
+        "FoodCan.007_Material.046_0",
+        "CanCover.008_Material.048_0",
+        "CanCover.008_Material.044_0"
+      ],
+      "source": "Food_Material.045_0 FoodCan.007_Material.047_0 FoodCan.007_Material.046_0 CanCover.008_Material.048_0 CanCover.008_Material.044_0",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.1189877986907959
+      ],
+      "originalDimensions": [
+        0.13500022888183594,
+        0.13499999046325684,
+        0.11898779682815075
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_015",
+      "sources": [
+        "LunchApple_AppleMat_0"
+      ],
+      "source": "LunchApple_AppleMat_0",
+      "kind": "TrashApple",
+      "category": "Other",
+      "dimensions": [
+        0.06793022155761719,
+        0.0679083913564682,
+        0.08100000768899918
+      ],
+      "originalDimensions": [
+        0.06793022155761719,
+        0.0679083913564682,
+        0.08100000679496588
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_016",
+      "sources": [
+        "LunchApple_LunchBoxMat_0"
+      ],
+      "source": "LunchApple_LunchBoxMat_0",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.2350006103515625,
+        0.10504409670829773,
+        0.21065673232078552
+      ],
+      "originalDimensions": [
+        0.2350006103515625,
+        0.10504409670829773,
+        0.2106567295268178
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_017",
+      "sources": [
+        "Object_101",
+        "Object_100"
+      ],
+      "source": "Object_101 Object_100",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08675384521484375,
+        0.0883171558380127,
+        0.2930000126361847
+      ],
+      "originalDimensions": [
+        0.08675384521484375,
+        0.0883171558380127,
+        0.2930000053602271
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_018",
+      "sources": [
+        "Object_104",
+        "Object_103"
+      ],
+      "source": "Object_104 Object_103",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10762786865234375,
+        0.03828895092010498,
+        0.18500001728534698
+      ],
+      "originalDimensions": [
+        0.10762786865234375,
+        0.03828895092010498,
+        0.18500001743086614
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_019",
+      "sources": [
+        "Object_107",
+        "Object_106"
+      ],
+      "source": "Object_107 Object_106",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10100097954273224,
+        0.10378017649054527,
+        0.1600000038743019
+      ],
+      "originalDimensions": [
+        0.0631256103515625,
+        0.06486260890960693,
+        0.09999999927094905
+      ],
+      "scaleCorrection": 1.6000000116648154
+    },
+    {
+      "name": "CompleteTrash_020",
+      "sources": [
+        "Object_11",
+        "Object_10"
+      ],
+      "source": "Object_11 Object_10",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.07068252563476562,
+        0.07177114486694336,
+        0.25999999046325684
+      ],
+      "originalDimensions": [
+        0.07068252563476562,
+        0.07177114486694336,
+        0.2599999949452467
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_021",
+      "sources": [
+        "Object_110",
+        "Object_109"
+      ],
+      "source": "Object_110 Object_109",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.0845794677734375,
+        0.05020332336425781,
+        0.1900000125169754
+      ],
+      "originalDimensions": [
+        0.0845794677734375,
+        0.05020332336425781,
+        0.19000001205131412
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_022",
+      "sources": [
+        "Object_14",
+        "Object_13"
+      ],
+      "source": "Object_14 Object_13",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.09785407781600952,
+        0.09785407781600952,
+        0.1599999964237213
+      ],
+      "originalDimensions": [
+        0.08868026733398438,
+        0.08868026733398438,
+        0.14500001317355782
+      ],
+      "scaleCorrection": 1.1034481756114598
+    },
+    {
+      "name": "CompleteTrash_023",
+      "sources": [
+        "Object_17",
+        "Object_16"
+      ],
+      "source": "Object_17 Object_16",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08917236328125,
+        0.0891714096069336,
+        0.23499999940395355
+      ],
+      "originalDimensions": [
+        0.08917236328125,
+        0.0891714096069336,
+        0.23499999765772372
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_024",
+      "sources": [
+        "Object_2"
+      ],
+      "source": "Object_2",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.022880341857671738,
+        0.013207098469138145,
+        0.14499999582767487
+      ],
+      "originalDimensions": [
+        0.022880340926349163,
+        0.013207098003476858,
+        0.1449999982432928
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_025",
+      "sources": [
+        "Object_20",
+        "Object_19"
+      ],
+      "source": "Object_20 Object_19",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08675384521484375,
+        0.08809185028076172,
+        0.2930000126361847
+      ],
+      "originalDimensions": [
+        0.08675384521484375,
+        0.08809185028076172,
+        0.2930000053602271
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_026",
+      "sources": [
+        "Object_23",
+        "Object_22"
+      ],
+      "source": "Object_23 Object_22",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10762977600097656,
+        0.03770160675048828,
+        0.1850000098347664
+      ],
+      "originalDimensions": [
+        0.10762977600097656,
+        0.03770160675048828,
+        0.18500000613857992
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_027",
+      "sources": [
+        "Object_26",
+        "Object_25"
+      ],
+      "source": "Object_26 Object_25",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10100707411766052,
+        0.10256347060203552,
+        0.1600000038743019
+      ],
+      "originalDimensions": [
+        0.06312942504882812,
+        0.0641021728515625,
+        0.1000000038620783
+      ],
+      "scaleCorrection": 1.5999999382067496
+    },
+    {
+      "name": "CompleteTrash_028",
+      "sources": [
+        "Object_29",
+        "Object_28"
+      ],
+      "source": "Object_29 Object_28",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.0845794677734375,
+        0.050490379333496094,
+        0.1900000125169754
+      ],
+      "originalDimensions": [
+        0.0845794677734375,
+        0.050490379333496094,
+        0.19000001205131412
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_029",
+      "sources": [
+        "Object_32",
+        "Object_31"
+      ],
+      "source": "Object_32 Object_31",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.1812744140625,
+        0.18407034873962402,
+        0.29499998688697815
+      ],
+      "originalDimensions": [
+        0.1812744140625,
+        0.18407034873962402,
+        0.2949999803677201
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_030",
+      "sources": [
+        "Object_35",
+        "Object_34"
+      ],
+      "source": "Object_35 Object_34",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08966445922851562,
+        0.09102511405944824,
+        0.2549999952316284
+      ],
+      "originalDimensions": [
+        0.08966445922851562,
+        0.09102511405944824,
+        0.2549999887123704
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_031",
+      "sources": [
+        "Object_38",
+        "Object_37"
+      ],
+      "source": "Object_38 Object_37",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.07068252563476562,
+        0.07177162170410156,
+        0.25999999046325684
+      ],
+      "originalDimensions": [
+        0.07068252563476562,
+        0.07177162170410156,
+        0.25999998819315806
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_032",
+      "sources": [
+        "Object_4"
+      ],
+      "source": "Object_4",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.13035821914672852,
+        0.23500004410743713,
+        0.07838177680969238
+      ],
+      "originalDimensions": [
+        0.13035821914672852,
+        0.23500004410743713,
+        0.07838177680969238
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_033",
+      "sources": [
+        "Object_41",
+        "Object_40"
+      ],
+      "source": "Object_41 Object_40",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.09785407781600952,
+        0.0978546068072319,
+        0.1599999964237213
+      ],
+      "originalDimensions": [
+        0.08868026733398438,
+        0.08868074417114258,
+        0.14500001317355782
+      ],
+      "scaleCorrection": 1.1034481756114598
+    },
+    {
+      "name": "CompleteTrash_034",
+      "sources": [
+        "Object_44",
+        "Object_43"
+      ],
+      "source": "Object_44 Object_43",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08917236328125,
+        0.08917093276977539,
+        0.23499999940395355
+      ],
+      "originalDimensions": [
+        0.08917236328125,
+        0.08917093276977539,
+        0.23499999765772372
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_035",
+      "sources": [
+        "Object_47",
+        "Object_46"
+      ],
+      "source": "Object_47 Object_46",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.0659637451171875,
+        0.06698179244995117,
+        0.2821999788284302
+      ],
+      "originalDimensions": [
+        0.0659637451171875,
+        0.06698179244995117,
+        0.2821999788284459
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_036",
+      "sources": [
+        "Object_5",
+        "Object_4.001"
+      ],
+      "source": "Object_5 Object_4.001",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.1812744140625,
+        0.18407058715820312,
+        0.29499998688697815
+      ],
+      "originalDimensions": [
+        0.1812744140625,
+        0.18407058715820312,
+        0.2949999812990427
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_037",
+      "sources": [
+        "Object_50",
+        "Object_49"
+      ],
+      "source": "Object_50 Object_49",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10762786865234375,
+        0.03770112991333008,
+        0.18500001728534698
+      ],
+      "originalDimensions": [
+        0.10762786865234375,
+        0.03770112991333008,
+        0.18500001743086614
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_038",
+      "sources": [
+        "Object_53",
+        "Object_52"
+      ],
+      "source": "Object_53 Object_52",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10100097954273224,
+        0.10256042331457138,
+        0.1600000038743019
+      ],
+      "originalDimensions": [
+        0.0631256103515625,
+        0.06410026550292969,
+        0.09999999927094905
+      ],
+      "scaleCorrection": 1.6000000116648154
+    },
+    {
+      "name": "CompleteTrash_039",
+      "sources": [
+        "Object_56",
+        "Object_55"
+      ],
+      "source": "Object_56 Object_55",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.0845794677734375,
+        0.04964017868041992,
+        0.1900000125169754
+      ],
+      "originalDimensions": [
+        0.0845794677734375,
+        0.04964017868041992,
+        0.19000001205131412
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_040",
+      "sources": [
+        "Object_59",
+        "Object_58"
+      ],
+      "source": "Object_59 Object_58",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.1812744140625,
+        0.1842334270477295,
+        0.29500001668930054
+      ],
+      "originalDimensions": [
+        0.1812744140625,
+        0.1842334270477295,
+        0.2950000138953328
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_041",
+      "sources": [
+        "Object_62",
+        "Object_61"
+      ],
+      "source": "Object_62 Object_61",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08966827392578125,
+        0.09108781814575195,
+        0.2549999952316284
+      ],
+      "originalDimensions": [
+        0.08966827392578125,
+        0.09108781814575195,
+        0.2550000019837171
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_042",
+      "sources": [
+        "Object_65",
+        "Object_64"
+      ],
+      "source": "Object_65 Object_64",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.07068252563476562,
+        0.07192659378051758,
+        0.25999999046325684
+      ],
+      "originalDimensions": [
+        0.07068252563476562,
+        0.07192659378051758,
+        0.25999998819315806
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_043",
+      "sources": [
+        "Object_68",
+        "Object_67"
+      ],
+      "source": "Object_68 Object_67",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.09785407781600952,
+        0.09819713979959488,
+        0.1599999964237213
+      ],
+      "originalDimensions": [
+        0.08868026733398438,
+        0.08899116516113281,
+        0.14500001317355782
+      ],
+      "scaleCorrection": 1.1034481756114598
+    },
+    {
+      "name": "CompleteTrash_044",
+      "sources": [
+        "Object_71",
+        "Object_70"
+      ],
+      "source": "Object_71 Object_70",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08917236328125,
+        0.08919000625610352,
+        0.23499999940395355
+      ],
+      "originalDimensions": [
+        0.08917236328125,
+        0.08919000625610352,
+        0.23499999765772372
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_045",
+      "sources": [
+        "Object_74",
+        "Object_73"
+      ],
+      "source": "Object_74 Object_73",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08675384521484375,
+        0.0883173942565918,
+        0.2930000126361847
+      ],
+      "originalDimensions": [
+        0.08675384521484375,
+        0.0883173942565918,
+        0.2930000053602271
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_046",
+      "sources": [
+        "Object_77",
+        "Object_76"
+      ],
+      "source": "Object_77 Object_76",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10762786865234375,
+        0.03828859329223633,
+        0.18500001728534698
+      ],
+      "originalDimensions": [
+        0.10762786865234375,
+        0.03828859329223633,
+        0.18500001743086614
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_047",
+      "sources": [
+        "Object_8",
+        "Object_7"
+      ],
+      "source": "Object_8 Object_7",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08966445922851562,
+        0.09102582931518555,
+        0.2549999952316284
+      ],
+      "originalDimensions": [
+        0.08966445922851562,
+        0.09102582931518555,
+        0.25499999104067683
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_048",
+      "sources": [
+        "Object_8.001",
+        "Object_6",
+        "Object_4.002"
+      ],
+      "source": "Object_8.001 Object_6 Object_4.002",
+      "kind": "Scrap",
+      "category": "Other",
+      "dimensions": [
+        0.46000003814697266,
+        0.3898911476135254,
+        0.05939304828643799
+      ],
+      "originalDimensions": [
+        0.46000003814697266,
+        0.3898911476135254,
+        0.05939304828643799
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_049",
+      "sources": [
+        "Object_80",
+        "Object_79"
+      ],
+      "source": "Object_80 Object_79",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.10100097954273224,
+        0.1037803664803505,
+        0.1600000038743019
+      ],
+      "originalDimensions": [
+        0.0631256103515625,
+        0.06486272811889648,
+        0.09999999927094905
+      ],
+      "scaleCorrection": 1.6000000116648154
+    },
+    {
+      "name": "CompleteTrash_050",
+      "sources": [
+        "Object_83",
+        "Object_82"
+      ],
+      "source": "Object_83 Object_82",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.0845794677734375,
+        0.05020332336425781,
+        0.1900000125169754
+      ],
+      "originalDimensions": [
+        0.0845794677734375,
+        0.05020332336425781,
+        0.19000001205131412
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_051",
+      "sources": [
+        "Object_86",
+        "Object_85"
+      ],
+      "source": "Object_86 Object_85",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.1812744140625,
+        0.18423306941986084,
+        0.29500001668930054
+      ],
+      "originalDimensions": [
+        0.1812744140625,
+        0.18423306941986084,
+        0.2950000138953328
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_052",
+      "sources": [
+        "Object_89",
+        "Object_88"
+      ],
+      "source": "Object_89 Object_88",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08966445922851562,
+        0.09108710289001465,
+        0.2549999952316284
+      ],
+      "originalDimensions": [
+        0.08966445922851562,
+        0.09108710289001465,
+        0.25499999104067683
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_053",
+      "sources": [
+        "Object_92",
+        "Object_91"
+      ],
+      "source": "Object_92 Object_91",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.07068252563476562,
+        0.07192683219909668,
+        0.25999999046325684
+      ],
+      "originalDimensions": [
+        0.07068252563476562,
+        0.07192683219909668,
+        0.25999998819315806
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_054",
+      "sources": [
+        "Object_95",
+        "Object_94"
+      ],
+      "source": "Object_95 Object_94",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.09785407781600952,
+        0.09819740056991577,
+        0.1599999964237213
+      ],
+      "originalDimensions": [
+        0.08868026733398438,
+        0.08899140357971191,
+        0.14500001317355782
+      ],
+      "scaleCorrection": 1.1034481756114598
+    },
+    {
+      "name": "CompleteTrash_055",
+      "sources": [
+        "Object_98",
+        "Object_97"
+      ],
+      "source": "Object_98 Object_97",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.08917236328125,
+        0.08918976783752441,
+        0.23499999940395355
+      ],
+      "originalDimensions": [
+        0.08917236328125,
+        0.08918976783752441,
+        0.23499999765772372
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_056",
+      "sources": [
+        "Plane_baton)1)mat_0"
+      ],
+      "source": "Plane_baton)1)mat_0",
+      "kind": "TrashBread",
+      "category": "Other",
+      "dimensions": [
+        0.24000000953674316,
+        0.15560920536518097,
+        0.12748784571886063
+      ],
+      "originalDimensions": [
+        0.24000000953674316,
+        0.15560920536518097,
+        0.1274878453987185
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_057",
+      "sources": [
+        "Radio_Radio_texture_0"
+      ],
+      "source": "Radio_Radio_texture_0",
+      "kind": "LargeScrap",
+      "category": "Other",
+      "dimensions": [
+        0.20668411254882812,
+        0.3400000035762787,
+        0.24361823499202728
+      ],
+      "originalDimensions": [
+        0.20668411254882812,
+        0.3400000035762787,
+        0.24361823574872687
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_058",
+      "sources": [
+        "SM_PL_Bags_BinBag50L_dirty"
+      ],
+      "source": "SM_PL_Bags_BinBag50L_dirty",
+      "kind": "Junk",
+      "category": "Bag",
+      "dimensions": [
+        0.36249351501464844,
+        0.3645782470703125,
+        0.3922859877347946
+      ],
+      "originalDimensions": [
+        0.36249351501464844,
+        0.3645782470703125,
+        0.3922859919257462
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_059",
+      "sources": [
+        "SM_PL_Bags_CarrierBagEmpty_dirty"
+      ],
+      "source": "SM_PL_Bags_CarrierBagEmpty_dirty",
+      "kind": "Junk",
+      "category": "Bag",
+      "dimensions": [
+        0.14631271362304688,
+        0.12935638427734375,
+        0.08503582328557968
+      ],
+      "originalDimensions": [
+        0.14631271362304688,
+        0.12935638427734375,
+        0.08503582328557968
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_060",
+      "sources": [
+        "SM_PL_Bottles_Water500_clean"
+      ],
+      "source": "SM_PL_Bottles_Water500_clean",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06616592407226562,
+        0.06618189811706543,
+        0.22401638329029083
+      ],
+      "originalDimensions": [
+        0.06616592407226562,
+        0.06618189811706543,
+        0.22401638433802873
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_061",
+      "sources": [
+        "SM_PL_Bottles_Water500_crushed"
+      ],
+      "source": "SM_PL_Bottles_Water500_crushed",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06532633677124977,
+        0.1627030372619629,
+        0.205718994140625
+      ],
+      "originalDimensions": [
+        0.205718994140625,
+        0.1627030372619629,
+        0.06532633304595947
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_062",
+      "sources": [
+        "SM_PL_Bottles_Water500_dirty"
+      ],
+      "source": "SM_PL_Bottles_Water500_dirty",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06633949279785156,
+        0.06624174118041992,
+        0.20687413215637207
+      ],
+      "originalDimensions": [
+        0.06633949279785156,
+        0.06624174118041992,
+        0.20687413320410997
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_063",
+      "sources": [
+        "SM_PL_Cans_Energy500_crushed"
+      ],
+      "source": "SM_PL_Cans_Energy500_crushed",
+      "kind": "Scrap",
+      "category": "Other",
+      "dimensions": [
+        0.11725425720214844,
+        0.14522242546081543,
+        0.06593019515275955
+      ],
+      "originalDimensions": [
+        0.11725425720214844,
+        0.14522242546081543,
+        0.06593019515275955
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_064",
+      "sources": [
+        "SM_PL_Cans_Soda330_clean"
+      ],
+      "source": "SM_PL_Cans_Soda330_clean",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.06600189208984375,
+        0.06599998474121094,
+        0.11579999327659607
+      ],
+      "originalDimensions": [
+        0.06600189208984375,
+        0.06599998474121094,
+        0.11579999327659607
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_065",
+      "sources": [
+        "SM_PL_Cans_Soda330_crushed"
+      ],
+      "source": "SM_PL_Cans_Soda330_crushed",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.12627792358398438,
+        0.0902714729309082,
+        0.04422000050544739
+      ],
+      "originalDimensions": [
+        0.12627792358398438,
+        0.0902714729309082,
+        0.04422000050544739
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_066",
+      "sources": [
+        "SM_PL_Cans_Soda330_dirty"
+      ],
+      "source": "SM_PL_Cans_Soda330_dirty",
+      "kind": "Can",
+      "category": "Other",
+      "dimensions": [
+        0.12149810791015625,
+        0.07029390335083008,
+        0.06583189964294434
+      ],
+      "originalDimensions": [
+        0.12149810791015625,
+        0.07029390335083008,
+        0.06583189964294434
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_067",
+      "sources": [
+        "SM_PL_Cardboard_FlatBundle_dirty"
+      ],
+      "source": "SM_PL_Cardboard_FlatBundle_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        1.0437736511230469,
+        0.8538881540298462,
+        0.08040806278586388
+      ],
+      "originalDimensions": [
+        1.0437736511230469,
+        0.8538881540298462,
+        0.08040806371718645
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_068",
+      "sources": [
+        "SM_PL_Cardboard_FlatMedium_clean"
+      ],
+      "source": "SM_PL_Cardboard_FlatMedium_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.708953857421875,
+        0.6019691228866577,
+        0.026913054287433624
+      ],
+      "originalDimensions": [
+        0.708953857421875,
+        0.6019690930843353,
+        0.026913054403848946
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_069",
+      "sources": [
+        "SM_PL_Cardboard_Mailer_clean"
+      ],
+      "source": "SM_PL_Cardboard_Mailer_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.25,
+        0.17580001056194305,
+        0.08040952682495117
+      ],
+      "originalDimensions": [
+        0.25,
+        0.17580001056194305,
+        0.08040952682495117
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_070",
+      "sources": [
+        "SM_PL_Cardboard_OpenMedium_clean"
+      ],
+      "source": "SM_PL_Cardboard_OpenMedium_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.4792137145996094,
+        0.48075175285339355,
+        0.44291405379772186
+      ],
+      "originalDimensions": [
+        0.4792137145996094,
+        0.48075175285339355,
+        0.4429140476277098
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_071",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_clean"
+      ],
+      "source": "SM_PL_Cardboard_ShipCube_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.35085296630859375,
+        0.3499999940395355,
+        0.35442498326301575
+      ],
+      "originalDimensions": [
+        0.35085296630859375,
+        0.3499999940395355,
+        0.35442498326301575
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_072",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_crushed"
+      ],
+      "source": "SM_PL_Cardboard_ShipCube_crushed",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.471649169921875,
+        0.4670425355434418,
+        0.21128474920988083
+      ],
+      "originalDimensions": [
+        0.471649169921875,
+        0.4670425355434418,
+        0.21128475130535662
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_073",
+      "sources": [
+        "SM_PL_Cardboard_ShipCube_dirty"
+      ],
+      "source": "SM_PL_Cardboard_ShipCube_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.35138702392578125,
+        0.3507850766181946,
+        0.35439252853393555
+      ],
+      "originalDimensions": [
+        0.35138702392578125,
+        0.3507850766181946,
+        0.3543925247504376
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_074",
+      "sources": [
+        "SM_PL_Cardboard_ShipLarge_clean"
+      ],
+      "source": "SM_PL_Cardboard_ShipLarge_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.6008529663085938,
+        0.40000003576278687,
+        0.4074249863624573
+      ],
+      "originalDimensions": [
+        0.6008529663085938,
+        0.40000003576278687,
+        0.4074249863624573
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_075",
+      "sources": [
+        "SM_PL_Cardboard_ShipLong_dirty"
+      ],
+      "source": "SM_PL_Cardboard_ShipLong_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.9010353088378906,
+        0.20072133839130402,
+        0.1557641327381134
+      ],
+      "originalDimensions": [
+        0.9010353088378906,
+        0.20072133839130402,
+        0.15576413157396019
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_076",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_clean"
+      ],
+      "source": "SM_PL_Cardboard_ShipMedium_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.400848388671875,
+        0.3003000020980835,
+        0.3044250011444092
+      ],
+      "originalDimensions": [
+        0.400848388671875,
+        0.3003000020980835,
+        0.3044250011444092
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_077",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_crushed"
+      ],
+      "source": "SM_PL_Cardboard_ShipMedium_crushed",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.4650077819824219,
+        0.3872726559638977,
+        0.18763933330774307
+      ],
+      "originalDimensions": [
+        0.4650077819824219,
+        0.3872726559638977,
+        0.187639330746606
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_078",
+      "sources": [
+        "SM_PL_Cardboard_ShipMedium_dirty"
+      ],
+      "source": "SM_PL_Cardboard_ShipMedium_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.4014892578125,
+        0.30100005865097046,
+        0.3049415349960327
+      ],
+      "originalDimensions": [
+        0.4014892578125,
+        0.30100005865097046,
+        0.30494154189364053
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_079",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_clean"
+      ],
+      "source": "SM_PL_Cardboard_ShipSmall_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.30084991455078125,
+        0.20030000805854797,
+        0.15462500602006912
+      ],
+      "originalDimensions": [
+        0.30084991455078125,
+        0.20030000805854797,
+        0.15462500602006912
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_080",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_crushed"
+      ],
+      "source": "SM_PL_Cardboard_ShipSmall_crushed",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.351959228515625,
+        0.24831116199493408,
+        0.09039570018649101
+      ],
+      "originalDimensions": [
+        0.351959228515625,
+        0.24831115454435349,
+        0.09039569832384586
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_081",
+      "sources": [
+        "SM_PL_Cardboard_ShipSmall_dirty"
+      ],
+      "source": "SM_PL_Cardboard_ShipSmall_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.3009986877441406,
+        0.20119811594486237,
+        0.15459337830543518
+      ],
+      "originalDimensions": [
+        0.3009986877441406,
+        0.20119811594486237,
+        0.15459337702486664
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_082",
+      "sources": [
+        "SM_PL_Cardboard_ShoeBox_clean"
+      ],
+      "source": "SM_PL_Cardboard_ShoeBox_clean",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.3341999053955078,
+        0.20419999957084656,
+        0.12160000205039978
+      ],
+      "originalDimensions": [
+        0.3341999053955078,
+        0.20419999957084656,
+        0.12160000205039978
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_083",
+      "sources": [
+        "SM_PL_Cardboard_TornMedium_dirty"
+      ],
+      "source": "SM_PL_Cardboard_TornMedium_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.4012584686279297,
+        0.3672218322753906,
+        0.30473296344280243
+      ],
+      "originalDimensions": [
+        0.4012584686279297,
+        0.3672218471765518,
+        0.304732967983
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_084",
+      "sources": [
+        "SM_PL_Cardboard_WetMedium_dirty"
+      ],
+      "source": "SM_PL_Cardboard_WetMedium_dirty",
+      "kind": "Junk",
+      "category": "Box",
+      "dimensions": [
+        0.45304298400878906,
+        0.3376534581184387,
+        0.2892654836177826
+      ],
+      "originalDimensions": [
+        0.45304298400878906,
+        0.3376534581184387,
+        0.2892654768656939
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_085",
+      "sources": [
+        "SM_PL_Debris_CigaretteButtsLot_dirty"
+      ],
+      "source": "SM_PL_Debris_CigaretteButtsLot_dirty",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.23732566833496094,
+        0.16829681396484375,
+        0.013073218055069447
+      ],
+      "originalDimensions": [
+        0.23732566833496094,
+        0.16829681396484375,
+        0.013073218055069447
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_086",
+      "sources": [
+        "SM_PL_Debris_CrownCapsLot_dirty"
+      ],
+      "source": "SM_PL_Debris_CrownCapsLot_dirty",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.21238327026367188,
+        0.15166854858398438,
+        0.013775262050330639
+      ],
+      "originalDimensions": [
+        0.21238327026367188,
+        0.15166854858398438,
+        0.013775262238596042
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_087",
+      "sources": [
+        "SM_PL_Paper_BallMedium_crushed"
+      ],
+      "source": "SM_PL_Paper_BallMedium_crushed",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.07145500183105469,
+        0.06311511993408203,
+        0.06617242842912674
+      ],
+      "originalDimensions": [
+        0.07145500183105469,
+        0.06311511993408203,
+        0.06617242842912674
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_088",
+      "sources": [
+        "SM_PL_Paper_NewspaperFolded_dirty"
+      ],
+      "source": "SM_PL_Paper_NewspaperFolded_dirty",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.28134918212890625,
+        0.21583318710327148,
+        0.039478849619627
+      ],
+      "originalDimensions": [
+        0.28134918212890625,
+        0.21583318710327148,
+        0.039478849619627
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_089",
+      "sources": [
+        "SM_PL_Takeout_BurgerBox_crushed"
+      ],
+      "source": "SM_PL_Takeout_BurgerBox_crushed",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.1425495147705078,
+        0.14172983169555664,
+        0.08827158063650131
+      ],
+      "originalDimensions": [
+        0.1425495147705078,
+        0.14172983169555664,
+        0.0882715811021626
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_090",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_clean"
+      ],
+      "source": "SM_PL_Takeout_CoffeeCup_clean",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.09439849853515625,
+        0.09439992904663086,
+        0.1197117231786251
+      ],
+      "originalDimensions": [
+        0.09439849853515625,
+        0.09439992904663086,
+        0.11971172428457066
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_091",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_crushed"
+      ],
+      "source": "SM_PL_Takeout_CoffeeCup_crushed",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.13288116455078125,
+        0.13514554500579834,
+        0.03441809490323067
+      ],
+      "originalDimensions": [
+        0.13288116455078125,
+        0.13514554500579834,
+        0.03441809490323067
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_092",
+      "sources": [
+        "SM_PL_Takeout_CoffeeCup_dirty"
+      ],
+      "source": "SM_PL_Takeout_CoffeeCup_dirty",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.1158905029296875,
+        0.13601183891296387,
+        0.09380008280277252
+      ],
+      "originalDimensions": [
+        0.1158905029296875,
+        0.13601183891296387,
+        0.09380008280277252
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_093",
+      "sources": [
+        "SM_PL_Takeout_FriesCarton_crushed"
+      ],
+      "source": "SM_PL_Takeout_FriesCarton_crushed",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.13563156127929688,
+        0.15440452098846436,
+        0.017489183694124222
+      ],
+      "originalDimensions": [
+        0.13563156127929688,
+        0.15440452098846436,
+        0.017489182762801647
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_094",
+      "sources": [
+        "SM_PL_Takeout_PizzaBox_crushed"
+      ],
+      "source": "SM_PL_Takeout_PizzaBox_crushed",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.33991241455078125,
+        0.33954620361328125,
+        0.30171898007392883
+      ],
+      "originalDimensions": [
+        0.33991241455078125,
+        0.33954620361328125,
+        0.30171898514836926
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_095",
+      "sources": [
+        "SM_PL_Takeout_SodaCup_dirty"
+      ],
+      "source": "SM_PL_Takeout_SodaCup_dirty",
+      "kind": "Junk",
+      "category": "Other",
+      "dimensions": [
+        0.14127540588378906,
+        0.22952008247375488,
+        0.09468890354037285
+      ],
+      "originalDimensions": [
+        0.14127540588378906,
+        0.22952008247375488,
+        0.0946889016777277
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_096",
+      "sources": [
+        "defaultMaterial"
+      ],
+      "source": "defaultMaterial",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ],
+      "originalDimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_097",
+      "sources": [
+        "defaultMaterial.001"
+      ],
+      "source": "defaultMaterial.001",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207093223929405,
+        0.1849975660443306
+      ],
+      "originalDimensions": [
+        0.06207084655761719,
+        0.18499755859375,
+        0.06207093223929405
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_098",
+      "sources": [
+        "defaultMaterial.002"
+      ],
+      "source": "defaultMaterial.002",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ],
+      "originalDimensions": [
+        0.06207084655761719,
+        0.06207096576690674,
+        0.18499755859375
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_099",
+      "sources": [
+        "defaultMaterial.003"
+      ],
+      "source": "defaultMaterial.003",
+      "kind": "Battery",
+      "category": "Other",
+      "dimensions": [
+        0.013877378776669502,
+        0.013881053775548935,
+        0.05000000447034836
+      ],
+      "originalDimensions": [
+        0.014016151428222656,
+        0.05049999617040157,
+        0.014019862748682499
+      ],
+      "scaleCorrection": 0.9900990849838001
+    },
+    {
+      "name": "CompleteTrash_100",
+      "sources": [
+        "defaultMaterial.004"
+      ],
+      "source": "defaultMaterial.004",
+      "kind": "Bottle",
+      "category": "Other",
+      "dimensions": [
+        0.06207084655761719,
+        0.06207084655761719,
+        0.1849999949336052
+      ],
+      "originalDimensions": [
+        0.06207084655761719,
+        0.06207084655761719,
+        0.1849999949336052
+      ],
+      "scaleCorrection": 1.0
+    },
+    {
+      "name": "CompleteTrash_101",
+      "sources": [
+        "pCube9"
+      ],
+      "source": "pCube9",
+      "kind": "PhoneBox",
+      "category": "Other",
+      "dimensions": [
+        0.167999267578125,
+        0.09979259967803955,
+        0.04870939254760742
+      ],
+      "originalDimensions": [
+        0.167999267578125,
+        0.09979259967803955,
+        0.04870939254760742
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_102",
+      "sources": [
+        "polySurface27",
+        "pCube11"
+      ],
+      "source": "polySurface27 pCube11",
+      "kind": "Phone",
+      "category": "Other",
+      "dimensions": [
+        0.08214955031871796,
+        0.1510000079870224,
+        0.010462701320648193
+      ],
+      "originalDimensions": [
+        0.08209514617919922,
+        0.1509000062942505,
+        0.010455772280693054
+      ],
+      "scaleCorrection": 1.0006626487844839
+    },
+    {
+      "name": "CompleteTrash_103",
+      "sources": [
+        "polySurface28",
+        "pCube12"
+      ],
+      "source": "polySurface28 pCube12",
+      "kind": "Phone",
+      "category": "Other",
+      "dimensions": [
+        0.08214955031871796,
+        0.1510000079870224,
+        0.010462686419487
+      ],
+      "originalDimensions": [
+        0.08209514617919922,
+        0.1509000062942505,
+        0.01045575737953186
+      ],
+      "scaleCorrection": 1.0006626487844839
+    },
+    {
+      "name": "CompleteTrash_104",
+      "sources": [
+        "trashbag"
+      ],
+      "source": "trashbag",
+      "kind": "Junk",
+      "category": "Bag",
+      "dimensions": [
+        0.6252965927124023,
+        0.547661542892456,
+        0.6800000071525574
+      ],
+      "originalDimensions": [
+        0.6252965927124023,
+        0.547661542892456,
+        0.6799999997019768
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_105",
+      "sources": [
+        "trashbag.001"
+      ],
+      "source": "trashbag.001",
+      "kind": "Junk",
+      "category": "Bag",
+      "dimensions": [
+        0.4965590089559555,
+        0.43490755558013916,
+        0.5400000512599945
+      ],
+      "originalDimensions": [
+        0.4965590089559555,
+        0.43490755558013916,
+        0.5400000512599945
+      ],
+      "scaleCorrection": 1
+    },
+    {
+      "name": "CompleteTrash_106",
+      "sources": [
+        "wallet_closed",
+        "money_from_wallet"
+      ],
+      "source": "wallet_closed money_from_wallet",
+      "kind": "Wallet",
+      "category": "Other",
+      "dimensions": [
+        0.028999991714954376,
+        0.125,
+        0.0949999988079071
+      ],
+      "originalDimensions": [
+        0.028999991714954376,
+        0.125,
+        0.0949999988079071
+      ],
+      "scaleCorrection": 1.0
+    }
+  ],
+  "sourceMeshCount": 198,
+  "coveredMeshCount": 198
+}

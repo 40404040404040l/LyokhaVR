@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "frames": 1938,
+  "headsetTested": false,
+  "mainMenuWorldFixed": true,
+  "wristFollowsHand": true,
+  "watchHpUpdated": true,
+  "inventoryWorldFixed": true,
+  "rayTriggerUse": true,
+  "flashlightControllerOnly": true,
+  "counterWorldFixed": true,
+  "rayTriggerSale": true,
+  "warningOnWrist": true,
+  "detentionWorldFixed": true,
+  "oneEventSystem": true
+}

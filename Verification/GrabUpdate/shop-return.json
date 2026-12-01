@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "unpaidReturns": true,
+  "correctProductNames": true,
+  "paidCanDropAndRegrab": true,
+  "chargedOnce": true,
+  "shopDoorAngle": -56.49414
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scene": "CourtyardDesktop",
+  "spawn": "(-5.600, 0.015, 2.250)",
+  "medicalKits": 3,
+  "bodyHeight": 1.8,
+  "frames": 168
+}
