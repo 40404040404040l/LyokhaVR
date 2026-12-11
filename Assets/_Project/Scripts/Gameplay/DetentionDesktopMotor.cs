@@ -19,7 +19,7 @@ namespace LyokhaVR
             if (!Room || !View || k == null || mouse == null || GameSceneFlow.IsTransitioning) return;
             if (k.escapeKey.wasPressedThisFrame && !Room.IsMainMenu) Room.SetMenu(!Room.MenuOpen);
             if (k.rKey.wasPressedThisFrame && !Room.IsMainMenu) { Room.Restart(); return; }
-            if (!Room.CanWalk) return;
+            if (!Room.CanLook) return;
             if (!ControlCaptured)
             {
                 if (k.enterKey.wasPressedThisFrame || mouse.leftButton.wasPressedThisFrame)
@@ -29,6 +29,7 @@ namespace LyokhaVR
             var look = mouse.delta.ReadValue() * Sensitivity;
             transform.Rotate(0, look.x, 0); pitch = Mathf.Clamp(pitch - look.y, -80, 80);
             View.transform.localRotation = Quaternion.Euler(pitch, 0, 0);
+            if (!Room.CanWalk) return;
             var input = Vector2.ClampMagnitude(new Vector2((k.dKey.isPressed ? 1 : 0) - (k.aKey.isPressed ? 1 : 0), (k.wKey.isPressed ? 1 : 0) - (k.sKey.isPressed ? 1 : 0)), 1);
             var movement = (transform.right * input.x + transform.forward * input.y) * Speed;
             if (body.isGrounded && fallSpeed < 0) fallSpeed = -2;

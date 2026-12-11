@@ -47,12 +47,17 @@ namespace LyokhaVR
             if (search.Cycle == null || search.Session.Demo.VRMode) return;
             var session = search.Session; bool active = search.Cycle.Phase == PoliceSearchPhase.Hiding;
             bool hidden = search.OccupiedZone >= 0;
+            bool compact = !active && session.Suitcase && session.Suitcase.IsOpen;
+            panelRect.anchorMin = new Vector2(compact ? .27f : .1f, compact ? .917f : .75f);
+            panelRect.anchorMax = new Vector2(compact ? .73f : .9f, .96f);
+            Message.fontSizeMax = compact ? 20 : 27;
             Panel.SetActive(!session.Rules.State.IsFinished&&!session.MenuOpen);
             panelRect.GetComponent<UnityEngine.UI.Image>().color = active ? new Color(.22f, .045f, .02f, .95f) : new Color(.02f, .13f, .13f, .9f);
             Message.text = active
                 ? "СЛЫШНА СИРЕНА  •  " + Mathf.CeilToInt((float)search.Cycle.Remaining) + " с\n" +
                     (hidden ? "Укрытие: " + search.Zones[search.OccupiedZone].DisplayName + ". Оставайся до конца отсчёта." : "Определи службу по звуку. Реши, нужно ли прятаться.")
                 : Time.time < search.OutcomeUntil ? search.LastOutcome
+                : compact ? FormatTime(session.Rules.State.MinuteOfDay) + "   •   HP " + session.Rules.State.Health + "/" + session.Demo.Config.MaxHealth
                 : FormatTime(session.Rules.State.MinuteOfDay) + "   •   HP " + session.Rules.State.Health + "/" + session.Demo.Config.MaxHealth +
                     "   •   " + (hidden ? "Укрытие: " + search.Zones[search.OccupiedZone].DisplayName : "Еда и батарейки — в магазине. Слушай сирены.");
         }

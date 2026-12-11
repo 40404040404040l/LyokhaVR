@@ -96,7 +96,6 @@ public static class ApplyPadikUpdate
    var action=p.AddComponent<WorldAction>();action.Id="shop-battery-"+i;action.Label="Батарейка · 20 руб.";
    var product=p.AddComponent<ShopShelfProduct>();product.Session=session;product.Battery=true;
   }
-  Label("ShopInstructions",store.transform,new Vector3(9.5f,1.95f,24.8f),Quaternion.Euler(0,-90,0),font,"ЕДА — 30 руб.\nGRIP / ЛКМ: купить и съесть\nБатарейка — 20 руб.",new Vector2(1.3f,.45f),.75f);
   var sale=scene.GetRootGameObjects().First(g=>g.name=="TradePoint");sale.transform.position=ClearPosition(new Vector3(.6f,.05f,4.8f));session.SalePoint=sale.transform;
   var zones=session.GetComponent<TimedPoliceSearch>().Zones;
   foreach(var z in zones)

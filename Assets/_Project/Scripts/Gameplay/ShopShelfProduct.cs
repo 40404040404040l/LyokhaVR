@@ -8,6 +8,8 @@ namespace LyokhaVR
     {
         public CourtyardSession Session;
         public bool Battery;
+        public bool Drink;
+        public bool Intoxicating;
         public string ProductName;
         public int Price = 40, Healing = 3;
         public Material InformationBackground;
@@ -55,7 +57,7 @@ namespace LyokhaVR
             if (Sold) return Session.Demo.TryStore(item);
             if (!Held || !Session || Session.MenuOpen || Session.Rules.State.IsFinished) return false;
             if (!Session.CanShop) { Session.Demo.SetMessage("Купить товар можно только внутри магазина."); return false; }
-            var result = Session.Rules.BuyInventoryProduct(Battery ? ItemKind.Battery : ItemKind.Food, ProductName, Price, Healing);
+            var result = Session.Rules.BuyInventoryProduct(Battery ? ItemKind.Battery : ItemKind.Food, ProductName, Price, Healing, drink: Drink, intoxicating: Intoxicating);
             Session.Demo.SetMessage(result.Message);
             if (!result.Success) return false;
             Sold = true; item.Kind = Battery ? ItemKind.Battery : ItemKind.Food;

@@ -23,7 +23,7 @@ namespace LyokhaVR
         TMP_FontAsset font;
         TMP_Text title, stats, detail, result, endingMessage, endingTitle;
         readonly UnityEngine.UI.Button[] slots = new UnityEngine.UI.Button[6];
-        UnityEngine.UI.Button sell, use, drop, ticket;
+        UnityEngine.UI.Button sell, use, drop;
         UnityEngine.UI.Button pocketsTab, tradeTab;
         GameObject endingPanel;
         TactilePanel skin;
@@ -70,7 +70,6 @@ namespace LyokhaVR
             sell = Button("SellSelected", panel, "Продать", () => { session.Sell(SelectedId); Refresh(); }, new Vector2(.65f, .295f), new Vector2(.96f, .405f));
             use = Button("UseSelected", panel, "Использовать", () => { session.Use(SelectedId); Refresh(); }, new Vector2(.65f, .295f), new Vector2(.96f, .405f));
             drop = Button("DropSelected", panel, "Достать", () => { session.Drop(SelectedId); Refresh(); }, new Vector2(.65f, .165f), new Vector2(.96f, .275f));
-            ticket = Button("BuyTicket", panel, "Купить билет · " + session.Demo.Config.CashGoal + " руб.", session.BuyTicket, new Vector2(.04f, .035f), new Vector2(.61f, .105f));
             result = Label("Feedback", panel, "", 17, new Vector2(.04f, .11f), new Vector2(.61f, .15f));
             result.enableAutoSizing = true; result.fontSizeMin = 14; result.fontSizeMax = 17;
             Button("CloseInventory", panel, "Закрыть", () => session.SetMenu(false), new Vector2(.65f, .035f), new Vector2(.96f, .145f));
@@ -133,12 +132,11 @@ namespace LyokhaVR
             Panel.SetActive(!state.IsFinished); endingPanel.SetActive(state.IsFinished);
             if (state.IsFinished)
             {
-                bool won = state.Ending == Ending.Ticket;
-                endingTitle.text = won ? "БИЛЕТ ДОМОЙ КУПЛЕН" : "ИГРА ОКОНЧЕНА";
+                endingTitle.text = "ИГРА ОКОНЧЕНА";
                 endingMessage.text = session.PoliceMessage;
                 var endingSkin = endingPanel.GetComponent<TactilePanel>();
-                if (endingSkin && endingSkin.Style != (won ? TactilePanelStyle.MainMenu : TactilePanelStyle.Detention))
-                    endingSkin.SetStyle(won ? TactilePanelStyle.MainMenu : TactilePanelStyle.Detention);
+                if (endingSkin && endingSkin.Style != TactilePanelStyle.Detention)
+                    endingSkin.SetStyle(TactilePanelStyle.Detention);
                 return;
             }
             title.text = IsTrading ? "ПРИЁМ НАХОДОК" : "КАРМАНЫ";
@@ -147,8 +145,6 @@ namespace LyokhaVR
             pocketsTab.gameObject.SetActive(session.CanTrade || IsTrading); tradeTab.gameObject.SetActive(session.CanTrade || IsTrading);
             tradeTab.interactable = session.CanTrade;
             stats.text = $"Место {state.UsedSlots}/{state.Capacity}    •    Билет: {state.Cash}/{session.Demo.Config.CashGoal} руб.    •    HP {state.Health}/{session.Demo.Config.MaxHealth}\nЗаряд фонарика: {Mathf.CeilToInt(state.BatterySeconds)} с";
-            ticket.gameObject.SetActive(!IsTrading);
-            ticket.interactable = state.Cash >= session.Demo.Config.CashGoal;
             for (int i = 0; i < slots.Length; i++)
             {
                 var item = i < state.Inventory.Count ? state.Inventory[i] : null;
@@ -171,7 +167,7 @@ namespace LyokhaVR
             sell.gameObject.SetActive(IsTrading); use.gameObject.SetActive(!IsTrading); drop.gameObject.SetActive(!IsTrading);
             sell.GetComponentInChildren<TMP_Text>().text = tradable ? "Продать · " + selected.Price + " руб." : "Не продаётся";
             sell.interactable = tradable && session.CanTrade;
-            use.GetComponentInChildren<TMP_Text>().text = selected != null && (selected.IsTrashFood || selected.Kind == ItemKind.Food) ? "Съесть" : "Использовать";
+            use.GetComponentInChildren<TMP_Text>().text = selected != null && (selected.IsTrashFood || selected.Kind == ItemKind.Food) ? (selected.IsDrink ? "Выпить" : "Съесть") : "Использовать";
             use.interactable = selected != null && (selected.IsTrashFood || selected.Kind == ItemKind.Medkit || selected.Kind == ItemKind.Battery || selected.Kind == ItemKind.Food);
             drop.interactable = selected != null;
             result.text = IsTrading && !session.CanTrade ? "Вернись к стойке приёма." : session.Demo.Message;

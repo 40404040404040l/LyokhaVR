@@ -70,7 +70,20 @@ namespace LyokhaVR
             return !Valuable || (shop && shop.Sold) || (Demo && Demo.IsExposed(this));
         }
 
-        void OnGrab(SelectEnterEventArgs args) { GrabCount++; }
+        void OnGrab(SelectEnterEventArgs args)
+        {
+            GrabCount++;
+            if (Grab.interactorsSelecting.Count == 1) PlayRummage();
+        }
+
+        internal void PlayRummage()
+        {
+            var session = Demo ? Demo.Session : null;
+            if (!session || !session.Audio || session.Rules.State.IsFinished) return;
+            var bin = GetComponentInParent<RandomContainerLoot>();
+            var position = Body.worldCenterOfMass;
+            if (bin && bin.Contains(position)) session.Audio.PlayRummage(position);
+        }
         void OnRelease(SelectExitEventArgs args)
         {
             if (Grab.interactorsSelecting.Count == 0) measureRelease = true;

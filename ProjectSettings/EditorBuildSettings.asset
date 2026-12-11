@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/DetentionDesktop.unity
     guid: d22d4777057a8450b800d7f4b4b26778
   - enabled: 1
+    path: Assets/_Project/Scenes/BusVictoryDesktop.unity
+    guid: 99dd29c30e26a488d9c73fb7c29e765e
+  - enabled: 1
     path: Assets/_Project/Scenes/MainMenuVR.unity
     guid: d0f043d3a69cd49b28b2d542a7bbd111
   - enabled: 1
@@ -23,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/DetentionVR.unity
     guid: 311b3143638c6492a8e561197652318b
+  - enabled: 1
+    path: Assets/_Project/Scenes/BusVictoryVR.unity
+    guid: 4c66f247eb2e44de081841d91250df13
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3681c867e160e4a6fb316bbe8c40422f, type: 2}

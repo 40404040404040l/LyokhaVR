@@ -20,7 +20,7 @@ public static class BuildCourtyardPlayer
             PlayerSettings.productName="LyokhaVR Courtyard";
             PlayerSettings.SetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.Standalone,"com.university.lyokhavr.courtyard");
             PlayerSettings.fullScreenMode=FullScreenMode.Windowed;PlayerSettings.defaultScreenWidth=1280;PlayerSettings.defaultScreenHeight=800;
-            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/_Project/Scenes/MainMenuDesktop.unity","Assets/_Project/Scenes/CourtyardDesktop.unity","Assets/_Project/Scenes/DetentionDesktop.unity"},locationPathName="Build/LyokhaVR-Courtyard.app",target=BuildTarget.StandaloneOSX,options=BuildOptions.None});
+            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/_Project/Scenes/MainMenuDesktop.unity","Assets/_Project/Scenes/CourtyardDesktop.unity","Assets/_Project/Scenes/DetentionDesktop.unity","Assets/_Project/Scenes/BusVictoryDesktop.unity"},locationPathName="Build/LyokhaVR-Courtyard.app",target=BuildTarget.StandaloneOSX,options=BuildOptions.None});
             var result=new{result=report.summary.result.ToString(),path=Path.GetFullPath("Build/LyokhaVR-Courtyard.app"),bytes=report.summary.totalSize,seconds=report.summary.totalTime.TotalSeconds,errors=report.summary.totalErrors,warnings=report.summary.totalWarnings};
             Directory.CreateDirectory(ReportDirectory);
             File.WriteAllText(Path.Combine(ReportDirectory,"build.json"),Newtonsoft.Json.JsonConvert.SerializeObject(result,Newtonsoft.Json.Formatting.Indented));

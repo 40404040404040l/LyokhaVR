@@ -1,14 +1,16 @@
 # LyokhaVR — Лёха: двор
 
-Экономика билета 1500 ₽ и исправленные материалы всех 126 вариантов мусора: [Documentation/TICKET_ECONOMY_AND_SURFACES.md](Documentation/TICKET_ECONOMY_AND_SURFACES.md).
-
-Главное меню теперь в стартовой комнате. Для проверки кошелька: он гарантированно лежит на кровати справа от старта в каждой новой игре в редакторе; в сборке тестовый спаун отключён. [Подробности](Documentation/ENTRY_START_TESTING.md).
-
-Объёмный VR-интерфейс: [Documentation/TACTILE_VR_UI.md](Documentation/TACTILE_VR_UI.md) — нажатие рукой, подсветка кнопок, перенос панели за ручку, 3D-карманы и корпус часов. Луч с курком сохранён.
-
 Учебная игра для компьютера и Meta Quest 3. Unity **6000.6.7f1**, URP, OpenXR и XR Interaction Toolkit 3.7.
 
-Пространственный VR-интерфейс: [Documentation/SPATIAL_VR_UI.md](Documentation/SPATIAL_VR_UI.md). Карманы и продажа закреплены в мире, HP/время/заряд показаны на левой руке. Фонарик — A / F.
+В текущей тестовой версии билет стоит **100 ₽**. Его можно купить на синей стойке во дворе, после чего открывается финал в автобусе.
+
+## Самостоятельный запуск на Quest 3
+
+1. Скачайте `LyokhaVR-Quest3.apk` из раздела [Releases](https://github.com/40404040404040l/LyokhaVR/releases/latest).
+2. Включите режим разработчика на шлеме и подключите его по USB. В шлеме подтвердите отладку по USB.
+3. Установите APK через утилиту ADB командой `adb install -r LyokhaVR-Quest3.apk`. Игра появится в библиотеке шлема в разделе неизвестных источников.
+
+Для повторной сборки установите Android Build Support, SDK, NDK и OpenJDK для Unity 6000.6.7f1. Вызовите Unity в пакетном режиме с параметрами `-buildTarget Android -executeMethod BuildQuestPlayer.Build`. Сборка появится в `Build/LyokhaVR-Quest3.apk`.
 
 ## Запуск
 
@@ -38,8 +40,8 @@ Quest: левый стик — ходить; правый — поворот; gr
 
 ## Файлы и проверки
 
-- `Assets/_Project/Scenes/MainMenuDesktop.unity`, `CourtyardDesktop.unity`, `DetentionDesktop.unity` — полный компьютерный сценарий.
-- `Assets/_Project/Scenes/MainMenuVR.unity`, `CourtyardVR.unity`, `DetentionVR.unity` — VR-сценарий.
+- `Assets/_Project/Scenes/MainMenuDesktop.unity`, `CourtyardDesktop.unity`, `DetentionDesktop.unity`, `BusVictoryDesktop.unity` — полный компьютерный сценарий.
+- `Assets/_Project/Scenes/MainMenuVR.unity`, `CourtyardVR.unity`, `DetentionVR.unity`, `BusVictoryVR.unity` — VR-сценарий.
 - `Assets/_Project/Art/PADIK` и `Art/RealTrash` — готовые FBX и текстуры; Blender для запуска игры не требуется.
 - `Documentation/CURRENT_BUILD.md` — действующие правила.
 - `Verification/PADIK/desktop-play.json`, `vr-play.json` — проверки новой локации и взаимодействий; проверка VR выполнена симулятором.

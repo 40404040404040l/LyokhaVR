@@ -54,7 +54,7 @@ namespace LyokhaVR
             MenuPanel = Box("DetentionMenu", root, new Vector2(.13f, .16f), new Vector2(.87f, .84f), SpatialUI.Background).gameObject;
             Box("Accent", MenuPanel.transform, new Vector2(.035f, .965f), new Vector2(.965f, .975f), SpatialUI.Accent);
             Label("Title", MenuPanel.transform, room.IsMainMenu ? "ЛЁХА: ДВОР" : "GAME OVER", 38, new Vector2(.07f, .78f), new Vector2(.93f, .94f));
-            Label("Description", MenuPanel.transform, room.IsMainMenu ? "Тебя обокрали. Накопи 1 500 руб. на билет домой.\nПродавай находки, покупай еду. Опасна сирена полиции." : GameSceneFlow.ArrestReason, 23, new Vector2(.07f, .57f), new Vector2(.93f, .78f));
+            Label("Description", MenuPanel.transform, room.IsMainMenu ? "Тебя обокрали. Накопи на билет домой.\nПродавай находки. Билет продаётся на стойке во дворе. Опасна сирена полиции." : GameSceneFlow.ArrestReason, 23, new Vector2(.07f, .57f), new Vector2(.93f, .78f));
             Button("RestartGame", room.IsMainMenu ? "Новая игра" : "Начать заново", room.Restart, new Vector2(.07f, .41f), new Vector2(.93f, .54f));
             Button(room.IsMainMenu ? "QuitGame" : "MainMenu", room.IsMainMenu ? "Выход из игры" : "Главное меню", room.IsMainMenu ? room.Quit : room.GoToMainMenu, new Vector2(.07f, .24f), new Vector2(.93f, .37f));
             if (!room.IsMainMenu) Button("CloseRoomMenu", "Вернуться в автозак", () => room.SetMenu(false), new Vector2(.07f, .07f), new Vector2(.93f, .2f));

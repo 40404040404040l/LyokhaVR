@@ -21,7 +21,7 @@ namespace LyokhaVR
         TMP_Text label;
         RectTransform pressRoot;
         MeshRenderer key, indicator;
-        TactilePanel panel;
+        System.Action<PointerEventData> feedback;
         XRPokeFollowAffordance follow;
         MaterialPropertyBlock block;
         HashSet<int> hovered;
@@ -29,10 +29,10 @@ namespace LyokhaVR
         float flashUntil;
         Transform preview;
         string previewId;
-        public void Build(TactilePanel owner)
+        public void Build(TactilePanel owner, System.Action<PointerEventData> onClickFeedback = null)
         {
             block = new MaterialPropertyBlock(); hovered = new HashSet<int>();
-            panel = owner; button = GetComponent<UnityEngine.UI.Button>(); hitImage = GetComponent<UnityEngine.UI.Image>();
+            feedback = owner ? owner.Feedback : onClickFeedback; button = GetComponent<UnityEngine.UI.Button>(); hitImage = GetComponent<UnityEngine.UI.Image>();
             slot = name.StartsWith("ItemSlot"); label = GetComponentInChildren<TMP_Text>(true);
             button.transition = UnityEngine.UI.Selectable.Transition.None;
             var rect = (RectTransform)transform; var size = rect.rect.size;
@@ -67,7 +67,7 @@ namespace LyokhaVR
         {
             if(!button.interactable)return;
             flashUntil=Time.unscaledTime+.12f;
-            panel.Feedback(e);
+            feedback?.Invoke(e);
         }
         void LateUpdate()
         {
@@ -75,7 +75,7 @@ namespace LyokhaVR
             bool enabled=button.IsInteractable();bool selected=slot&&hitImage.color.r==SpatialUI.Selection.r;
             bool lit=enabled&&(Highlighted||selected||Time.unscaledTime<flashUntil);
             var c=hitImage.color;if(c.a!=0){c.a=0;hitImage.color=c;}
-            Color face=slot?new Color(.22f,.27f,.16f):name=="SellSelected"?new Color(.76f,.50f,.12f):
+            Color face=slot?new Color(.22f,.27f,.16f):name.StartsWith("Sell")?new Color(.76f,.50f,.12f):
                 name=="QuitGame"||name=="MainMenu"?new Color(.43f,.20f,.12f):new Color(.74f,.71f,.53f);
             if(!enabled)face=slot?new Color(.105f,.13f,.085f):new Color(.26f,.28f,.22f);
             else if(lit)face=Color.Lerp(face,new Color(.62f,.77f,.36f),.35f);

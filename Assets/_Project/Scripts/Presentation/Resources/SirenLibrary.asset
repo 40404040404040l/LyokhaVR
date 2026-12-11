@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SirenLibrary
   m_EditorClassIdentifier: Assembly-CSharp::LyokhaVR.SirenLibrary
   Clips:
-  - {fileID: 8300000, guid: 7e858adf91a454f4f95eb8526c3dee5a, type: 3}
-  - {fileID: 8300000, guid: bf161963139134e0590c2da31a45c120, type: 3}
-  - {fileID: 8300000, guid: 207f817ec8b024faabac78344c7a39b4, type: 3}
+  - {fileID: 8300000, guid: eba00be39e89a4d149da5bc366e08910, type: 3}
+  - {fileID: 8300000, guid: 66d0d4de2f1e949a09400b6ee519bfbf, type: 3}
+  - {fileID: 8300000, guid: d8cbb0ac05e3342e58d9872bbe7a4793, type: 3}
   - {fileID: 8300000, guid: b675846c96ed74eb48c5e6155d693696, type: 3}

@@ -41,8 +41,8 @@ public static class LaunchGameMode
         if (!CanLaunch()) throw new InvalidOperationException("Stop Play Mode before changing launch mode.");
         if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
         SetNativeXR(nativeXR);
-        // Keep both complete flows in Build Settings: menus, courtyard and detention.
-        EditorBuildSettings.scenes = new[] { "MainMenuDesktop", "CourtyardDesktop", "DetentionDesktop", "MainMenuVR", "CourtyardVR", "DetentionVR" }
+        // Keep both complete game flows available after launch.
+        EditorBuildSettings.scenes = new[] { "MainMenuDesktop", "CourtyardDesktop", "DetentionDesktop", "BusVictoryDesktop", "MainMenuVR", "CourtyardVR", "DetentionVR", "BusVictoryVR" }
             .Select(n => new EditorBuildSettingsScene(SceneFolder + n + ".unity", true)).ToArray();
         AssetDatabase.SaveAssets();
         EditorSceneManager.OpenScene(SceneFolder + scene + ".unity");

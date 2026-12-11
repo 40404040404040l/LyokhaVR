@@ -115,7 +115,7 @@ namespace LyokhaVR
                 crosshair.enabled = desktopMotor.ControlCaptured;
                 if (Session && Session.MenuOpen) crosshair.enabled = false;
                 desktopHint.text = desktopMotor.ControlCaptured
-                    ? "WASD — ходьба • Shift — бег • Мышь — обзор • ЛКМ — взять / отпустить • ПКМ — вращать\nE — в карман / купить • I — инвентарь • F — фонарь • Q — наклон • Дверь: держи ЛКМ или толкай\nИнвентарь: " + Rules.State.UsedSlots + "/" + Rules.State.Capacity + (Session ? "  Деньги: " + Rules.State.Cash + " руб.  Здоровье: " + Rules.State.Health + "/" + Config.MaxHealth : "") + "   |   " + Message
+                    ? "WASD — ходьба • Shift — бег • Мышь — обзор • ЛКМ — взять / отпустить • ПКМ — вращать\nE — в карман / купить • I / Tab — чемодан • F — фонарь • Q — наклон • Дверь: держи ЛКМ или толкай\nИнвентарь: " + Rules.State.UsedSlots + "/" + Rules.State.Capacity + (Session ? "  Деньги: " + Rules.State.Cash + " руб.  Здоровье: " + Rules.State.Health + "/" + Config.MaxHealth : "") + "   |   " + Message
                     : "<size=32>Щёлкни по игре или нажми Enter, чтобы начать</size>\nWASD — ходьба  •  мышь — обзор  •  ЛКМ — предметы\nEsc освобождает курсор. Для продолжения снова щёлкни по игре.";
             }
             if (StatusText) StatusText.text = "ФИЗИЧЕСКИЙ ПОИСК\n" +

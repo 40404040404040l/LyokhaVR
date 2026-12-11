@@ -18,7 +18,8 @@ namespace LyokhaVR
         HingeJoint joint;
         Transform hand;
         Vector3 contactLocal, handOffset, desktopTarget;
-        bool desktopHeld;
+        bool desktopHeld, pastLatch;
+        AudioSource latch;
 
         void Awake()
         {
@@ -33,6 +34,33 @@ namespace LyokhaVR
                     foreach (var mount in MountColliders) if (mount) Physics.IgnoreCollision(panel, mount);
             Grab.selectEntered.AddListener(OnGrip); Grab.selectExited.AddListener(OnRelease);
         }
+        void Start()
+        {
+            pastLatch = Mathf.Abs(Angle) > 5f;
+            var clip = Resources.Load<AudioClip>("GameplayAudio/DoorLatch");
+            if (!clip) return;
+            latch = gameObject.AddComponent<AudioSource>();
+            latch.clip = clip;
+            latch.playOnAwake = false;
+            latch.spatialBlend = 1;
+            latch.dopplerLevel = 0;
+            latch.minDistance = 1.3f;
+            latch.maxDistance = 7;
+            latch.rolloffMode = AudioRolloffMode.Linear;
+            latch.volume = .69f;
+            latch.priority = 130;
+        }
+
+        void LateUpdate()
+        {
+            float angle = Mathf.Abs(Angle);
+            if (pastLatch ? angle > 3f : angle < 8f) return;
+            pastLatch = !pastLatch;
+            if (!latch) return;
+            latch.pitch = pastLatch ? 1f : .95f;
+            latch.Play();
+        }
+
         void OnGrip(SelectEnterEventArgs args)
         {
             hand = args.interactorObject.GetAttachTransform(Grab);

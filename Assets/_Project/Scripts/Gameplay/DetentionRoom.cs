@@ -9,14 +9,15 @@ namespace LyokhaVR
     /// <summary>Post-game exploration and the start screen have no inventory or police simulation.</summary>
     public sealed class DetentionRoom : MonoBehaviour
     {
-        public bool VRMode, IsMainMenu;
+        public bool VRMode, IsMainMenu, IsVictory;
         public Transform PlayerRoot;
         public Transform MenuAnchor;
         public Camera View;
         public Shader OverlayTextShader;
         public DetentionUI UI { get; private set; }
         public bool MenuOpen { get; private set; }
-        public bool CanWalk => !IsMainMenu && !MenuOpen && !GameSceneFlow.IsTransitioning;
+        public bool CanLook => !IsMainMenu && !MenuOpen && !GameSceneFlow.IsTransitioning;
+        public bool CanWalk => CanLook && !IsVictory;
         InputAction menuAction;
         LocomotionProvider[] providers;
         bool[] providerDefaults;
@@ -30,17 +31,32 @@ namespace LyokhaVR
             providers = PlayerRoot.GetComponentsInChildren<LocomotionProvider>(true);
             providerDefaults = providers.Select(p => p.enabled).ToArray();
             hands = PlayerRoot.GetComponentsInChildren<NearFarInteractor>(true);
-            UI = gameObject.AddComponent<DetentionUI>(); UI.Initialize(this);
+            if (IsVictory)
+            {
+                gameObject.AddComponent<VictoryResults>().Initialize(this);
+                gameObject.AddComponent<VictoryAudio>();
+                if (VRMode) VRPanelHands.Ensure(PlayerRoot);
+            }
+            else
+            {
+                UI = gameObject.AddComponent<DetentionUI>();
+                UI.Initialize(this);
+            }
             menuAction = new InputAction("Detention menu", InputActionType.Button, "<XRController>{LeftHand}/primaryButton");
             menuAction.performed += OnMenu; menuAction.Enable();
-            SetMenu(IsMainMenu);
-            if (!VRMode && !IsMainMenu) { Cursor.lockState = CursorLockMode.Locked; Cursor.visible = false; }
-            if (!IsMainMenu) gameObject.AddComponent<DetentionAmbience>();
+            SetMenu(IsMainMenu || IsVictory);
+            if (!VRMode && !MenuOpen) { Cursor.lockState = CursorLockMode.Locked; Cursor.visible = false; }
+            if (!IsMainMenu && !IsVictory)
+            {
+                gameObject.AddComponent<DetentionAmbience>();
+                PlayerRoot.gameObject.AddComponent<PlayerFootsteps>().Initialize(() => CanWalk);
+            }
         }
         void OnMenu(InputAction.CallbackContext context) { if (!GameSceneFlow.IsTransitioning) SetMenu(!MenuOpen); }
         public void SetMenu(bool open)
         {
-            MenuOpen = IsMainMenu || open; UI.ShowMenu(MenuOpen);
+            MenuOpen = IsMainMenu || open;
+            if (UI) UI.ShowMenu(MenuOpen);
             if (!VRMode) { Cursor.lockState = MenuOpen ? CursorLockMode.None : CursorLockMode.Locked; Cursor.visible = MenuOpen; }
             foreach (var hand in hands) hand.enableFarCasting = MenuOpen;
             ApplyLocomotion();

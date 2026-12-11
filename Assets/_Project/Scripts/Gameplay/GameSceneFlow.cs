@@ -9,6 +9,8 @@ namespace LyokhaVR
     {
         public static bool IsTransitioning { get; private set; }
         public static string ArrestReason { get; private set; } = "Полиция тебя задержала.";
+        public static VictorySummary? LastVictory { get; private set; }
+        public static string Bus(bool vr) => vr ? "BusVictoryVR" : "BusVictoryDesktop";
         public static string Courtyard(bool vr) => vr ? "CourtyardVR" : "CourtyardDesktop";
         public static string Detention(bool vr) => vr ? "DetentionVR" : "DetentionDesktop";
         public static string MainMenu(bool vr) => vr ? "MainMenuVR" : "MainMenuDesktop";
@@ -22,9 +24,17 @@ namespace LyokhaVR
             if (IsTransitioning) return;
             ArrestReason = reason; Travel(Detention(vr), vr);
         }
+        public static void GoHome(bool vr, VictorySummary summary)
+        {
+            if (IsTransitioning) return;
+            LastVictory = summary;
+            Travel(Bus(vr), vr);
+        }
+
         public static void Travel(string scene, bool virtualReality)
         {
             if (IsTransitioning) return;
+            if (scene != Bus(virtualReality)) LastVictory = null;
             IsTransitioning = true;
             var flow = new GameObject("SceneTransition").AddComponent<GameSceneFlow>();
             DontDestroyOnLoad(flow.gameObject); flow.vr = virtualReality;
@@ -67,6 +77,11 @@ namespace LyokhaVR
         }
         void OnDestroy() { IsTransitioning = false; }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetContext() { IsTransitioning = false; ArrestReason = "Полиция тебя задержала."; }
+        static void ResetContext()
+        {
+            IsTransitioning = false;
+            ArrestReason = "Полиция тебя задержала.";
+            LastVictory = null;
+        }
     }
 }

@@ -28,7 +28,7 @@ public static class BuildDetentionScenes
         {
             Create(model, vr, false); Create(model, vr, true);
         }
-        EditorBuildSettings.scenes = new[] { "MainMenuDesktop", "CourtyardDesktop", "DetentionDesktop", "MainMenuVR", "CourtyardVR", "DetentionVR" }
+        EditorBuildSettings.scenes = new[] { "MainMenuDesktop", "CourtyardDesktop", "DetentionDesktop", "BusVictoryDesktop", "MainMenuVR", "CourtyardVR", "DetentionVR", "BusVictoryVR" }
             .Select(n => new EditorBuildSettingsScene(Scenes + n + ".unity", true)).ToArray();
         AssetDatabase.SaveAssets(); EditorSceneManager.OpenScene(Scenes + "CourtyardDesktop.unity");
         return new { scenes = 4, suppliedModel = model.name, floorY = 0, ceilingY = 2.1f, spawnInAisle = true };

@@ -140,6 +140,7 @@ namespace LyokhaVR
         private void UpdateRummage(Keyboard k, Mouse m)
         {
             if (k == null || m == null) return;
+            var suitcase = Rummage.Session ? Rummage.Session.Suitcase : null;
             if (Rummage.Session)
             {
                 if(Rummage.Session.Rules.State.IsFinished)
@@ -157,9 +158,14 @@ namespace LyokhaVR
                     Move(Vector3.zero);return;
                 }
             }
-            if (k.escapeKey.wasPressedThisFrame) { ReleaseControl(); Move(Vector3.zero); return; }
+            if (k.escapeKey.wasPressedThisFrame)
+            {
+                if (suitcase && suitcase.IsOpen) { suitcase.SetOpen(false); return; }
+                ReleaseControl(); Move(Vector3.zero); return;
+            }
             if (!ControlCaptured)
             {
+                if (suitcase) suitcase.ClearDesktopAim();
                 Move(Vector3.zero);
                 if (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame || m.leftButton.wasPressedThisFrame)
                 {
@@ -189,7 +195,14 @@ namespace LyokhaVR
             AimedAction = null;
             HingedDoor aimedDoor = null;
             Vector3 doorContact = default;
-            if (Physics.Raycast(View.transform.position, View.transform.forward, out var hit, 2.5f, ~(1 << 2), QueryTriggerInteraction.Ignore))
+            var ray = new Ray(View.transform.position, View.transform.forward);
+            bool hitWorld = Physics.Raycast(ray, out var hit, 2.5f, ~(1 << 2), QueryTriggerInteraction.Ignore);
+            if (suitcase)
+            {
+                if (CarriedBody || HeldDoor) suitcase.ClearDesktopAim();
+                else suitcase.AimDesktop(ray, hitWorld ? hit.distance : 2.5f);
+            }
+            if (hitWorld)
             {
                 AimedRummageItem = hit.collider.GetComponentInParent<PhysicalRummageItem>();
                 aimedDoor = hit.collider.GetComponentInParent<HingedDoor>(); doorContact = hit.point;
@@ -198,22 +211,14 @@ namespace LyokhaVR
             if (m.leftButton.wasPressedThisFrame)
             {
                 if (CarriedBody) ReleaseCarry();
+                else if (suitcase && suitcase.TryTakeDesktop(out var taken)) { if (taken) BeginCarry(taken); }
+                else if (hitWorld && ClickCounterButton(hit.collider)) return;
                 else if (aimedDoor) { HeldDoor = aimedDoor; doorDistance = Vector3.Distance(View.transform.position, doorContact); HeldDoor.BeginDesktopGrab(doorContact); }
                 else if (AimedRummageItem && (!AimedRummageItem.Valuable || AimedRummageItem.GetComponent<ShopShelfProduct>() || Rummage.IsExposed(AimedRummageItem)))
                 {
                     var product = AimedRummageItem.GetComponent<ShopShelfProduct>();
                     if (product && !product.Sold) product.PrepareDesktopGrab();
-                    CarriedBody = AimedRummageItem.Body;
-                    carriedGravity = CarriedBody.useGravity;
-                    CarriedBody.useGravity = false;
-                    var size = AimedRummageItem.GetComponent<Collider>().bounds.size;
-                    carryDistance = Mathf.Clamp(Mathf.Max(size.x, Mathf.Max(size.y, size.z)) * 1.6f, .45f, .85f);
-                    inspectCarry = AimedRummageItem.HasInspectionPose;
-                    if (inspectCarry)
-                    {
-                        inspectionOffset = Quaternion.Euler(AimedRummageItem.InspectionEuler);
-                        CarriedBody.rotation = View.transform.rotation * inspectionOffset;
-                    }
+                    BeginCarry(AimedRummageItem);
                 }
                 else if (AimedAction && AimedAction.Available) AimedAction.Activate();
             }
@@ -223,11 +228,28 @@ namespace LyokhaVR
                 var wallet = CarriedBody ? CarriedBody.GetComponent<PhysicalWallet>() : null;
                 if (wallet) wallet.PullCashOnDesktop();
                 else if (CarriedBody) Rummage.TryStore(CarriedBody.GetComponent<PhysicalRummageItem>());
+                else if (suitcase && suitcase.TryUseDesktop()) return;
                 else if (AimedAction && AimedAction.Available) AimedAction.Activate();
             }
             if (k.rKey.wasPressedThisFrame && CarriedBody && CarriedBody.GetComponent<PhysicalWallet>())
                 Rummage.TryStore(CarriedBody.GetComponent<PhysicalRummageItem>());
             if (CarriedBody) carryDistance = Mathf.Clamp(carryDistance + m.scroll.ReadValue().y * .001f, .35f, 1.8f);
+        }
+
+        private void BeginCarry(PhysicalRummageItem item)
+        {
+            CarriedBody = item.Body;
+            item.PlayRummage();
+            carriedGravity = CarriedBody.useGravity;
+            CarriedBody.useGravity = false;
+            var size = item.GetComponent<Collider>().bounds.size;
+            carryDistance = Mathf.Clamp(Mathf.Max(size.x, Mathf.Max(size.y, size.z)) * 1.6f, .45f, .85f);
+            inspectCarry = item.HasInspectionPose;
+            if (inspectCarry)
+            {
+                inspectionOffset = Quaternion.Euler(item.InspectionEuler);
+                CarriedBody.rotation = View.transform.rotation * inspectionOffset;
+            }
         }
 
         private void SetLean(bool lean)
@@ -248,6 +270,14 @@ namespace LyokhaVR
             ReleaseCarry(); SetLean(false);
             AimedRummageItem = null;
             Cursor.lockState = CursorLockMode.None; Cursor.visible = true;
+        }
+
+        static bool ClickCounterButton(Collider target)
+        {
+            var kiosk = target.GetComponentInParent<TradeKiosk>();
+            if (kiosk && kiosk.TryDesktopClick(target)) return true;
+            var stand = target.GetComponentInParent<TicketStand>();
+            return stand && stand.TryDesktopClick(target);
         }
 
         private void OnApplicationFocus(bool focused) { if (!focused && Rummage) ReleaseControl(); }

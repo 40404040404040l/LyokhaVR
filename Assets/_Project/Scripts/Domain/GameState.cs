@@ -18,14 +18,18 @@ namespace LyokhaVR
         public int OwnerApartment { get; }
         public bool WalletCashTaken { get; internal set; }
         public bool WalletReturned { get; internal set; }
+        public bool IsDrink { get; }
+        public bool IsIntoxicating { get; }
         public bool IsTrashFood => Kind == ItemKind.TrashApple || Kind == ItemKind.TrashBread;
         public bool IsStolen => Kind == ItemKind.Phone;
-        internal ItemInstance(string id, ItemDefinition definition, int healing = 0, int walletCash = 0, int ownerApartment = 0)
+        internal ItemInstance(string id, ItemDefinition definition, int healing = 0, int walletCash = 0, int ownerApartment = 0, bool drink = false, bool intoxicating = false)
         {
             Id = id; Kind = definition.Kind; itemName = definition.Name; Category = definition.Category;
             Slots = Math.Max(1, definition.Slots); Price = Math.Max(0, definition.Price); Healing = healing;
             WalletCash = Math.Max(0, walletCash);
             OwnerApartment = ownerApartment;
+            IsDrink = Kind == ItemKind.Food && drink;
+            IsIntoxicating = IsDrink && intoxicating;
         }
     }
 
@@ -40,6 +44,9 @@ namespace LyokhaVR
         public IReadOnlyDictionary<ItemKind, int> KnownPrices => Prices;
         public IReadOnlyDictionary<string, int> SearchCounts => Searches;
         public int Cash { get; internal set; }
+        public int TotalEarned { get; internal set; }
+        public int TotalSpent { get; internal set; }
+        public int ItemsSold { get; internal set; }
         public int Health { get; internal set; }
         public int Capacity { get; internal set; }
         public int TotalMinutes { get; internal set; }
@@ -64,6 +71,21 @@ namespace LyokhaVR
         public bool HasStolenPhone
         {
             get { foreach (var item in InventoryItems) if (item.IsStolen) return true; return false; }
+        }
+    }
+
+    public readonly struct VictorySummary
+    {
+        public readonly int Seconds, Earned, Spent, Remaining, TicketPrice, ItemsSold;
+
+        public VictorySummary(int seconds, GameState state, int ticketPrice)
+        {
+            Seconds = seconds;
+            Earned = state.TotalEarned;
+            TicketPrice = ticketPrice;
+            Spent = state.TotalSpent - ticketPrice;
+            Remaining = state.Cash;
+            ItemsSold = state.ItemsSold;
         }
     }
 

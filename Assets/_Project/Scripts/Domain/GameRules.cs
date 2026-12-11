@@ -135,6 +135,7 @@ namespace LyokhaVR
             }
             if (result.Items.Count == 0) return Failed("Нет подходящих находок для этой точки приёма.");
             State.Cash += result.CashDelta;
+            State.ItemsSold += result.Items.Count;
             Advance(config.TradeMinutes, result);
             result.Message = "Получено " + result.CashDelta + " ₽. Цена проданных находок теперь известна.";
             return Finish(result);
@@ -149,6 +150,7 @@ namespace LyokhaVR
             State.InventoryItems.Remove(item);
             State.Prices[item.Kind] = item.Price;
             State.Cash += item.Price;
+            State.ItemsSold++;
             var result = Success("Продано: " + item.Name + " за " + item.Price + " руб.");
             result.Items.Add(item); result.CashDelta = item.Price;
             Advance(config.TradeMinutes, result);
@@ -179,7 +181,7 @@ namespace LyokhaVR
             }
             else if (item.Kind == ItemKind.Food)
             {
-                if (State.Health >= config.MaxHealth) return Failed("Здоровье уже полное. Еду можно оставить на потом.");
+                if (State.Health >= config.MaxHealth && !item.IsIntoxicating) return Failed("Здоровье уже полное. Еду можно оставить на потом.");
                 int old = State.Health;
                 State.Health = Math.Min(config.MaxHealth, State.Health + Math.Max(1, item.Healing));
                 result.HealthDelta = State.Health - old;
@@ -315,7 +317,7 @@ namespace LyokhaVR
             result.CashDelta = reward; result.Items.Add(wallet); return Finish(result);
         }
 
-        public ActionResult BuyInventoryProduct(ItemKind kind, string name, int price, int healing = 0)
+        public ActionResult BuyInventoryProduct(ItemKind kind, string name, int price, int healing = 0, bool drink = false, bool intoxicating = false)
         {
             if (State.IsFinished) return Failed("Игра завершена.");
             if (kind != ItemKind.Food && kind != ItemKind.Battery) return Failed("Этот товар не продаётся.");
@@ -323,7 +325,7 @@ namespace LyokhaVR
             if (State.Cash < price) return Failed("Не хватает денег: нужно " + price + " руб.");
             var definition = new ItemDefinition(kind, name, ItemCategory.Special, 1, 0);
             if (State.FreeSlots < definition.Slots) return Failed("Нет места в инвентаре.");
-            var item = new ItemInstance("item-" + (++nextItem), definition, healing);
+            var item = new ItemInstance("item-" + (++nextItem), definition, healing, drink: drink, intoxicating: intoxicating);
             State.Cash -= price; State.InventoryItems.Add(item);
             var result = Success("Куплено: " + name + ". В инвентаре — «Использовать».");
             result.CashDelta = -price; result.Items.Add(item); return Finish(result);
@@ -432,6 +434,12 @@ namespace LyokhaVR
         private static ActionResult Success(string message) => new ActionResult { Success = true, Message = message };
         private ActionResult Failed(string message) => Finish(new ActionResult { Success = false, Message = message });
         private ActionResult Finish(ActionResult result)
-        { result.Ending = State.Ending; Changed?.Invoke(result); return result; }
+        {
+            if (result.CashDelta > 0) State.TotalEarned += result.CashDelta;
+            if (result.CashDelta < 0) State.TotalSpent -= result.CashDelta;
+            result.Ending = State.Ending;
+            Changed?.Invoke(result);
+            return result;
+        }
     }
 }

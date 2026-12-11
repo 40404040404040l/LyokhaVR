@@ -14,15 +14,20 @@ namespace LyokhaVR
         public PhysicalRummageItem[] FindObjects;
         public Transform PlayerRoot, SalePoint;
         public Transform TradePanelAnchor;
+        public TicketStand TicketStand;
         public Transform ShopPoint;
-        public BoxCollider ShopVolume;
+        public BoxCollider SaleVolume, ShopVolume;
         public Camera View;
         public float SaleRadius = 2.6f;
         public int LayoutSeed;
         public InventoryTradeMenu Menu { get; private set; }
+        public SuitcaseInventory Suitcase { get; private set; }
+        public CourtyardAudio Audio { get; private set; }
+        public CourtyardVoices Voices { get; private set; }
         public Light Flashlight { get; private set; }
         public bool MenuOpen => Menu && Menu.IsOpen;
-        public bool CanTrade => SalePoint && Vector3.Distance(PlayerRoot.position, SalePoint.position) <= SaleRadius;
+        public bool CanTrade => SaleVolume ? SaleVolume.bounds.Contains(PlayerRoot.position + Vector3.up * .5f) :
+            SalePoint && Vector3.Distance(PlayerRoot.position, SalePoint.position) <= SaleRadius;
         public bool CanShop => ShopVolume ? ShopVolume.bounds.Contains(PlayerRoot.position + Vector3.up * .5f) :
             ShopPoint && Vector3.Distance(PlayerRoot.position, ShopPoint.position) <= SaleRadius;
         public string PoliceMessage { get; set; } = "При предупреждении полиции прячься в отмеченной зоне.";
@@ -35,6 +40,8 @@ namespace LyokhaVR
         TMPro.TextMeshPro[] worldLabels;
         bool[] labelStates;
         bool healthEndingShown;
+        PlayerHealthFeedback healthFeedback;
+        double runStarted;
         Vector3 spawn;
         Quaternion spawnRotation;
 
@@ -92,9 +99,17 @@ namespace LyokhaVR
 
         void Start()
         {
+            runStarted = Time.unscaledTimeAsDouble;
             spawn = PlayerRoot.position; spawnRotation = PlayerRoot.rotation;
             Menu = gameObject.AddComponent<InventoryTradeMenu>(); Menu.Initialize(this);
-            var healthFeedback = View.gameObject.AddComponent<PlayerHealthFeedback>();
+            Suitcase = gameObject.AddComponent<SuitcaseInventory>();
+            Suitcase.Initialize(this);
+            Audio = gameObject.AddComponent<CourtyardAudio>();
+            Voices = GetComponent<CourtyardVoices>();
+            if (Voices) Voices.Initialize(this);
+            PlayerRoot.gameObject.AddComponent<PlayerFootsteps>().Initialize(
+                () => !MenuOpen && !Rules.State.IsFinished && !GameSceneFlow.IsTransitioning);
+            healthFeedback = View.gameObject.AddComponent<PlayerHealthFeedback>();
             healthFeedback.Initialize(this);
             var lamp = new GameObject("SearchFlashlight"); lamp.transform.SetParent(View.transform, false);
             lamp.transform.localPosition = new Vector3(.025f,-.015f,.04f);
@@ -111,18 +126,19 @@ namespace LyokhaVR
             lampAction = new InputAction("Flashlight",InputActionType.Button,"<XRController>{RightHand}/primaryButton");
             menuAction.performed += OnMenu; lampAction.performed += OnLamp;
             menuAction.Enable(); lampAction.Enable();
-            Demo.SetMessage("Ночь. " + (Demo.VRMode ? "A" : "F") + " — фонарик. Находки сдавай у зелёной стойки; еда и батарейки — в магазине.");
+            Demo.SetMessage("Ночь. " + (Demo.VRMode ? "A" : "F") + " — фонарик. Сдавай находки под аркой. Билет домой продаётся на стойке во дворе.");
         }
         void OnMenu(InputAction.CallbackContext context) => ToggleMenu();
         void OnLamp(InputAction.CallbackContext context) => ToggleFlashlight();
         public void ToggleMenu()
         {
             if (!Menu || Rules.State.IsFinished) return;
-            SetMenu(!MenuOpen);
+            Suitcase.Toggle();
         }
         public void SetMenu(bool open)
         {
             if (Rules.State.IsFinished && !open) return;
+            if (Suitcase) Suitcase.SetOpen(false);
             if (!Menu || MenuOpen == open) return;
             var motor = PlayerRoot.GetComponent<DesktopMotor>();
             if (motor) motor.ReleaseCarry();
@@ -155,26 +171,44 @@ namespace LyokhaVR
         public bool Use(string id)
         {
             var result = Rules.Use(id);
-            Demo.SetMessage(result.Message); return result.Success;
+            Demo.SetMessage(result.Message);
+            if (result.Success && result.Items.Count > 0)
+            {
+                var item = result.Items[0];
+                if (item.Kind == ItemKind.Food) Audio.PlayConsumption(item.IsDrink);
+                if (item.IsIntoxicating) healthFeedback.Intoxicate();
+            }
+            return result.Success;
         }
-        public void BuyTicket()
+        internal bool BuyTicket(TicketStand stand)
         {
-            var result = Rules.BuyTicket(); Demo.SetMessage(result.Message);
-            if (!result.Success) return;
-            PoliceMessage = result.Message;
-            SetMenu(true);
+            if (!TicketStand || stand != TicketStand || !stand.CanUse || GameSceneFlow.IsTransitioning) return false;
+            var result = Rules.BuyTicket();
+            Demo.SetMessage(result.Message);
+            if (!result.Success) return false;
+
+            Suitcase.SetOpen(false);
+            int seconds = (int)(Time.unscaledTimeAsDouble - runStarted);
+            GameSceneFlow.GoHome(Demo.VRMode, new VictorySummary(seconds, Rules.State, -result.CashDelta));
+            return true;
         }
         public bool Drop(string id)
         {
-            var physical = FindObjects.FirstOrDefault(x=>x.ItemId==id);
-            if (!physical) return false;
-            var result = Rules.Drop(id); Demo.SetMessage(result.Message);
-            if (!result.Success) return false;
             var direction = Vector3.ProjectOnPlane(View.transform.forward,Vector3.up).normalized;
             var position = View.transform.position + direction * .55f;
             if (Physics.SphereCast(View.transform.position,.13f,direction,out var hit,.55f,1,QueryTriggerInteraction.Ignore)) position=hit.point-direction*.15f;
-            physical.RestoreToWorld(position); return true;
+            return RestoreInventoryItem(id, position) != null;
         }
+
+        public PhysicalRummageItem RestoreInventoryItem(string id, Vector3 position, Quaternion? rotation = null)
+        {
+            var physical = FindObjects.FirstOrDefault(item => item && item.ItemId == id);
+            if (!physical || !Rules.Drop(id).Success) return null;
+            if (rotation.HasValue) physical.transform.rotation = rotation.Value;
+            physical.RestoreToWorld(position);
+            return physical;
+        }
+
         public void EndPoliceSearch(string message)
         {
             if (Rules.State.IsFinished) return;

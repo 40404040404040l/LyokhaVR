@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ee9975220b574fe3bd323ad7f92197e, type: 3}
   m_Name: CourtyardConfig
   m_EditorClassIdentifier: LyokhaVR.Domain::LyokhaVR.GameConfig
-  CashGoal: 1500
+  CashGoal: 100
   InventorySlots: 6
   MaxHealth: 5
   MedkitHealing: 1
